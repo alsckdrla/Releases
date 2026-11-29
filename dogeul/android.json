@@ -1,9 +1,9 @@
 {
-  "code": 29,
-  "version": "0.1.29",
-  "notes": "따라 쓰기 낱말이 학교안심 받아쓰기체가 짠 음절 그대로 나와요. 어려움은 회색 글자를 보고 쓰고, 글자 보기 버튼으로 다시 볼 수 있어요. 큰 도글이가 그림으로 바뀌었고(눈동자가 엉뚱하게 굴러가요), 작은 도글이 머리털도 새 모양이에요. 산수·모양 만들기는 뺐어요.",
-  "pub_date": "2026-11-28T11:30:34+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.29/DogleDogle_0.1.29_test.apk",
-  "sha256": "d69a5dd705f9c3ce13dd41b8f8a4e4587f00dd3675e8d7692759c217baccdcc5",
-  "size": 169270755
+  "code": 30,
+  "version": "0.1.30",
+  "notes": "큰 도글이 팔·다리를 새로 그린 그림으로(팔꿈치·무릎이 접힘), 평소엔 팔을 몸속에 숨기고 인사·환호할 때만 꺼냄, 머리카락 끝 달랑거림, 눈동자 따로 놀기. 따라 쓰기 글자를 두 배로 굵게, 한 글자씩 다 쓰면 바로 색깔 글자로 바뀜.",
+  "pub_date": "2026-11-29T03:47:23+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.30/DogleDogle_0.1.30_test.apk",
+  "sha256": "eea224bd866e14b440921c204f9bbd8b89bc487711303f874d828c620c8ca0ca",
+  "size": 169348445
 }
