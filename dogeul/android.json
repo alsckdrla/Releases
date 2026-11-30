@@ -1,9 +1,9 @@
 {
-  "code": 31,
-  "version": "0.1.31",
-  "notes": "도글이 대사가 매번 다르게 나와요(문제 내기·힌트·끝날 때·시간 알림·작별 인사). 남은 녹음을 모두 넣어 도글이 대사 전부가 녹음 목소리로 나와요. 따라 쓰기 안내가 연필에 맞게 바뀌었어요.",
-  "pub_date": "2026-11-29T13:09:44+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.31/DogleDogle_0.1.31_test.apk",
-  "sha256": "40912c4d4ff436fe3529f6c1b58726f99e854901fa2b857e844c898c1e1ebd42",
-  "size": 175956025
+  "code": 32,
+  "version": "0.1.32",
+  "notes": "글자 만들기 칸이 따라 쓰기와 같은 글꼴 모양이 되고, 자석을 칸에 넣으면 그 자리 글꼴 글자로 바뀌어요. 앱을 켤 때 로고 화면을 누르고 있어도 시작 화면 버튼이 눌리지 않아요. 큰 도글이가 무릎과 발끝을 걷는 쪽으로 하고 가볍게 통통 뛰듯 걸어요.",
+  "pub_date": "2026-11-30T05:47:19+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.32/DogleDogle_0.1.32_test.apk",
+  "sha256": "53416c7fc2be6c2ae66c0974e7ce0c6857c279ceac2e13a5f3b969b3fa4de8b5",
+  "size": 175971665
 }
