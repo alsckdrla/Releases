@@ -1,11 +1,11 @@
 {
-  "version": "0.5.54",
-  "notes": "점검을 어느 작업에나: 규칙 이름을 일반 말로, 복선 · 인물 나이 규칙과 탭은 소설 작품에서만, 모든 규칙 지우기 가능, 일반 · 플래너 묶음",
-  "pub_date": "2026-11-19T12:18:19.839Z",
+  "version": "0.5.55",
+  "notes": "새 작품 시작 세팅 '아이디어 구상' 추가 (생각 지도 중심 · 아이디어 · 주제 · 자료 · 질문 카드). 규칙을 정하지 않은 예전 작품은 작품 종류에 맞는 점검 규칙으로 (소설이 아니면 일반 규칙)",
+  "pub_date": "2026-11-30T09:56:59.201Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlh5TW1VditVUlNQbHROR29oRXFVKzBPOXBsSEdHK1NFbUhSdDZxeWdkL29PSDRBZkx6eWY3cDlvckVlTXhBam9kQTZFUzg1L3FMeDgrQkZFb3BiM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkwNjc4CWZpbGU6V2VibG9yZV8wLjUuNTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NAp6OG9vY2x2MWorMDh3WE1qYmtSSnNvZGNaSllDU3NwZGV0SEdLeDNJdVdXSUZ2SnR3Rm9ueWpBQXRhRnZFZC9tNU1EZVdlYitXRlZKQjNSMzRacmZDUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.54/Weblore_0.5.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlllc2htMmhHQy8xanozN1p4VHhvdmpZbEJCYXRsVkR2Y1Z4dlowRXYyaWdOL0Zad1RwUWZ5R0hvUjJJNk8wb3Vjd29IN1QvS1E0eWxJZXFnQmJzRkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNTk4CWZpbGU6V2VibG9yZV8wLjUuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NQpJM0l2VHdNWDE4RTBuZEVDYTRtdGlkc255a0VSdGFqR1FsNFJTQ0tGQ3c2TG43OERDcS9QaTdhcndDcmFyN1VBNUhBajBRZEl6S1ROdzIwMDZObnJDZz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.55/Weblore_0.5.55_x64-setup.exe"
     }
   }
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.5.54",
-  "notes": "점검을 어느 작업에나: 규칙 이름을 일반 말로, 복선 · 인물 나이 규칙과 탭은 소설 작품에서만, 모든 규칙 지우기 가능, 일반 · 플래너 묶음",
-  "pub_date": "2026-11-19T12:18:19.839Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.54/Weblore_0.5.54_android.apk",
-  "sha256": "49629809a37024badb1a1a689e79df4f538af38ce5878d976d30c8d6b7730482",
-  "size": 25061380
+  "version": "0.5.55",
+  "notes": "새 작품 시작 세팅 '아이디어 구상' 추가 (생각 지도 중심 · 아이디어 · 주제 · 자료 · 질문 카드). 규칙을 정하지 않은 예전 작품은 작품 종류에 맞는 점검 규칙으로 (소설이 아니면 일반 규칙)",
+  "pub_date": "2026-11-30T09:56:59.201Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.55/Weblore_0.5.55_android.apk",
+  "sha256": "1d9815e60972511d127a81fccefa53d445e569155e0a9b6155ad6d1752ac4bfd",
+  "size": 25065736
 }
