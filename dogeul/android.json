@@ -1,9 +1,9 @@
 {
-  "code": 32,
-  "version": "0.1.32",
-  "notes": "글자 만들기 칸이 따라 쓰기와 같은 글꼴 모양이 되고, 자석을 칸에 넣으면 그 자리 글꼴 글자로 바뀌어요. 앱을 켤 때 로고 화면을 누르고 있어도 시작 화면 버튼이 눌리지 않아요. 큰 도글이가 무릎과 발끝을 걷는 쪽으로 하고 가볍게 통통 뛰듯 걸어요.",
-  "pub_date": "2026-11-30T05:47:19+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.32/DogleDogle_0.1.32_test.apk",
-  "sha256": "53416c7fc2be6c2ae66c0974e7ce0c6857c279ceac2e13a5f3b969b3fa4de8b5",
-  "size": 175971665
+  "code": 33,
+  "version": "0.1.33",
+  "notes": "Blue friend Dogeul on the start screen",
+  "pub_date": "2026-11-30T07:05:37+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.33/DogleDogle_0.1.33_test.apk",
+  "sha256": "2f4a0763ccf1e79e419e0d0be3a81d4186865bdc9a0643a38a6d66f726a53472",
+  "size": 175998419
 }
