@@ -1,9 +1,9 @@
 {
-  "code": 38,
-  "version": "0.1.38",
-  "notes": "Hands held steady, Dogeul looks round for the hidden friend and pats its head; 427 new recordings",
-  "pub_date": "2026-12-01T13:06:25+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.38/DogleDogle_0.1.38_test.apk",
-  "sha256": "e3e812c2ddf9f6b63631b1aff40a60856f7f409e1217b6f1d2c2b1c9dcca676f",
-  "size": 176744512
+  "code": 39,
+  "version": "0.1.39",
+  "notes": "기기를 좌우로 기울이면 구름이 더 많이 움직이고 바닥(글자·도글이)은 그대로예요. 글자 만들기에서 '호 랑 이'처럼 음절 사이를 띄워 놓아도 한 단어로 읽어요.",
+  "pub_date": "2026-12-01T14:46:35+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.39/DogleDogle_0.1.39_test.apk",
+  "sha256": "28fe6cfbae894b2480cb2911826e845301e9aefe01cc382b0aabca111efed89a",
+  "size": 176753656
 }
