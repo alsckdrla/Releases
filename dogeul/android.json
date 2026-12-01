@@ -1,9 +1,9 @@
 {
-  "code": 34,
-  "version": "0.1.34",
-  "notes": "글자 보기 for 글자 만들기 어려움; a touch puts previews away",
-  "pub_date": "2026-11-30T09:59:45+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.34/DogleDogle_0.1.34_test.apk",
-  "sha256": "cc5c0d7e580bdf38486f8f731acdbe5591d2d92c68b4d810e24803514b051dee",
-  "size": 175995791
+  "code": 35,
+  "version": "0.1.35",
+  "notes": "Layered start screen with letters the friend plays with; font shapes as letters are put down; tilt parallax",
+  "pub_date": "2026-12-01T04:05:12+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.35/DogleDogle_0.1.35_test.apk",
+  "sha256": "08510afcda64efb79762639a50a722800268b8846e066b33dbae9836dd4fbc55",
+  "size": 174385145
 }
