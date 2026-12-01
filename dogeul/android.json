@@ -1,9 +1,9 @@
 {
-  "code": 39,
-  "version": "0.1.39",
-  "notes": "기기를 좌우로 기울이면 구름이 더 많이 움직이고 바닥(글자·도글이)은 그대로예요. 글자 만들기에서 '호 랑 이'처럼 음절 사이를 띄워 놓아도 한 단어로 읽어요.",
-  "pub_date": "2026-12-01T14:46:35+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.39/DogleDogle_0.1.39_test.apk",
-  "sha256": "28fe6cfbae894b2480cb2911826e845301e9aefe01cc382b0aabca111efed89a",
-  "size": 176753656
+  "code": 40,
+  "version": "0.1.40",
+  "notes": "시작 화면에서 작은 도글이를 누르면 작은 도글이가, 큰 도글이를 누르면 큰 도글이가 반응해요(손잡고 있으면 둘이 같이 뛰어요). 학습·놀이 중에는 도글이가 들리지 않아요. 글자 만들기 어려움에서 받침을 놓아도 글씨체가 깨지지 않아요.",
+  "pub_date": "2026-12-01T16:18:13+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.40/DogleDogle_0.1.40_test.apk",
+  "sha256": "8a89292961944983ff1712e5070ac42bfdedaa68bbe653e3750fe19edc78d21f",
+  "size": 176763704
 }
