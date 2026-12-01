@@ -1,9 +1,9 @@
 {
-  "code": 40,
-  "version": "0.1.40",
-  "notes": "시작 화면에서 작은 도글이를 누르면 작은 도글이가, 큰 도글이를 누르면 큰 도글이가 반응해요(손잡고 있으면 둘이 같이 뛰어요). 학습·놀이 중에는 도글이가 들리지 않아요. 글자 만들기 어려움에서 받침을 놓아도 글씨체가 깨지지 않아요.",
-  "pub_date": "2026-12-01T16:18:13+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.40/DogleDogle_0.1.40_test.apk",
-  "sha256": "8a89292961944983ff1712e5070ac42bfdedaa68bbe653e3750fe19edc78d21f",
-  "size": 176763704
+  "code": 41,
+  "version": "0.1.41",
+  "notes": "손잡고 같이 뛸 때 손도 함께 올라가요. 작은 도글이가 구르고 뛰어다니며 더 바쁘게 놀아요. 큰 도글이를 눌러도 작은 도글이는 따라 하지 않아요.",
+  "pub_date": "2026-12-01T17:23:49+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.41/DogleDogle_0.1.41_test.apk",
+  "sha256": "ca5cebb35c59efd1120d67d45e74b2edf20821708bb5e211391e0bba9d333052",
+  "size": 176767776
 }
