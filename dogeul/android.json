@@ -1,9 +1,9 @@
 {
-  "code": 35,
-  "version": "0.1.35",
-  "notes": "Layered start screen with letters the friend plays with; font shapes as letters are put down; tilt parallax",
-  "pub_date": "2026-12-01T04:05:12+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.35/DogleDogle_0.1.35_test.apk",
-  "sha256": "08510afcda64efb79762639a50a722800268b8846e066b33dbae9836dd4fbc55",
-  "size": 174385145
+  "code": 36,
+  "version": "0.1.36",
+  "notes": "Friend goes its own way and takes Dogeul's held-out hand; logo letters and sparkles pop; sits to doodle",
+  "pub_date": "2026-12-01T05:36:30+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.36/DogleDogle_0.1.36_test.apk",
+  "sha256": "2200522cdc3b0102c788a5a9dae44e2fa0c7454a65fda2cf703321ee80894443",
+  "size": 174363504
 }
