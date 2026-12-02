@@ -1,9 +1,9 @@
 {
-  "code": 43,
-  "version": "0.1.43",
-  "notes": "Four baskets at 어려움, small sprinkles on right answers, letters snap into dotted outlines in the font; screenshots retaken",
-  "pub_date": "2026-12-02T04:17:06+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.43/DogleDogle_0.1.43_test.apk",
-  "sha256": "a5ea2e0f99b2ef5afe2e24920c46db833a7ca25842a72480ebff753b6f9e883c",
-  "size": 176887520
+  "code": 44,
+  "version": "0.1.44",
+  "notes": "바구니 어려움 대사 26줄 녹음, \"따라 써 봐! 할 수 있지?\" 새 녹음; all 1,894 lines now recorded",
+  "pub_date": "2026-12-02T05:38:19+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.44/DogleDogle_0.1.44_test.apk",
+  "sha256": "6c27ded505e5eebed7d35e66f8462875da15c65b2660cd5e85382645f9ead1aa",
+  "size": 177146288
 }
