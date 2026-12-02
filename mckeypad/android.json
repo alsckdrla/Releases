@@ -1,9 +1,9 @@
 {
-  "code": 44,
-  "version": "0.1.44",
-  "notes": "단축어 문구의 앞부분을 쳐도 툴바에 뜸: ㄱ = 갑니다 이면 가 갑 갑ㄴ 갑니 모두. 고르면 친 단어 대신 문구.",
-  "pub_date": "2026-11-30T12:02:02+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.44/mcKeypad_0.1.44.apk",
-  "sha256": "b57570e119b13617f5ff4824a5b23dad4feccc510c8b9f288c2be19c93fd8137",
-  "size": 1984966
+  "code": 45,
+  "version": "0.1.45",
+  "notes": "지우기 밀기 세로가 기본: 위 앞 단어, 아래 뒤 단어, 왼쪽 전체, 오른쪽 실행 취소 (설정에서 가로로). 밀기 중 키판 자리에 다음 동작 안내, 지우기 키 둘레 표시. ㄴ 아래 = ㄹ, ㅇ 아래 = ㅁ. 좌우 화살표 위로 밀기도 완성. 음성 입력 기본값 삼성 음성 입력 (없으면 계속 듣기).",
+  "pub_date": "2026-12-02T05:18:21+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.45/mcKeypad_0.1.45.apk",
+  "sha256": "c4fe61ff16cd4d94d22c84a5805737b3018c16d3fd0251c5cb52f8dfccb3fc61",
+  "size": 1994766
 }
