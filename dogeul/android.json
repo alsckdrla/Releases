@@ -1,9 +1,9 @@
 {
-  "code": 44,
-  "version": "0.1.44",
-  "notes": "바구니 어려움 대사 26줄 녹음, \"따라 써 봐! 할 수 있지?\" 새 녹음; all 1,894 lines now recorded",
-  "pub_date": "2026-12-02T05:38:19+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.44/DogleDogle_0.1.44_test.apk",
-  "sha256": "6c27ded505e5eebed7d35e66f8462875da15c65b2660cd5e85382645f9ead1aa",
-  "size": 177146288
+  "code": 45,
+  "version": "0.1.45",
+  "notes": "문장 사이 쉼이 짧던 녹음 5개 새로 녹음(\"우당탕! 히히! 일부러 무너뜨린 거야!\" 등)",
+  "pub_date": "2026-12-02T06:01:02+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.45/DogleDogle_0.1.45_test.apk",
+  "sha256": "aa0d3e931d484b1a64c7066c22c293eb36baf4446d3209e38aea81984e4d8661",
+  "size": 177151476
 }
