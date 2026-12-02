@@ -1,9 +1,9 @@
 {
-  "code": 41,
-  "version": "0.1.41",
-  "notes": "손잡고 같이 뛸 때 손도 함께 올라가요. 작은 도글이가 구르고 뛰어다니며 더 바쁘게 놀아요. 큰 도글이를 눌러도 작은 도글이는 따라 하지 않아요.",
-  "pub_date": "2026-12-01T17:23:49+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.41/DogleDogle_0.1.41_test.apk",
-  "sha256": "ca5cebb35c59efd1120d67d45e74b2edf20821708bb5e211391e0bba9d333052",
-  "size": 176767776
+  "code": 42,
+  "version": "0.1.42",
+  "notes": "Drawn Dogeuls in high five and cups with a coloured ball on the raised hand; 글자 찾기 presses whole letters; 바구니 쉬움 in colour",
+  "pub_date": "2026-12-02T02:38:27+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.42/DogleDogle_0.1.42_test.apk",
+  "sha256": "d4b930b84620d7b506272a0dbd7428ae43bc9b79c5491ac38fca28f51ed53ab6",
+  "size": 176776840
 }
