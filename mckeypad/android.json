@@ -1,9 +1,9 @@
 {
-  "code": 45,
-  "version": "0.1.45",
-  "notes": "지우기 밀기 세로가 기본: 위 앞 단어, 아래 뒤 단어, 왼쪽 전체, 오른쪽 실행 취소 (설정에서 가로로). 밀기 중 키판 자리에 다음 동작 안내, 지우기 키 둘레 표시. ㄴ 아래 = ㄹ, ㅇ 아래 = ㅁ. 좌우 화살표 위로 밀기도 완성. 음성 입력 기본값 삼성 음성 입력 (없으면 계속 듣기).",
-  "pub_date": "2026-12-02T05:18:21+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.45/mcKeypad_0.1.45.apk",
-  "sha256": "c4fe61ff16cd4d94d22c84a5805737b3018c16d3fd0251c5cb52f8dfccb3fc61",
-  "size": 1994766
+  "code": 46,
+  "version": "0.1.46",
+  "notes": "시험판: 앱 설정 음성 입력 칸에 계속 듣기의 음성 인식 엔진 목록 (휴대폰에 있는 엔진 전부, 앱 이름, 휴대폰 기본 표시). 삼성 엔진이 보이면 골라서 시험. 삼성 음성 입력기 항목은 뺌, 기본은 다시 계속 듣기.",
+  "pub_date": "2026-12-02T05:41:35+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.46/mcKeypad_0.1.46.apk",
+  "sha256": "483da62f2a17929f02e6dafba84432d0f9e7927a1aa19f91d213d4e7c1e752f8",
+  "size": 1996162
 }
