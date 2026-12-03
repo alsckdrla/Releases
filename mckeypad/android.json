@@ -1,9 +1,9 @@
 {
-  "code": 48,
-  "version": "0.1.48",
-  "notes": "물리 키보드 지원: Shift+Space, Ctrl+Space, Alt+Shift, 오른쪽 Alt로 한/영 전환. 한글이면 물리 키보드 글자 키가 두벌식으로 입력됨",
-  "pub_date": "2026-12-03T06:00:47+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.48/mcKeypad_0.1.48.apk",
-  "sha256": "fa544d15a5b6a5bbe15d0d3a452d009153f9ce5df59abdf2797da3871d361da8",
-  "size": 2000870
+  "code": 49,
+  "version": "0.1.49",
+  "notes": "앱 화면: 시험 입력을 맨 위 고정 버튼으로. 누르면 아래로 펼쳐지고, 다시 누르거나 아래 설정을 누르면 닫힘. 키 높이 막대는 눌러도 닫히지 않음",
+  "pub_date": "2026-12-03T06:21:52+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.49/mcKeypad_0.1.49.apk",
+  "sha256": "608cd3d4bc47d89eeec47db83eb637a1e6f66b3386df68f27573ea090e0872ab",
+  "size": 2002354
 }
