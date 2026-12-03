@@ -1,9 +1,9 @@
 {
-  "code": 49,
-  "version": "0.1.49",
-  "notes": "앱 화면: 시험 입력을 맨 위 고정 버튼으로. 누르면 아래로 펼쳐지고, 다시 누르거나 아래 설정을 누르면 닫힘. 키 높이 막대는 눌러도 닫히지 않음",
-  "pub_date": "2026-12-03T06:21:52+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.49/mcKeypad_0.1.49.apk",
-  "sha256": "608cd3d4bc47d89eeec47db83eb637a1e6f66b3386df68f27573ea090e0872ab",
+  "code": 50,
+  "version": "0.1.50",
+  "notes": "한글 키판에서 . 와 ? 자리 바꿈. 이제 ? 가 위, . 가 아래. 음성 패널도 같게",
+  "pub_date": "2026-12-03T09:30:32+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.50/mcKeypad_0.1.50.apk",
+  "sha256": "0903f66756a61947e6eaeb015ba1dceaa96007136cbe88d91d5b6165670d4bc1",
   "size": 2002354
 }
