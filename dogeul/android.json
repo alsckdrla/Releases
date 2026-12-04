@@ -1,9 +1,9 @@
 {
-  "code": 47,
-  "version": "0.1.47",
-  "notes": "배우기 아래에 연필로 쓰는 작은 도글이와 지켜보는 큰 도글이(임시), 기울여도 앞 풀숲 끝이 안 보이게",
-  "pub_date": "2026-12-04T07:24:17+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.47/DogleDogle_0.1.47_test.apk",
-  "sha256": "982ae8b5a2bed570fd0a758556395bdc4771a13d34471cf9aa02aa0600ce6135",
-  "size": 177452181
+  "code": 48,
+  "version": "0.1.48",
+  "notes": "폰에서 기울여도 앞 풀숲 양쪽 끝이 안 보이게",
+  "pub_date": "2026-12-04T07:44:23+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.48/DogleDogle_0.1.48_test.apk",
+  "sha256": "7a3fa02eee3176c8762cd5d9044cfd8964a41603d8b2ffa5b0d0d599a427c3db",
+  "size": 177456661
 }
