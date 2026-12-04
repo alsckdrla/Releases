@@ -1,9 +1,9 @@
 {
-  "code": 45,
-  "version": "0.1.45",
-  "notes": "문장 사이 쉼이 짧던 녹음 5개 새로 녹음(\"우당탕! 히히! 일부러 무너뜨린 거야!\" 등)",
-  "pub_date": "2026-12-02T06:01:02+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.45/DogleDogle_0.1.45_test.apk",
-  "sha256": "aa0d3e931d484b1a64c7066c22c293eb36baf4446d3209e38aea81984e4d8661",
-  "size": 177151476
+  "code": 46,
+  "version": "0.1.46",
+  "notes": "시작 화면 새 디자인(흰 패널 없이 언덕·풀숲, 카드 이름은 카드 안에)",
+  "pub_date": "2026-12-04T06:40:46+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.46/DogleDogle_0.1.46_test.apk",
+  "sha256": "35c97414477d2167061ff9b1b0e877fce07806efdc9faf556c62287508291adc",
+  "size": 177428029
 }
