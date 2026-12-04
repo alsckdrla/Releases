@@ -1,9 +1,9 @@
 {
-  "code": 51,
-  "version": "0.1.51",
-  "notes": "지운 뒤 이어 쓰기 추가(기본 켬): 지운 뒤 앞 한글과 다시 조합(난 + ㅣ = 나니), 지우다 첫 자음만 남으면 앞 글자 받침으로(나니도 → 난). 앱 화면 입력에서 끄기",
-  "pub_date": "2026-12-03T12:42:48+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.51/mcKeypad_0.1.51.apk",
-  "sha256": "7468d9e75ab3e4bc380c57c4eb7e81a6b2c5ce6832b911c4fb6d03f0904d2773",
-  "size": 2008506
+  "code": 52,
+  "version": "0.1.52",
+  "notes": "한글 한 글자 앞에 영문 숫자 기호가 있을 때 지우기가 앞 글자를 지우던 문제 수정. 영문 자판 글자 키에 위 아래로 밀어 쓰는 특수문자 추가",
+  "pub_date": "2026-12-04T08:47:22+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.52/mcKeypad_0.1.52.apk",
+  "sha256": "dc66a48892f99862a9633923f9c30cd511a9048f582fb596a72d268c1ed811e0",
+  "size": 2008658
 }
