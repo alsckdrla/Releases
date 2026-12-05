@@ -1,11 +1,11 @@
 {
-  "version": "0.5.56",
-  "notes": "카드 크기 조절(모서리 끌기 · 5px 씩, Alt 1px · 통째로/상자만 · 원래 크기로 · 연결 복사본·같은 종류 모두), 지우기 두 가지(Delete = 이 화면에서만 · Shift+Delete = 완전 삭제), 이름 바꿈(복사본 · 연결 복사본 · 연결 끊기), 왼쪽 메뉴를 펼쳐도 지도 왼쪽이 안 잘림",
-  "pub_date": "2026-12-05T04:03:12.596Z",
+  "version": "0.5.57",
+  "notes": "카드 크기를 숫자로 넣기: 오른쪽 클릭 메뉴와 편집 패널 '크기' 칸에서 가로 · 세로(px) · 글자(%)를 넣고 Enter",
+  "pub_date": "2026-12-05T04:41:59.631Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlhOdTlhazFQcUhYaEhMWkZqMDExTW9wQndCMmpiNGdRb1NkblhOL211b1MxYlE4VUF3NGVSRjQ1R203ZnRreXlmQ1I1K3JkTE9wTmtIZmZsWXo2ZmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQzMzczCWZpbGU6V2VibG9yZV8wLjUuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41Ngp6UDRwdEZBQ2Q2cUFmWUt5L2RpZG5OSEl1cERBMVJLYmVId0ZTODFSRnpCTVNRSVlGVkprczB3UHRXeDhrMFlKZ093bk1RcEpVWlRhcFpwdGpPbzFBUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.56/Weblore_0.5.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmMrM1hMNGRaNW1hKzhMNmZHL3lPdU1pUVBNUW9POFQ3S0E0Um9KM1IvTWtubG1vMGpNYUZ2aWw2NWZrUzNoSmNJNzExVGZNZVpaV0NWQ1ZVbmU3RUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1NzAxCWZpbGU6V2VibG9yZV8wLjUuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NworU2VYVllFbmdHRG12Vll0YTNTSFlWcnIrdk1iSmw0ZTdLbXdOVU96Q0ZqK3F5WnduRTFDZzc5RUdTbFNHOGN3SUhHcDRRODMwdThlb0V2ZFdaN09BZz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.57/Weblore_0.5.57_x64-setup.exe"
     }
   }
 }

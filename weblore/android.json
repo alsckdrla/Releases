@@ -1,8 +1,8 @@
 {
-  "version": "0.5.56",
-  "notes": "카드 크기 조절(모서리 끌기 · 5px 씩, Alt 1px · 통째로/상자만 · 원래 크기로 · 연결 복사본·같은 종류 모두), 지우기 두 가지(Delete = 이 화면에서만 · Shift+Delete = 완전 삭제), 이름 바꿈(복사본 · 연결 복사본 · 연결 끊기), 왼쪽 메뉴를 펼쳐도 지도 왼쪽이 안 잘림",
-  "pub_date": "2026-12-05T04:03:12.596Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.56/Weblore_0.5.56_android.apk",
-  "sha256": "898cee66a77db2ad1cc31005f88f7bf81f1fa113a53f5cbfbcce6736fd8252ec",
-  "size": 25065736
+  "version": "0.5.57",
+  "notes": "카드 크기를 숫자로 넣기: 오른쪽 클릭 메뉴와 편집 패널 '크기' 칸에서 가로 · 세로(px) · 글자(%)를 넣고 Enter",
+  "pub_date": "2026-12-05T04:41:59.631Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.57/Weblore_0.5.57_android.apk",
+  "sha256": "53f7512d74a1451607f21eec8d87acac6778b1d6ac9dd642360f40a2a2fb5e5a",
+  "size": 25065732
 }
