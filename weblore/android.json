@@ -1,8 +1,8 @@
 {
-  "version": "0.5.57",
-  "notes": "카드 크기를 숫자로 넣기: 오른쪽 클릭 메뉴와 편집 패널 '크기' 칸에서 가로 · 세로(px) · 글자(%)를 넣고 Enter",
-  "pub_date": "2026-12-05T04:41:59.631Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.57/Weblore_0.5.57_android.apk",
-  "sha256": "53f7512d74a1451607f21eec8d87acac6778b1d6ac9dd642360f40a2a2fb5e5a",
-  "size": 25065732
+  "version": "0.5.58",
+  "notes": "휴대폰: 카드를 고르면 손가락으로 잡기 쉬운 크기 모서리, 숫자 칸을 누르면 메뉴가 자판 위로 올라옴, 오래된 휴대폰 브라우저에서도 카드 크기 · 선 위치가 맞게",
+  "pub_date": "2026-12-05T05:32:13.138Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.58/Weblore_0.5.58_android.apk",
+  "sha256": "c6c44e5ee07fbb5e5505c8627fb194b5574951ba34e7227403babee3bb144437",
+  "size": 25069832
 }
