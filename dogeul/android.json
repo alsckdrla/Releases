@@ -1,9 +1,9 @@
 {
-  "code": 52,
-  "version": "0.1.52",
-  "notes": "켜질 때 로고를 새 평면 로고로 바꾸고, 작은 구름도 가끔 빨리 흘러가요",
-  "pub_date": "2026-12-05T02:54:28+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.52/DogleDogle_0.1.52_test.apk",
-  "sha256": "f2c82a74f25c8997ff64c850bdceb825ebc4a678393993816839adb4054357c4",
-  "size": 176622043
+  "code": 53,
+  "version": "0.1.53",
+  "notes": "켜질 때 로고 글자가 시작 화면처럼 차례로 살짝 흔들려요(도·글·도·글 1→3→2→4), 커지는 건 아주 조금만",
+  "pub_date": "2026-12-05T06:34:00+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.53/DogleDogle_0.1.53_test.apk",
+  "sha256": "410532984f3176c8f286e92b5756d407419c79c30024d43dbabbfef6c875703d",
+  "size": 176630432
 }
