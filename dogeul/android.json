@@ -1,9 +1,9 @@
 {
-  "code": 50,
-  "version": "0.1.50",
-  "notes": "시작 화면 구름을 5개로 줄임",
-  "pub_date": "2026-12-05T01:48:11+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.50/DogleDogle_0.1.50_test.apk",
-  "sha256": "a7deb7b4922043ffe83589801fa020a78c96f52a5decaad39816fbf32c3e271b",
-  "size": 177432813
+  "code": 51,
+  "version": "0.1.51",
+  "notes": "시작 화면 구름이 천천히 흘러가요(큰 구름은 빠르게, 기울여 움직이는 건 없앰)",
+  "pub_date": "2026-12-05T02:22:06+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.51/DogleDogle_0.1.51_test.apk",
+  "sha256": "786b3f574e20ff0cfba6621b3505fe68502ebedb5ebc2ef3d83f4fc2a003bfa6",
+  "size": 177437665
 }
