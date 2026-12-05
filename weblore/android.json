@@ -1,8 +1,8 @@
 {
-  "version": "0.5.62",
-  "notes": "휴대폰: 찾기 창(찾기·명령 · 빠른 찾기)에서 뒤로가기를 한 번 누르면 바로 닫히고 원래 화면으로",
-  "pub_date": "2026-12-05T10:12:47.871Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.62/Weblore_0.5.62_android.apk",
-  "sha256": "9c77e0522ea4abcf812f30c4afc919cce52f1a9f7d74b854c7a89cc9999452f6",
-  "size": 25091588
+  "version": "0.5.63",
+  "notes": "새 화면 틀: 플래너(주간 계획 · 한 해 계획 · 할 일 보드) · 아이디어(아이디어 보드 · 자료 모음 · 질문 정리), 작품에 맞는 틀이 맨 위 · 저장소: 다른 작품과 같은 저장소를 단추 하나로(열쇠 다시 넣지 않음) · 열쇠 복사 단추 · 저장소에서 가져오기: 작품 목록 바로 보기, 이 기기에 있는 작품은 열기 (PC ↔ 휴대폰)",
+  "pub_date": "2026-12-05T12:58:17.288Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.63/Weblore_0.5.63_android.apk",
+  "sha256": "20e79410619486125be74b03baf5f4dea7333175a95a753378fcac2878088caa",
+  "size": 25110020
 }
