@@ -1,9 +1,9 @@
 {
-  "code": 51,
-  "version": "0.1.51",
-  "notes": "시작 화면 구름이 천천히 흘러가요(큰 구름은 빠르게, 기울여 움직이는 건 없앰)",
-  "pub_date": "2026-12-05T02:22:06+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.51/DogleDogle_0.1.51_test.apk",
-  "sha256": "786b3f574e20ff0cfba6621b3505fe68502ebedb5ebc2ef3d83f4fc2a003bfa6",
-  "size": 177437665
+  "code": 52,
+  "version": "0.1.52",
+  "notes": "켜질 때 로고를 새 평면 로고로 바꾸고, 작은 구름도 가끔 빨리 흘러가요",
+  "pub_date": "2026-12-05T02:54:28+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.52/DogleDogle_0.1.52_test.apk",
+  "sha256": "f2c82a74f25c8997ff64c850bdceb825ebc4a678393993816839adb4054357c4",
+  "size": 176622043
 }
