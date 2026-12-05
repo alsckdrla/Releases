@@ -1,8 +1,8 @@
 {
-  "version": "0.5.58",
-  "notes": "휴대폰: 카드를 고르면 손가락으로 잡기 쉬운 크기 모서리, 숫자 칸을 누르면 메뉴가 자판 위로 올라옴, 오래된 휴대폰 브라우저에서도 카드 크기 · 선 위치가 맞게",
-  "pub_date": "2026-12-05T05:32:13.138Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.58/Weblore_0.5.58_android.apk",
-  "sha256": "c6c44e5ee07fbb5e5505c8627fb194b5574951ba34e7227403babee3bb144437",
-  "size": 25069832
+  "version": "0.5.59",
+  "notes": "다른 판 기기 사이 동기화: 예전 판 휴대폰이 놓친 카드 크기를 한 번 다시 보내 채우고, 앞으로 새 내용은 업데이트 뒤 채워 넣음",
+  "pub_date": "2026-12-05T06:19:15.221Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.59/Weblore_0.5.59_android.apk",
+  "sha256": "71b04be696d810452049f053037b4d72616dd81da8e6b7419484b105326dc7f2",
+  "size": 25087496
 }
