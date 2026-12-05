@@ -1,9 +1,9 @@
 {
-  "code": 54,
-  "version": "0.1.54",
-  "notes": "시작 화면 구름이 한쪽에 몰리지 않고 같은 간격으로 계속 흘러가요.",
-  "pub_date": "2026-12-05T14:32:09+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.54/DogleDogle_0.1.54_test.apk",
-  "sha256": "312b46b09b438359e8490a244f8b52ed6910a4cb944013ff44506623f6d7c90e",
-  "size": 176638764
+  "code": 55,
+  "version": "0.1.55",
+  "notes": "시작 화면 구름이 왔다 갔다 하지 않고 한쪽으로만 흘러가요(간격은 고르게).",
+  "pub_date": "2026-12-05T15:06:52+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.55/DogleDogle_0.1.55_test.apk",
+  "sha256": "581a730372fe14f32da04d493ff249e765a4a437cde61372958581c4a9cf567e",
+  "size": 176638544
 }
