@@ -1,11 +1,11 @@
 {
-  "version": "0.5.61",
-  "notes": "휴대폰: 카드 크기 모서리를 카드 바깥에 크게 (위쪽 단추를 가리지 않음) · 접힌 카드도 모서리가 잘 잡힘 · 찾기 칸을 열면 화면 자판이 한 번에 올라옴 · 도움말 창은 손가락 조작 탭부터 · 누르면 뜨는 말풍선이 모서리를 가리지 않고 창이 열리면 숨음",
-  "pub_date": "2026-12-05T09:51:22.921Z",
+  "version": "0.5.62",
+  "notes": "휴대폰: 찾기 창(찾기·명령 · 빠른 찾기)에서 뒤로가기를 한 번 누르면 바로 닫히고 원래 화면으로",
+  "pub_date": "2026-12-05T10:12:47.871Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmJqUnVDTEl1NE9pV0xkdWZ5Y0IvT3VNS1QxbktJRHhadncybE15NWNDSGRkYU5qNmVXcEM3L0QwdVc5YUlmeE9NSkFNSm9JckFJbjRYbG5HZ0xOV0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY0MjY0CWZpbGU6V2VibG9yZV8wLjUuNjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MQpNM3JQdXZBaXZTMUYxMjZrUFpyYmQxSTNodnFxazNVT1dEM0pSa0dFZ2VsdkhIa2R3QnZFLy9Pc1M5azFlM0R4TGVFTE0zNG5rMmpIeHBsUWhUaUVDUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.61/Weblore_0.5.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlZDNmlCcTdvQ1FmTkxaQ1Z4UXd2UTVVYzdWMDFjbnloOEZ0QTlLVkVocXJ6bkFJWGxKOXhsU2UzWTdNZk4ra3oySW9nRFhjMTZNYjZKLzBoS2ZGaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY1NTQ4CWZpbGU6V2VibG9yZV8wLjUuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MgowYVE3QnIzZCs1MTZNVUFNRjQ1MWFtcTNENGovWllMWlR4TnNFT1ZvZ1NPcDZaN09ocFhIOVUvUG5vKzl3a2tGZXp0SlFGRHdXWVoxK0U1UVFNamFDQT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.62/Weblore_0.5.62_x64-setup.exe"
     }
   }
 }

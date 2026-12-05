@@ -1,8 +1,8 @@
 {
-  "version": "0.5.61",
-  "notes": "휴대폰: 카드 크기 모서리를 카드 바깥에 크게 (위쪽 단추를 가리지 않음) · 접힌 카드도 모서리가 잘 잡힘 · 찾기 칸을 열면 화면 자판이 한 번에 올라옴 · 도움말 창은 손가락 조작 탭부터 · 누르면 뜨는 말풍선이 모서리를 가리지 않고 창이 열리면 숨음",
-  "pub_date": "2026-12-05T09:51:22.921Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.61/Weblore_0.5.61_android.apk",
-  "sha256": "3a469e3c19a1d267645d064ec7ba6da8b054106250f1ee5d66d635649b2002bb",
-  "size": 25095684
+  "version": "0.5.62",
+  "notes": "휴대폰: 찾기 창(찾기·명령 · 빠른 찾기)에서 뒤로가기를 한 번 누르면 바로 닫히고 원래 화면으로",
+  "pub_date": "2026-12-05T10:12:47.871Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.62/Weblore_0.5.62_android.apk",
+  "sha256": "9c77e0522ea4abcf812f30c4afc919cce52f1a9f7d74b854c7a89cc9999452f6",
+  "size": 25091588
 }
