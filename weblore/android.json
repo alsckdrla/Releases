@@ -1,8 +1,8 @@
 {
-  "version": "0.5.59",
-  "notes": "다른 판 기기 사이 동기화: 예전 판 휴대폰이 놓친 카드 크기를 한 번 다시 보내 채우고, 앞으로 새 내용은 업데이트 뒤 채워 넣음",
-  "pub_date": "2026-12-05T06:19:15.221Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.59/Weblore_0.5.59_android.apk",
-  "sha256": "71b04be696d810452049f053037b4d72616dd81da8e6b7419484b105326dc7f2",
-  "size": 25087496
+  "version": "0.5.60",
+  "notes": "카드 테두리 · 고른 카드 표시를 또렷하게, 단축키를 직접 바꾸기(F1), 설정도 찾기, 찾기 칸 한글 입력 안정, 카드 크기를 네 모서리에서, 그룹 풀기 · 그룹에서 빼기(Ctrl+G · Ctrl+Shift+G)",
+  "pub_date": "2026-12-05T08:19:53.637Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.60/Weblore_0.5.60_android.apk",
+  "sha256": "94ef7535c0f0d912af7c22cdc1b2dfc9d9d8a4aab98deb14ffc937a460e8c718",
+  "size": 25091592
 }
