@@ -1,9 +1,9 @@
 {
-  "code": 49,
-  "version": "0.1.49",
-  "notes": "앞 풀숲은 기울여도 움직이지 않게(언덕과 함께 고정)",
-  "pub_date": "2026-12-05T01:04:26+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.49/DogleDogle_0.1.49_test.apk",
-  "sha256": "22691ad24a366bca3a2322e9ad0efd7af885780041cd6390779f6d7b658a5760",
-  "size": 177456917
+  "code": 50,
+  "version": "0.1.50",
+  "notes": "시작 화면 구름을 5개로 줄임",
+  "pub_date": "2026-12-05T01:48:11+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.50/DogleDogle_0.1.50_test.apk",
+  "sha256": "a7deb7b4922043ffe83589801fa020a78c96f52a5decaad39816fbf32c3e271b",
+  "size": 177432813
 }
