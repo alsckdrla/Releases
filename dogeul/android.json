@@ -1,9 +1,9 @@
 {
-  "code": 55,
-  "version": "0.1.55",
-  "notes": "시작 화면 구름이 왔다 갔다 하지 않고 한쪽으로만 흘러가요(간격은 고르게).",
-  "pub_date": "2026-12-05T15:06:52+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.55/DogleDogle_0.1.55_test.apk",
-  "sha256": "581a730372fe14f32da04d493ff249e765a4a437cde61372958581c4a9cf567e",
-  "size": 176638544
+  "code": 56,
+  "version": "0.1.56",
+  "notes": "파도·모래 긋기·유리 닦기 효과음이 새 소리로 바뀌었고, 칠 때마다 다른 소리가 나요.",
+  "pub_date": "2026-12-06T04:29:11+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.56/DogleDogle_0.1.56_test.apk",
+  "sha256": "846a0bdc30980b152015a9beaaed46c495c4727b1c5c00b9c4ebaf0f973b3125",
+  "size": 177458700
 }
