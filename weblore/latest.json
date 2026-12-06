@@ -1,11 +1,11 @@
 {
-  "version": "0.5.63",
-  "notes": "새 화면 틀: 플래너(주간 계획 · 한 해 계획 · 할 일 보드) · 아이디어(아이디어 보드 · 자료 모음 · 질문 정리), 작품에 맞는 틀이 맨 위 · 저장소: 다른 작품과 같은 저장소를 단추 하나로(열쇠 다시 넣지 않음) · 열쇠 복사 단추 · 저장소에서 가져오기: 작품 목록 바로 보기, 이 기기에 있는 작품은 열기 (PC ↔ 휴대폰)",
-  "pub_date": "2026-12-05T12:58:17.288Z",
+  "version": "0.5.64",
+  "notes": "작품 바로가기: PC 바탕화면 · 휴대폰 홈 화면에 작품 아이콘을 만들어 누르면 그 작품이 바로 열려요 (작품 이름 오른쪽 클릭 · 길게 누르기, 또는 작품 메뉴 → 바로가기 만들기)",
+  "pub_date": "2026-12-06T16:37:37.341Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmZONGRKNnowVHFjNlB5VG5kS2FTZStTbzhrTmJLdGlmUTFyWllHNnNvYUZTdk9BZ3U2cTZjVms0VnpKdWIzNzQ0d3d4azYrRlpuVWNlYjJXU0NEb2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc1NDc3CWZpbGU6V2VibG9yZV8wLjUuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MwpDbm83VFMzbHNXZUp0VFZUK3YrWnBBbkpGNVdGcW92MzlQQnRIT293N2h0TnVlWDVzcEpBWGJQOEU3aFVXUll4TjRLR1pySldGZ0dQTXBsaWYwNzhCUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.63/Weblore_0.5.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlE2VG1QekJEdDhqSjZrOGNIcTNmQmxmakErSTZDVElKZmVQS1RqZWNoaWlRT2Z2TVV2aDR2OWtJbVNqUm9OMURack4yK3RPdWd3Zmd4OFUzcUpnREFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MDM5CWZpbGU6V2VibG9yZV8wLjUuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NApkTDdHMTZMMDR2dmZiUGdlUVEwUTEvZHJOc2tybE4rTWloZVYxcXNEYU1tMHFrSEUwT0ZFcjdOTWlscFdtVHEyQndaWVpXZnlkKzUvdFdiR3lrdUJEZz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.64/Weblore_0.5.64_x64-setup.exe"
     }
   }
 }
