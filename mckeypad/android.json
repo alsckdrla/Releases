@@ -1,9 +1,9 @@
 {
-  "code": 54,
-  "version": "0.1.54",
-  "notes": "⌫ 나누기 옵션(⇠ 한 단위씩 · ⌫ 한 글자씩, 좌우 바꾸기, 밀기 쓸 키 선택), 영문 글자 키 꾹 누르기 = 위로 밀기 문자",
-  "pub_date": "2026-12-06T03:41:54+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.54/mcKeypad_0.1.54.apk",
-  "sha256": "a3e68431796fdb7223e794fd3a0ea16596354e7a6692dad6318378c89cb6402a",
-  "size": 2015210
+  "code": 55,
+  "version": "0.1.55",
+  "notes": "⌫ 나누기는 천지인 키판에서만(영문·기호·숫자판·음성 패널은 ⌫ 하나)",
+  "pub_date": "2026-12-06T15:59:16+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.55/mcKeypad_0.1.55.apk",
+  "sha256": "eed58d9deb42fb426c7bc5132befa2c66814daec10836a76e59d16b21d4ade45",
+  "size": 2015390
 }
