@@ -1,9 +1,9 @@
 {
-  "code": 53,
-  "version": "0.1.53",
-  "notes": "영문 자판 밀기 문자를 짝으로 배치: g 위 - 아래 _, h = +, j ( ), k ' 와 큰따옴표, l ; :, z / \\, f ! ?, s $ ₩ 등",
-  "pub_date": "2026-12-04T12:04:01+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.53/mcKeypad_0.1.53.apk",
-  "sha256": "67b7ccba420120c06ad85c638e9bdac477b5902d0819850fb713498a446611b5",
-  "size": 2008686
+  "code": 54,
+  "version": "0.1.54",
+  "notes": "⌫ 나누기 옵션(⇠ 한 단위씩 · ⌫ 한 글자씩, 좌우 바꾸기, 밀기 쓸 키 선택), 영문 글자 키 꾹 누르기 = 위로 밀기 문자",
+  "pub_date": "2026-12-06T03:41:54+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.54/mcKeypad_0.1.54.apk",
+  "sha256": "a3e68431796fdb7223e794fd3a0ea16596354e7a6692dad6318378c89cb6402a",
+  "size": 2015210
 }
