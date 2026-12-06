@@ -1,9 +1,9 @@
 {
-  "code": 56,
-  "version": "0.1.56",
-  "notes": "파도·모래 긋기·유리 닦기 효과음이 새 소리로 바뀌었고, 칠 때마다 다른 소리가 나요.",
-  "pub_date": "2026-12-06T04:29:11+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.56/DogleDogle_0.1.56_test.apk",
-  "sha256": "846a0bdc30980b152015a9beaaed46c495c4727b1c5c00b9c4ebaf0f973b3125",
-  "size": 177458700
+  "code": 57,
+  "version": "0.1.57",
+  "notes": "모래·유리에 그을 때마다 소리가 나고 손 떼면 멈춰요, 입김 소리와 파도 끝 페이드아웃",
+  "pub_date": "2026-12-06T16:42:45+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.57/DogleDogle_0.1.57_test.apk",
+  "sha256": "0df1fc9d1b16af73b2532cc5b5381fce9b1cc241ec3261c7a93749b31737e8cd",
+  "size": 177660924
 }
