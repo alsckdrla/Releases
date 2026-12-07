@@ -1,8 +1,8 @@
 {
-  "version": "0.5.66",
-  "notes": "그룹은 자리마다: 연결 복사본을 그룹에 넣어도 다른 곳의 원래 카드가 풍선에 끌려 들어오지 않아요 (예전에 묶은 그룹은 원래 자리를 '그룹에서 빼기' 한 번)",
-  "pub_date": "2026-12-07T05:21:33.803Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.66/Weblore_0.5.66_android.apk",
-  "sha256": "829d99394d4ac618e253fdad109acbc58df84dbe45f0dd03fca8e0117b8bd92b",
+  "version": "0.5.67",
+  "notes": "그룹 풍선: 기본은 모가 둥근 네모 (다른 카드를 덮을 때만 다각형) · 제목 '이름 (카드 수)' · 제목표나 경계선을 잡고 끌면 그룹째 옮기기 · 선택 박스가 제목표에 걸치면 그 그룹 카드 모두 고르기",
+  "pub_date": "2026-12-07T05:39:40.382Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.67/Weblore_0.5.67_android.apk",
+  "sha256": "d11a2cc1a49cc7d13b4177623ad75a53e1ffcea3a65d84a87e9a64df9e1674e3",
   "size": 25115524
 }

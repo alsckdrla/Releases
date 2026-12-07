@@ -1,11 +1,11 @@
 {
-  "version": "0.5.66",
-  "notes": "그룹은 자리마다: 연결 복사본을 그룹에 넣어도 다른 곳의 원래 카드가 풍선에 끌려 들어오지 않아요 (예전에 묶은 그룹은 원래 자리를 '그룹에서 빼기' 한 번)",
-  "pub_date": "2026-12-07T05:21:33.803Z",
+  "version": "0.5.67",
+  "notes": "그룹 풍선: 기본은 모가 둥근 네모 (다른 카드를 덮을 때만 다각형) · 제목 '이름 (카드 수)' · 제목표나 경계선을 잡고 끌면 그룹째 옮기기 · 선택 박스가 제목표에 걸치면 그 그룹 카드 모두 고르기",
+  "pub_date": "2026-12-07T05:39:40.382Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmVETUN3bzRVeG9iYS90eFQrU21pbTByaDZpUDhjOHZzNDVaMmxPenhsRHFPbEZyNzNvNEpaZ21FVk9aUTN1bUxIU1JGZldDU25UTWVBckMvbWJIclFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIwODc2CWZpbGU6V2VibG9yZV8wLjUuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NgpwL3hxN3J6MHAyWFl3c2FldTlBNitFeXBnWHlEcUZYbHV1YnV2aUM2VnN2c3kreE1aNlJ3Y1AzcjZCSGxibHAvSEV1N2hzQjdORXY1aEZhN2RDam5Bdz09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.66/Weblore_0.5.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlpaZkttZCttZ1M3V01ibm1kL0Q5SzB0WVdFWGJNNi94cGFURExVbndDbllnS2QvTE9sb2tQSzBjeU9Kbm80REZaZldZUnUzK2xYNU1hT1YwQVhKVlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxOTYzCWZpbGU6V2VibG9yZV8wLjUuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NwpYbFNuMlZWK1RWZ3JNeTNRRGhMeWVsQlAzWXdjUVo2MVFUUmxHQS96eGRnRmM0RG55Z1c4WHpzRmZ0cnRYMldTd2J2MUk3V2E0WlNlcUJtQmgvczdEdz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.67/Weblore_0.5.67_x64-setup.exe"
     }
   }
 }
