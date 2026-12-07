@@ -1,9 +1,9 @@
 {
-  "code": 60,
-  "version": "0.1.60",
-  "notes": "로고 주변 반짝이와 책 위 데코가 묶음끼리 살짝 위아래로 둥실둥실, 로고 글자를 누르면 글자를 읽어 줘요",
-  "pub_date": "2026-12-07T15:29:52+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.60/DogleDogle_0.1.60_test.apk",
-  "sha256": "6eb6d358082ae9a66cbf2c2e989ff9a5c8e01fe15abef07bd192b953e2c97984",
-  "size": 178628616
+  "code": 61,
+  "version": "0.1.61",
+  "notes": "로고의 '글'도 새 목소리로 읽어 줘요",
+  "pub_date": "2026-12-07T15:48:04+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.61/DogleDogle_0.1.61_test.apk",
+  "sha256": "625d8a1e5693508153d42e57f6a52fe7f280ae39a1f0cb561620a1fa7fcec2cd",
+  "size": 178632636
 }
