@@ -1,8 +1,8 @@
 {
-  "version": "0.5.68",
-  "notes": "그룹 색 · 경계선 종류(실선 · 점선 · 이중선) 고르기, Alt+끌기로 카드를 그룹에 넣기 · 빼기, 모아보기에서 그룹 안 배치 그대로, 그룹끼리 정렬, 줄인 화면에서 빈 곳 눌러 그룹 선택 풀기",
-  "pub_date": "2026-12-07T06:44:27.182Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.68/Weblore_0.5.68_android.apk",
-  "sha256": "1e5a280d838627bbd03a36c9c7c3b0e7dd0e8865534635ff66e9c5a483f96f10",
-  "size": 25115528
+  "version": "0.5.69",
+  "notes": "지도에서 그룹 접기 (접힌 상자 · 플러그로 선 잇기), 그룹 안 그룹 경계선 띄우기, 카드 겉면에 제목 · 내용 · 그림 고르기 (그림만 카드 · 그림 여러 장)",
+  "pub_date": "2026-12-07T07:36:05.328Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.69/Weblore_0.5.69_android.apk",
+  "sha256": "de776c4d546929c23906a2805b2e38fd391dae6320c7decaeee03ad782ce1f6e",
+  "size": 25119628
 }

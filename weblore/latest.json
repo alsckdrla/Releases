@@ -1,11 +1,11 @@
 {
-  "version": "0.5.68",
-  "notes": "그룹 색 · 경계선 종류(실선 · 점선 · 이중선) 고르기, Alt+끌기로 카드를 그룹에 넣기 · 빼기, 모아보기에서 그룹 안 배치 그대로, 그룹끼리 정렬, 줄인 화면에서 빈 곳 눌러 그룹 선택 풀기",
-  "pub_date": "2026-12-07T06:44:27.182Z",
+  "version": "0.5.69",
+  "notes": "지도에서 그룹 접기 (접힌 상자 · 플러그로 선 잇기), 그룹 안 그룹 경계선 띄우기, 카드 겉면에 제목 · 내용 · 그림 고르기 (그림만 카드 · 그림 여러 장)",
+  "pub_date": "2026-12-07T07:36:05.328Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlVvcUQxZ3BQbTZUaFZJbDAySkgrcVA5VXIzT2hGTWhON2gwVnpHRlI4MDlmdmJRYjZtbENRRnovQ1hoUFF0bS95aFI4Q21YSzZRL2JlcXI2djlZQ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1ODUwCWZpbGU6V2VibG9yZV8wLjUuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42OAo1MXNZKzBTQkExQ0RHdzVRWWE4enI0UCs0NWkvY0J6WFlNQ2toclBXYllMZ1J5SjRiVkdmYkswb0VlUkptNy90M2JqVEwvaE43L29EYjNCOXZsUzJDQT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.68/Weblore_0.5.68_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlJRVjYzUXRhemJhWU5NekpMc1hPQzZMYnhrcHNLLytHblM4L1VWc3ZIb2RkTVgyenN0Nm5hRVVaVVdDUFVMNUk3VFBwb1dIVEFnSzZIVUZUcE5jT3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4OTQ2CWZpbGU6V2VibG9yZV8wLjUuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42OQpta25FdW1SR2FER2wwbkJ5aGJ2UVhzbVlpb3JZVWo4eE1WYUFwQUltWEVqZlMvZlpTcWV3anA1c3Q3MDhWbHpkTEJkVXlMZlRDS2t1UHJ0UTNjTHFDUT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.69/Weblore_0.5.69_x64-setup.exe"
     }
   }
 }
