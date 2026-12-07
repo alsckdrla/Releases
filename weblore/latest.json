@@ -1,11 +1,11 @@
 {
-  "version": "0.5.67",
-  "notes": "그룹 풍선: 기본은 모가 둥근 네모 (다른 카드를 덮을 때만 다각형) · 제목 '이름 (카드 수)' · 제목표나 경계선을 잡고 끌면 그룹째 옮기기 · 선택 박스가 제목표에 걸치면 그 그룹 카드 모두 고르기",
-  "pub_date": "2026-12-07T05:39:40.382Z",
+  "version": "0.5.68",
+  "notes": "그룹 색 · 경계선 종류(실선 · 점선 · 이중선) 고르기, Alt+끌기로 카드를 그룹에 넣기 · 빼기, 모아보기에서 그룹 안 배치 그대로, 그룹끼리 정렬, 줄인 화면에서 빈 곳 눌러 그룹 선택 풀기",
+  "pub_date": "2026-12-07T06:44:27.182Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlpaZkttZCttZ1M3V01ibm1kL0Q5SzB0WVdFWGJNNi94cGFURExVbndDbllnS2QvTE9sb2tQSzBjeU9Kbm80REZaZldZUnUzK2xYNU1hT1YwQVhKVlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxOTYzCWZpbGU6V2VibG9yZV8wLjUuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NwpYbFNuMlZWK1RWZ3JNeTNRRGhMeWVsQlAzWXdjUVo2MVFUUmxHQS96eGRnRmM0RG55Z1c4WHpzRmZ0cnRYMldTd2J2MUk3V2E0WlNlcUJtQmgvczdEdz09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.67/Weblore_0.5.67_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlVvcUQxZ3BQbTZUaFZJbDAySkgrcVA5VXIzT2hGTWhON2gwVnpHRlI4MDlmdmJRYjZtbENRRnovQ1hoUFF0bS95aFI4Q21YSzZRL2JlcXI2djlZQ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1ODUwCWZpbGU6V2VibG9yZV8wLjUuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42OAo1MXNZKzBTQkExQ0RHdzVRWWE4enI0UCs0NWkvY0J6WFlNQ2toclBXYllMZ1J5SjRiVkdmYkswb0VlUkptNy90M2JqVEwvaE43L29EYjNCOXZsUzJDQT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.68/Weblore_0.5.68_x64-setup.exe"
     }
   }
 }
