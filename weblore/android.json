@@ -1,8 +1,8 @@
 {
-  "version": "0.5.64",
-  "notes": "작품 바로가기: PC 바탕화면 · 휴대폰 홈 화면에 작품 아이콘을 만들어 누르면 그 작품이 바로 열려요 (작품 이름 오른쪽 클릭 · 길게 누르기, 또는 작품 메뉴 → 바로가기 만들기)",
-  "pub_date": "2026-12-06T16:37:37.341Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.64/Weblore_0.5.64_android.apk",
-  "sha256": "39192ebd1ddf03b60d31f9d3ee400671e8e973206b07a4f96a3a52e0bfafc3bb",
-  "size": 25111176
+  "version": "0.5.65",
+  "notes": "카드 크기 복사 · 붙여넣기: 카드 한 장의 크기(글자 포함)를 복사해 여러 장에 한 번에 (오른쪽 클릭 · 길게 누르기 → 크기 복사 / 크기 붙여넣기, PC 는 Ctrl+Alt+C · V) · PC 에서 모서리를 그냥 끌면 상자만, Shift + 끌기 = 글자도 함께",
+  "pub_date": "2026-12-07T04:23:08.161Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.65/Weblore_0.5.65_android.apk",
+  "sha256": "0b974347a00eb4f3bb5abd86a2bd3044ae0c820e5d7cc98daea432175803b2b2",
+  "size": 25115528
 }
