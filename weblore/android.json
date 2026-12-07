@@ -1,8 +1,8 @@
 {
-  "version": "0.5.65",
-  "notes": "카드 크기 복사 · 붙여넣기: 카드 한 장의 크기(글자 포함)를 복사해 여러 장에 한 번에 (오른쪽 클릭 · 길게 누르기 → 크기 복사 / 크기 붙여넣기, PC 는 Ctrl+Alt+C · V) · PC 에서 모서리를 그냥 끌면 상자만, Shift + 끌기 = 글자도 함께",
-  "pub_date": "2026-12-07T04:23:08.161Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.65/Weblore_0.5.65_android.apk",
-  "sha256": "0b974347a00eb4f3bb5abd86a2bd3044ae0c820e5d7cc98daea432175803b2b2",
-  "size": 25115528
+  "version": "0.5.66",
+  "notes": "그룹은 자리마다: 연결 복사본을 그룹에 넣어도 다른 곳의 원래 카드가 풍선에 끌려 들어오지 않아요 (예전에 묶은 그룹은 원래 자리를 '그룹에서 빼기' 한 번)",
+  "pub_date": "2026-12-07T05:21:33.803Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.66/Weblore_0.5.66_android.apk",
+  "sha256": "829d99394d4ac618e253fdad109acbc58df84dbe45f0dd03fca8e0117b8bd92b",
+  "size": 25115524
 }
