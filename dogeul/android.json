@@ -1,9 +1,9 @@
 {
-  "code": 58,
-  "version": "0.1.58",
-  "notes": "유리 낙서에서 두 손가락으로 입김을 낼 때도 작게 \"하~\" 소리가 나요",
-  "pub_date": "2026-12-06T17:17:26+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.58/DogleDogle_0.1.58_test.apk",
-  "sha256": "c2e41aaeeb2ab5c4418f4ae1c4e0e57548928c9f25770e4864c8aad30cd0413f",
-  "size": 177659352
+  "code": 59,
+  "version": "0.1.59",
+  "notes": "배우기 책이 그림처럼 펼쳐져요: 닫힌 책이 V자로 벌어지고, 낱장이 책뿌리에서 따라 나오며 활짝 펴져요",
+  "pub_date": "2026-12-07T15:03:44+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.59/DogleDogle_0.1.59_test.apk",
+  "sha256": "fef3d5a4a82deac54168acbcad29e9e0ca7b5842245a680c484889b656f83fa9",
+  "size": 178627536
 }
