@@ -1,9 +1,9 @@
 {
-  "code": 63,
-  "version": "0.1.63",
-  "notes": "시작 화면의 큰 도글이와 작은 도글이를 손가락으로 집어 옮길 수 있어요. 너무 높이 올리면 손에서 쏙 빠져 떨어져요",
-  "pub_date": "2026-12-08T03:56:34+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.63/DogleDogle_0.1.63_test.apk",
-  "sha256": "066ca4a5752727a8d0f3e2d670e57da59ae58d6edfc45d50cac244a801a41cae",
-  "size": 178652184
+  "code": 64,
+  "version": "0.1.64",
+  "notes": "놀기 화면이 새로 바뀌었어요. 큰 종이컵이 뒤로 넘어지고, 도글이들이 깜짝 놀라고, 데코가 펑 터지며 카드 4장이 나와요. 뒤에서는 작은 도글이와 큰 도글이가 컵을 번갈아 밀며 놀아요. 왼쪽 버튼들은 화면이 바뀔 때 위에서 콩! 떨어지고, 놀기·낙서하기에도 낱말 도감·달력 버튼이 생겼어요",
+  "pub_date": "2026-12-08T12:05:43+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.64/DogleDogle_0.1.64_test.apk",
+  "sha256": "930ca0895ce8076a396c715bdeab7ce94b00ebe63c27962bbf6c627c3d6c8206",
+  "size": 179031275
 }
