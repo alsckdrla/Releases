@@ -1,9 +1,9 @@
 {
-  "code": 65,
-  "version": "0.1.65",
-  "notes": "놀기 화면의 큰 종이컵이 처음부터 노란색이에요. 뒤집혀 서 있다가 더 빨리 넘어져요",
-  "pub_date": "2026-12-08T12:24:23+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.65/DogleDogle_0.1.65_test.apk",
-  "sha256": "b4db5413b9ec049f23e672f574388d19f0b660457c4178b0e7ac17f98d3566ef",
-  "size": 179030199
+  "code": 66,
+  "version": "0.1.66",
+  "notes": "놀기 화면의 작은 도글이와 큰 도글이를 톡 누르면 깜짝 점프하거나 꼼지락꼼지락 흔들며 웃어요",
+  "pub_date": "2026-12-08T12:56:33+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.66/DogleDogle_0.1.66_test.apk",
+  "sha256": "f9c68b73aa7eec107198bf24d2814ef2a52692df2dc7763487640134fc23104c",
+  "size": 179040871
 }
