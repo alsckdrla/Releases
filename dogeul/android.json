@@ -1,9 +1,9 @@
 {
-  "code": 62,
-  "version": "0.1.62",
-  "notes": "배우기 아래 글 쓰는 도글이가 그림처럼 서서 연필로 종이에 쓰고, 큰 도글이는 뒤에서 지켜봐요",
-  "pub_date": "2026-12-08T02:22:07+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.62/DogleDogle_0.1.62_test.apk",
-  "sha256": "1a7676c62d3702a158c6c6423aa7c4d556308e6ffa0ec3312e5321384f2e44c2",
-  "size": 178637036
+  "code": 63,
+  "version": "0.1.63",
+  "notes": "시작 화면의 큰 도글이와 작은 도글이를 손가락으로 집어 옮길 수 있어요. 너무 높이 올리면 손에서 쏙 빠져 떨어져요",
+  "pub_date": "2026-12-08T03:56:34+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.63/DogleDogle_0.1.63_test.apk",
+  "sha256": "066ca4a5752727a8d0f3e2d670e57da59ae58d6edfc45d50cac244a801a41cae",
+  "size": 178652184
 }
