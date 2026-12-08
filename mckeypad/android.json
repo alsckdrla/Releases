@@ -1,9 +1,9 @@
 {
-  "code": 56,
-  "version": "0.1.56",
-  "notes": "가로모드 나누기(설정에서 켜기): 가로로 돌리면 키판이 좌우로 갈라짐, 겹치는 줄 천지인 0~3 · 영문 0/2/4",
-  "pub_date": "2026-12-08T14:48:36+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.56/mcKeypad_0.1.56.apk",
-  "sha256": "536ad44741bae63f7be5ce260914fe9583cca406d83de6265f15ad1d0f6538c0",
-  "size": 2024434
+  "code": 57,
+  "version": "0.1.57",
+  "notes": "가로모드 나누기 한쪽 폭 조절(화면의 25~48%, 기본 42%)",
+  "pub_date": "2026-12-08T15:12:26+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.57/mcKeypad_0.1.57.apk",
+  "sha256": "ed58b12aa58e08ea107520a4d2fd49e97cb4f7091743078d638532785e5a1d93",
+  "size": 2026794
 }
