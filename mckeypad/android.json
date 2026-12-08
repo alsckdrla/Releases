@@ -1,9 +1,9 @@
 {
-  "code": 55,
-  "version": "0.1.55",
-  "notes": "⌫ 나누기는 천지인 키판에서만(영문·기호·숫자판·음성 패널은 ⌫ 하나)",
-  "pub_date": "2026-12-06T15:59:16+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.55/mcKeypad_0.1.55.apk",
-  "sha256": "eed58d9deb42fb426c7bc5132befa2c66814daec10836a76e59d16b21d4ade45",
-  "size": 2015390
+  "code": 56,
+  "version": "0.1.56",
+  "notes": "가로모드 나누기(설정에서 켜기): 가로로 돌리면 키판이 좌우로 갈라짐, 겹치는 줄 천지인 0~3 · 영문 0/2/4",
+  "pub_date": "2026-12-08T14:48:36+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.56/mcKeypad_0.1.56.apk",
+  "sha256": "536ad44741bae63f7be5ce260914fe9583cca406d83de6265f15ad1d0f6538c0",
+  "size": 2024434
 }
