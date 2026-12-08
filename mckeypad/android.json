@@ -1,9 +1,9 @@
 {
-  "code": 58,
-  "version": "0.1.58",
-  "notes": "입력 중 글자 보기(자판 위 한 줄, 설정에서 켜기), 가로모드 나누기 한쪽 폭 기본 30%",
-  "pub_date": "2026-12-08T15:41:33+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.58/mcKeypad_0.1.58.apk",
-  "sha256": "30eefd5222084b5144dec4da444a484a47169e758784e1d3f619456cabc0f004",
-  "size": 2028538
+  "code": 59,
+  "version": "0.1.59",
+  "notes": "입력 중 글자 보기 줄을 툴바 위(키보드 맨 위)로 옮김",
+  "pub_date": "2026-12-08T16:43:54+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.59/mcKeypad_0.1.59.apk",
+  "sha256": "95c48fee718fc65505e5f674f4a770800445e3ebdea36e9641d179c08216b601",
+  "size": 2028570
 }
