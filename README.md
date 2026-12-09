@@ -28,3 +28,10 @@
 - 안드로이드 휴대폰 처음 설치: [0.2.5 APK](https://github.com/alsckdrla/Releases/releases/download/streamdownloader-v0.2.5/StreamDownloader_0.2.5.apk) (휴대폰에서 받아 열기 → "이 출처 허용" → 설치)
 - 설치한 뒤에는 앱 화면이 새 판을 알려 주고 스스로 업데이트합니다 (`streamdownloader/android.json`)
 <!-- /streamdownloader -->
+
+<!-- chajapix -->
+## ChajaPix (사진·파일 찾기)
+
+- PC(Windows 10·11, 64비트) 처음 설치: [최신 설치 파일](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix_latest_x64-setup.exe) (관리자 권한 없이 사용자 폴더에 설치)
+- 설치한 뒤에는 앱이 새 판을 알려 주고 스스로 업데이트합니다 (`chajapix/latest.json`)
+<!-- /chajapix -->
