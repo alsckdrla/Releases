@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.4",
-    "notes":  "모아보기에서 태그·별점·메모·날짜·장소 달기(오른쪽 클릭·단축키), 모아보기·처음 화면 옆 파일 패널(F4), 어디서든 F3으로 파일·태그·모아보기·명령 찾기",
-    "pub_date":  "2026-12-09T10:03:15Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.4/ChajaPix_0.1.4_x64-setup.exe",
-    "sha256":  "ca141abd560d9386c80fd3a30d3000d6c3742ccb2a100178cb51cf32d9574299",
-    "size":  14731860
+    "version":  "0.1.5",
+    "notes":  "모아보기를 마지막 자리·확대로 열기, 시작할 때 카드를 찾을 수 없음 대신 바로 찾기(찾는 중 표시), 처음 화면 카드 크기(슬라이더·Ctrl+휠)",
+    "pub_date":  "2026-12-09T10:48:20Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.5/ChajaPix_0.1.5_x64-setup.exe",
+    "sha256":  "9ec7c4f2108ce4e3601d5e45e026a659b33805662ef98ba597a4a397da4d4b09",
+    "size":  14734621
 }
