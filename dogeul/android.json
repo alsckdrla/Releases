@@ -1,9 +1,9 @@
 {
-  "code": 66,
-  "version": "0.1.66",
-  "notes": "놀기 화면의 작은 도글이와 큰 도글이를 톡 누르면 깜짝 점프하거나 꼼지락꼼지락 흔들며 웃어요",
-  "pub_date": "2026-12-08T12:56:33+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.66/DogleDogle_0.1.66_test.apk",
-  "sha256": "f9c68b73aa7eec107198bf24d2814ef2a52692df2dc7763487640134fc23104c",
-  "size": 179040871
+  "code": 67,
+  "version": "0.1.67",
+  "notes": "유리 낙서 창밖에 단풍잎이 떨어지고 가끔 유리에 붙어요. 끌거나 휙 던지고, 입김으로 날려요. 창밖으로 UFO와 욕조·수박 같은 것도 가끔 지나가요. 모래놀이·유리 낙서에 사진 버튼이 생겼어요",
+  "pub_date": "2026-12-09T02:34:05+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.67/DogleDogle_0.1.67_test.apk",
+  "sha256": "aa9ce8ec03ad3b3ee8fc03c68737245ca545835a15df30ca42265303cfe121c7",
+  "size": 190644410
 }
