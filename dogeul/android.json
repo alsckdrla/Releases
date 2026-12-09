@@ -1,9 +1,9 @@
 {
-  "code": 67,
-  "version": "0.1.67",
-  "notes": "유리 낙서 창밖에 단풍잎이 떨어지고 가끔 유리에 붙어요. 끌거나 휙 던지고, 입김으로 날려요. 창밖으로 UFO와 욕조·수박 같은 것도 가끔 지나가요. 모래놀이·유리 낙서에 사진 버튼이 생겼어요",
-  "pub_date": "2026-12-09T02:34:05+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.67/DogleDogle_0.1.67_test.apk",
-  "sha256": "aa9ce8ec03ad3b3ee8fc03c68737245ca545835a15df30ca42265303cfe121c7",
-  "size": 190644410
+  "code": 68,
+  "version": "0.1.68",
+  "notes": "판에 새 글자를 만들어도 도글이 목소리로 읽어 줘요(글자 2,126개 새로 녹음). 유리 낙서 창밖 낙엽이 한두 장씩만 떨어지고, 바람이 불면 바람 쪽 잎부터 저마다 다르게 날려요. UFO는 더 가끔 나와요",
+  "pub_date": "2026-12-09T13:10:16+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.68/DogleDogle_0.1.68_test.apk",
+  "sha256": "b03b078f5d7651b7fca018edbaf957f76d8b56b5fa21c058f21a8e3ec8036a09",
+  "size": 197622781
 }
