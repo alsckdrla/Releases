@@ -1,9 +1,9 @@
 {
-  "code": 68,
-  "version": "0.1.68",
-  "notes": "판에 새 글자를 만들어도 도글이 목소리로 읽어 줘요(글자 2,126개 새로 녹음). 유리 낙서 창밖 낙엽이 한두 장씩만 떨어지고, 바람이 불면 바람 쪽 잎부터 저마다 다르게 날려요. UFO는 더 가끔 나와요",
-  "pub_date": "2026-12-09T13:10:16+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.68/DogleDogle_0.1.68_test.apk",
-  "sha256": "b03b078f5d7651b7fca018edbaf957f76d8b56b5fa21c058f21a8e3ec8036a09",
-  "size": 197622781
+  "code": 69,
+  "version": "0.1.69",
+  "notes": "잘 안 되던 글자 36개(턍·뵐·뢍 등)를 소리 나는 대로 녹음해 빠르게 다듬어 다시 넣었어요",
+  "pub_date": "2026-12-09T16:01:26+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.69/DogleDogle_0.1.69_test.apk",
+  "sha256": "d35a752e7d806d166df08a3e6bf2b6b1e4049ab7dc16984446bdb65183cdc818",
+  "size": 197630485
 }
