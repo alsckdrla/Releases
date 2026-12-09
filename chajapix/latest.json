@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.1",
-    "notes":  "자동 업데이트 확인용 판 (바뀐 기능 없음)",
-    "pub_date":  "2026-12-09T01:46:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.1/ChajaPix_0.1.1_x64-setup.exe",
-    "sha256":  "9aee030743c2a8c5fe42dd60e5d9ff564ab9981e1486292fefac459a01581850",
-    "size":  19240854
+    "version":  "0.1.2",
+    "notes":  "업데이트 뒤 받은 설치 파일을 지우고, 설치 파일을 줄임(19MB → 15MB)",
+    "pub_date":  "2026-12-09T02:34:43Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.2/ChajaPix_0.1.2_x64-setup.exe",
+    "sha256":  "40678748f711d4f49cd6bb6c236b56a2ea8955ca776c40ede94098d1feef7d42",
+    "size":  14708966
 }
