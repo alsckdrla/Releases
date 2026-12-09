@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.5",
-    "notes":  "모아보기를 마지막 자리·확대로 열기, 시작할 때 카드를 찾을 수 없음 대신 바로 찾기(찾는 중 표시), 처음 화면 카드 크기(슬라이더·Ctrl+휠)",
-    "pub_date":  "2026-12-09T10:48:20Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.5/ChajaPix_0.1.5_x64-setup.exe",
-    "sha256":  "9ec7c4f2108ce4e3601d5e45e026a659b33805662ef98ba597a4a397da4d4b09",
-    "size":  14734621
+    "version":  "0.1.6",
+    "notes":  "모아보기 카드를 기억해 둔 경로·썸네일로 바로 그리기(\"찾을 수 없음\"은 확인이 끝난 뒤에만), 모아보기가 마지막 장면으로 열리지 않던 것 고침",
+    "pub_date":  "2026-12-09T11:08:38Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.6/ChajaPix_0.1.6_x64-setup.exe",
+    "sha256":  "87390a7b7603dd3bdb1ba8b23acbc79444b0d513851366a64e9cca42b7a867b3",
+    "size":  14729983
 }
