@@ -1,9 +1,9 @@
 {
-  "code": 69,
-  "version": "0.1.69",
-  "notes": "잘 안 되던 글자 36개(턍·뵐·뢍 등)를 소리 나는 대로 녹음해 빠르게 다듬어 다시 넣었어요",
-  "pub_date": "2026-12-09T16:01:26+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.69/DogleDogle_0.1.69_test.apk",
-  "sha256": "d35a752e7d806d166df08a3e6bf2b6b1e4049ab7dc16984446bdb65183cdc818",
-  "size": 197630485
+  "code": 70,
+  "version": "0.1.70",
+  "notes": "시작 화면 버튼 그림이 바뀌었어요: 책, 종이컵, 연필이 주인공이고 도글이는 한 마리씩 작게 나와요",
+  "pub_date": "2026-12-09T16:09:30+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.70/DogleDogle_0.1.70_test.apk",
+  "sha256": "3ff324964ad57c8615a7d3b7ca979ebbafbae0ae1d7e792355d261619433a73b",
+  "size": 197582753
 }
