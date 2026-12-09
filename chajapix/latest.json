@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.3",
-    "notes":  "폴더 보기에서 마우스 뒤로·앞으로 단추로 본 폴더를 오갑니다.",
-    "pub_date":  "2026-12-09T05:19:38Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.3/ChajaPix_0.1.3_x64-setup.exe",
-    "sha256":  "025c8350038a59238574c2e47a537bb904705c71aed1b2ab6ebadd620075351f",
-    "size":  14709796
+    "version":  "0.1.4",
+    "notes":  "모아보기에서 태그·별점·메모·날짜·장소 달기(오른쪽 클릭·단축키), 모아보기·처음 화면 옆 파일 패널(F4), 어디서든 F3으로 파일·태그·모아보기·명령 찾기",
+    "pub_date":  "2026-12-09T10:03:15Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.4/ChajaPix_0.1.4_x64-setup.exe",
+    "sha256":  "ca141abd560d9386c80fd3a30d3000d6c3742ccb2a100178cb51cf32d9574299",
+    "size":  14731860
 }
