@@ -36,3 +36,10 @@
 - 설치 없이 쓰기: [최신 포터블 ZIP](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix_latest_x64-portable.zip) (풀어서 `ChajaPix\ChajaPix.exe` 실행, 자료는 그 옆 `data` 폴더에. 새 판은 `data`를 그대로 두고 새 ZIP을 그 위에 풀기)
 - 설치한 뒤에는 앱이 새 판을 알려 주고 스스로 업데이트합니다 (`chajapix/latest.json`)
 <!-- /chajapix -->
+
+<!-- chajapix-phone -->
+### ChajaPix 휴대폰 앱 (안드로이드 9 이상)
+
+- [최신 APK](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix-phone_latest_arm64_v8a.apk): 휴대폰에서 받아 설치합니다(처음에 "출처를 알 수 없는 앱" 허용). PC의 "파일 → 휴대폰용 태그 내보내기…"로 만든 ZIP을 앱에서 가져오면 PC의 태그로 휴대폰 사진을 찾아 봅니다.
+- 설치한 뒤에는 앱이 새 판을 알려 주고 스스로 업데이트합니다 (`chajapix/phone-latest.json`)
+<!-- /chajapix-phone -->
