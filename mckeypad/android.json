@@ -1,9 +1,9 @@
 {
-  "code": 60,
-  "version": "0.1.60",
-  "notes": "입력 중 글자 보기: 커서를 옮기거나 지우기 밀기 때 줄 중간에서 글자 사이가 벌어지던 문제 수정. 그 줄을 탭하면 그 자리로 커서 이동, 끌면 선택, 두 번 탭하면 낱말 선택",
-  "pub_date": "2026-12-09T02:36:57+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.60/mcKeypad_0.1.60.apk",
-  "sha256": "69d896fcac2ab5dbd9f612342f8bb91e80c19e5a7b36ceec72a4fda5a6a487d5",
-  "size": 2029814
+  "code": 61,
+  "version": "0.1.61",
+  "notes": "음성 모드에서도 지우기 키 둘로 나누기: 한 단위씩 지우기와 한 글자씩 지우기 (설정 지우기 둘로 나누기를 켰을 때)",
+  "pub_date": "2026-12-10T00:45:40+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.61/mcKeypad_0.1.61.apk",
+  "sha256": "af8676e4a176020d396717d1ecb5758d4f272ff245c18141a06a741cfa4fe466",
+  "size": 2029802
 }
