@@ -1,9 +1,9 @@
 {
-  "code": 74,
-  "version": "0.1.74",
-  "notes": "배우기·놀기·낙서하기 화면 아래가 새 그림으로 바뀌었어요. 배우기는 큰 책 뒤에서 파란 도글이가 눈알을 빙글빙글 굴리고, 놀기는 도는 컵 테두리 위를 도글이들이 달리고, 낙서하기는 화이트보드 위에서 도글이 셋이 자석 글자를 들고 술래잡기해요. 페이지를 넘기면 로고와 양옆 버튼만 위에서 내려와요",
-  "pub_date": "2026-12-10T13:13:28+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.74/DogleDogle_0.1.74_test.apk",
-  "sha256": "bcf32f438448d42a5f823645e3d9f472afedeea1309bc4628f10f53d6e062322",
-  "size": 196566757
+  "code": 75,
+  "version": "0.1.75",
+  "notes": "배우기 책이 화면 폭에 맞게 양끝까지 보이고, 배우기·놀기·낙서하기에 구름이 흘러가고 산이 생겼어요",
+  "pub_date": "2026-12-10T15:26:25+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.75/DogleDogle_0.1.75_test.apk",
+  "sha256": "9c0916c865cd624755264ca752f15e056a8e9eb5c71c08b222667927f9dc9981",
+  "size": 196682129
 }
