@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.9",
-    "notes":  "그룹(프로젝트) 메모와 폴더 메모(폴더를 옮겨도 따라감), 쓰는 대로 저장. 옆 파일 탐색기에 자세히 목록 보기와 닫기 단추.",
-    "pub_date":  "2026-12-10T02:57:00Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.9/ChajaPix_0.1.9_x64-setup.exe",
-    "sha256":  "798a4bdb52643a5d016517888eb791979a6fc6be60472c2300c1883d75c92f42",
-    "size":  14833294
+    "version":  "0.1.10",
+    "notes":  "일괄 수정: 여러 파일을 골라 F2로 규칙에 따라 이름 바꾸기(미리 보기, Ctrl+Z로 한 번에 되돌리기), 고른 파일의 메모 한꺼번에 덧붙이기·찾아 바꾸기·지우기, 태그 한꺼번에 바꾸기·떼기·붙이기, 처음 화면에서 모아보기 여러 개를 다른 그룹으로 옮기기.",
+    "pub_date":  "2026-12-10T03:21:22Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.10/ChajaPix_0.1.10_x64-setup.exe",
+    "sha256":  "a8420f2d29415702871291b54bf1e03c69394befd0815dc721e30bc7b608786c",
+    "size":  14873888
 }
