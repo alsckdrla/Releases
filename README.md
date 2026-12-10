@@ -33,5 +33,6 @@
 ## ChajaPix (사진·파일 찾기)
 
 - PC(Windows 10·11, 64비트) 처음 설치: [최신 설치 파일](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix_latest_x64-setup.exe) (관리자 권한 없이 사용자 폴더에 설치)
+- 설치 없이 쓰기: [최신 포터블 ZIP](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix_latest_x64-portable.zip) (풀어서 `ChajaPix\ChajaPix.exe` 실행, 자료는 그 옆 `data` 폴더에. 새 판은 `data`를 그대로 두고 새 ZIP을 그 위에 풀기)
 - 설치한 뒤에는 앱이 새 판을 알려 주고 스스로 업데이트합니다 (`chajapix/latest.json`)
 <!-- /chajapix -->
