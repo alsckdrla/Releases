@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.11",
-    "notes":  "설치 없이 쓰는 포터블 ZIP을 함께 올립니다. 명령줄 창구: --search, --select, --open, --query(창 없이 JSON으로 검색 결과와 태그). 자세한 것은 ChajaPix.exe --help.",
-    "pub_date":  "2026-12-10T04:32:58Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.11/ChajaPix_0.1.11_x64-setup.exe",
-    "sha256":  "6a3a0bcf9c0730f7daf2fb9be165d9f9db7cbc2a0b8bba6347e51c2aa1dde0b3",
-    "size":  14880193
+    "version":  "0.1.12",
+    "notes":  "휴대폰 동기화: 파일 → 휴대폰 동기화…에서 휴대폰과 짝을 맺으면 휴대폰에서 고친 태그·별점·메모·장소가 와이파이로 들어옵니다",
+    "pub_date":  "2026-12-10T11:21:53Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.12/ChajaPix_0.1.12_x64-setup.exe",
+    "sha256":  "2ed0dffe3af726eed08723e0a87959d738583bd84a67d999d2b3aadc0dbdcdd8",
+    "size":  14945370
 }
