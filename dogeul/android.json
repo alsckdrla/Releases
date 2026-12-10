@@ -1,9 +1,9 @@
 {
-  "code": 71,
-  "version": "0.1.71",
-  "notes": "유리 낙서 창밖 낙엽이 물속처럼 느리지 않고 낙엽답게 떨어져요. 창밖으로는 낙엽과 UFO만 지나가요",
-  "pub_date": "2026-12-10T00:47:25+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.71/DogleDogle_0.1.71_test.apk",
-  "sha256": "66822216b7ea4af6f671babfe3fcb8a8c027ece82a4f3fa9071c8892c3ad8310",
-  "size": 195741576
+  "code": 72,
+  "version": "0.1.72",
+  "notes": "배우기·놀기 카드 그림이 새로 바뀌고, 낙서하기 화면도 연두 바탕에 그린 카드 세 장(보드 놀이, 모래 놀이, 유리 낙서)으로 바뀌었어요",
+  "pub_date": "2026-12-10T08:56:55+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.72/DogleDogle_0.1.72_test.apk",
+  "sha256": "5e72095f6bde47ae5eb4ec52a01da90b70ab3ad4f0e491665362da21445b1407",
+  "size": 195916025
 }
