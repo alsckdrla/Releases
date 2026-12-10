@@ -1,9 +1,9 @@
 {
-  "code": 70,
-  "version": "0.1.70",
-  "notes": "시작 화면 버튼 그림이 바뀌었어요: 책, 종이컵, 연필이 주인공이고 도글이는 한 마리씩 작게 나와요",
-  "pub_date": "2026-12-09T16:09:30+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.70/DogleDogle_0.1.70_test.apk",
-  "sha256": "3ff324964ad57c8615a7d3b7ca979ebbafbae0ae1d7e792355d261619433a73b",
-  "size": 197582753
+  "code": 71,
+  "version": "0.1.71",
+  "notes": "유리 낙서 창밖 낙엽이 물속처럼 느리지 않고 낙엽답게 떨어져요. 창밖으로는 낙엽과 UFO만 지나가요",
+  "pub_date": "2026-12-10T00:47:25+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.71/DogleDogle_0.1.71_test.apk",
+  "sha256": "66822216b7ea4af6f671babfe3fcb8a8c027ece82a4f3fa9071c8892c3ad8310",
+  "size": 195741576
 }
