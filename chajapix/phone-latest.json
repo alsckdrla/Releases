@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.0",
-    "notes":  "첫 판: PC에서 붙인 태그·별점·메모·장소로 휴대폰 사진 찾아 보기, 새 판 알림과 스스로 업데이트",
-    "pub_date":  "2026-12-10T08:30:05Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.0/ChajaPix-phone_0.1.0_arm64_v8a.apk",
-    "sha256":  "63adc69446e4a219733f4e0c776e49f7a49e57b0f54f80e8f9613f27aa91eb46",
-    "size":  23862586
+    "version":  "0.1.1",
+    "notes":  "휴대폰에서 태그·별점·메모·장소를 고치고 와이파이로 PC와 동기화(⋮ → PC와 짝 맺기…)",
+    "pub_date":  "2026-12-10T11:22:57Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.1/ChajaPix-phone_0.1.1_arm64_v8a.apk",
+    "sha256":  "fe20724c370f195ba6ee4c6f8f21c84c59b9ecf3a09c22c0091b9815482391d4",
+    "size":  24010042
 }
