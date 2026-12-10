@@ -1,9 +1,9 @@
 {
-  "code": 72,
-  "version": "0.1.72",
-  "notes": "배우기·놀기 카드 그림이 새로 바뀌고, 낙서하기 화면도 연두 바탕에 그린 카드 세 장(보드 놀이, 모래 놀이, 유리 낙서)으로 바뀌었어요",
-  "pub_date": "2026-12-10T08:56:55+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.72/DogleDogle_0.1.72_test.apk",
-  "sha256": "5e72095f6bde47ae5eb4ec52a01da90b70ab3ad4f0e491665362da21445b1407",
-  "size": 195916025
+  "code": 73,
+  "version": "0.1.73",
+  "notes": "새 앱 아이콘이 생겼어요(하늘색 바탕에 도글도글 글자와 둥근 도글이). 보드 놀이에서도 완성을 누르지 않고 사진 버튼으로 바로 사진을 찍을 수 있어요",
+  "pub_date": "2026-12-10T11:18:18+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.73/DogleDogle_0.1.73_test.apk",
+  "sha256": "2b14b227b4f1536d0896d7e45011ff30ae3f305a7beee29965b21f3f3e6ec6ed",
+  "size": 196209818
 }
