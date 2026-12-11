@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.12",
-    "notes":  "휴대폰 동기화: 파일 → 휴대폰 동기화…에서 휴대폰과 짝을 맺으면 휴대폰에서 고친 태그·별점·메모·장소가 와이파이로 들어옵니다",
-    "pub_date":  "2026-12-10T11:21:53Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.12/ChajaPix_0.1.12_x64-setup.exe",
-    "sha256":  "2ed0dffe3af726eed08723e0a87959d738583bd84a67d999d2b3aadc0dbdcdd8",
-    "size":  14945370
+    "version":  "0.1.13",
+    "notes":  "모아보기에서 확대하면 사진을 크게 다시 읽어 또렷하게 보입니다",
+    "pub_date":  "2026-12-11T01:21:12Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.13/ChajaPix_0.1.13_x64-setup.exe",
+    "sha256":  "e3435e35f3cb80e14c2f3452cb660e62c0d2e7122da6df794ccbfaba253d6a4d",
+    "size":  14946532
 }
