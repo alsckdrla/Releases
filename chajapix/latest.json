@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.20",
-    "notes":  "모아보기: 시작 직후 스캔 중에도 확대하면 또렷한 그림",
-    "pub_date":  "2026-12-11T11:29:14Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.20/ChajaPix_0.1.20_x64-setup.exe",
-    "sha256":  "a4efe28b8a9e03d275bb377515e96d3c2b9879ade13e885b6e6a2ef86db3b738",
-    "size":  15048732
+    "version":  "0.1.21",
+    "notes":  "새 창(Ctrl+N)으로 모든 파일을 창 여러 개로 보기, 결과·옆 탐색기에 끌어 놓아 옮기기·복사(탐색기처럼).",
+    "pub_date":  "2026-12-11T12:58:57Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.21/ChajaPix_0.1.21_x64-setup.exe",
+    "sha256":  "577dbf98312713992047900791d25f64c911ad2e72f5f2a1d5ed2f4cea416c3c",
+    "size":  15052765
 }
