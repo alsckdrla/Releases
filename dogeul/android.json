@@ -1,9 +1,9 @@
 {
-  "code": 79,
-  "version": "0.1.79",
-  "notes": "버튼을 누르면 작은 \"뽁\" 소리가 나요. 나갈 때는 \"다음에 또 하자!\", 배우기·놀기·낙서하기는 \"글자 배워 볼까?\"·\"재밌게 놀자!\"·\"어디에 낙서해 볼까?\"라고 말해요. 뒤로·다음·크게 같은 버튼은 이름을 말하지 않아요. 색칠하기는 메뉴에서 빠지고, 완성한 뒤 축하 화면에서 열어요. 시작 인사 \"왔어? 오늘은 뭐 하고 놀까?\"가 새로 생겼어요",
-  "pub_date": "2026-12-11T11:28:46+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.79/DogleDogle_0.1.79_test.apk",
-  "sha256": "11d86260d6230977a4f8bde01c142e6b3f73b135fc3e7dd231cf21f280c4f7df",
-  "size": 198095268
+  "code": 80,
+  "version": "0.1.80",
+  "notes": "버튼을 누르면 도글이가 버튼 이름을 끝까지 말한 다음에 놀이의 첫 낱말을 말해요(\"글자…\"에서 잘리지 않아요). 놀이에서 맞히면 칭찬을 다 듣고 다음 낱말로 넘어가요",
+  "pub_date": "2026-12-11T12:54:52+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.80/DogleDogle_0.1.80_test.apk",
+  "sha256": "09bf053766deda1b41d5d8e97211bdfdd300b0c12edc0fc662a4c745fa6f3f4f",
+  "size": 198102164
 }
