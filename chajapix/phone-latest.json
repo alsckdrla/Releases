@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.6",
-    "notes":  "기기끼리 여러 파일·폴더째 가져오기·보내기",
-    "pub_date":  "2026-12-11T11:19:56Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.6/ChajaPix-phone_0.1.6_arm64_v8a.apk",
-    "sha256":  "15e611cc8073814b3e7e70cfd63f4ad16a1b886e63b4a345bc4c2a5b71b92051",
-    "size":  30527570
+    "version":  "0.1.7",
+    "notes":  "모든 파일을 1–3칸으로 나눠 보기(세로 위아래·가로 좌우), 칸 사이 복사·옮기기와 기기로 보내기·가져오기, 즐겨찾기.",
+    "pub_date":  "2026-12-11T13:01:03Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.7/ChajaPix-phone_0.1.7_arm64_v8a.apk",
+    "sha256":  "45f140ca9c57cfbfedc0119dca9f405ba37af51c41da5c7b61ae3451a0489d78",
+    "size":  30605394
 }
