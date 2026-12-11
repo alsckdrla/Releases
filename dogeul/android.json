@@ -1,9 +1,9 @@
 {
-  "code": 76,
-  "version": "0.1.76",
-  "notes": "버튼을 누르면 도글이가 버튼 이름을 말해요. 자석 글자(예전 보드 놀이)·모래 놀이·유리 낙서 위쪽에 ✕가 생겨 누르면 낙서하기로 나가요. 사진을 찍은 뒤 화면이 하얗게 멈추던 것을 고쳤고, 배우기 책이 양끝까지 보이며, 앱 아이콘 바탕이 파스텔 파랑이 됐어요 (새 녹음 129줄)",
-  "pub_date": "2026-12-11T04:24:20+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.76/DogleDogle_0.1.76_test.apk",
-  "sha256": "c686701f74af5c66c6057ce45e4414566162649aeed4e081617b73d9a47de60a",
-  "size": 198049888
+  "code": 77,
+  "version": "0.1.77",
+  "notes": "배우기·놀기·낙서하기 왼쪽에 갤러리 버튼이 생겼어요. 찍은 사진을 크게 보고, 자석 글자 작품은 \"다시 놀기\"로 이어서 놀 수 있어요. 놀이 중에는 사진 버튼을 꾹 누르면 갤러리가 열려요. 달력은 오늘의 미션 줄 오른쪽 끝으로 옮겼어요",
+  "pub_date": "2026-12-11T05:21:00+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.77/DogleDogle_0.1.77_test.apk",
+  "sha256": "efd429f5ffc5422183b45baf755bf619598f5c6642adb5439ef8ea72ecc51237",
+  "size": 198058268
 }
