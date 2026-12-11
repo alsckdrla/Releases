@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.15",
-    "notes":  "윈도우와 함께 시작(설정 → 일반): 로그인할 때 트레이에서 색인을 미리 읽고 바뀐 것을 확인해, 창을 열면 바로 찾기. 창을 닫아도 트레이에서 계속 폴더를 지켜봄.",
-    "pub_date":  "2026-12-11T06:22:11Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.15/ChajaPix_0.1.15_x64-setup.exe",
-    "sha256":  "d6433580db8be2dc7fbe68a4574cd2bb838794b38a4a9883868c754a6e2b7402",
-    "size":  14967794
+    "version":  "0.1.16",
+    "notes":  "변경을 놓쳤을 수 있을 때만 전체 확인: 폴더 감시가 넘치거나 드라이브가 다시 꽂히면 그 드라이브를 모두 다시 읽어, 내용만 바뀐 파일의 크기·날짜도 맞춤.",
+    "pub_date":  "2026-12-11T06:37:16Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.16/ChajaPix_0.1.16_x64-setup.exe",
+    "sha256":  "4a918ebc7f27e1a57736e61129c120b0762b2daf7233794894c6aba2edebf7bd",
+    "size":  14966040
 }
