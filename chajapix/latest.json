@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.16",
-    "notes":  "변경을 놓쳤을 수 있을 때만 전체 확인: 폴더 감시가 넘치거나 드라이브가 다시 꽂히면 그 드라이브를 모두 다시 읽어, 내용만 바뀐 파일의 크기·날짜도 맞춤.",
-    "pub_date":  "2026-12-11T06:37:16Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.16/ChajaPix_0.1.16_x64-setup.exe",
-    "sha256":  "4a918ebc7f27e1a57736e61129c120b0762b2daf7233794894c6aba2edebf7bd",
-    "size":  14966040
+    "version":  "0.1.17",
+    "notes":  "NAS 사진(네트워크 드라이브 색인), 휴대폰 동기화에 모아보기 포함",
+    "pub_date":  "2026-12-11T07:14:20Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.17/ChajaPix_0.1.17_x64-setup.exe",
+    "sha256":  "b7b76645e91c12107bfae206979fc345c375d07c08a90c20a203db58a2b7af3c",
+    "size":  14966753
 }
