@@ -1,9 +1,9 @@
 {
-  "code": 77,
-  "version": "0.1.77",
-  "notes": "배우기·놀기·낙서하기 왼쪽에 갤러리 버튼이 생겼어요. 찍은 사진을 크게 보고, 자석 글자 작품은 \"다시 놀기\"로 이어서 놀 수 있어요. 놀이 중에는 사진 버튼을 꾹 누르면 갤러리가 열려요. 달력은 오늘의 미션 줄 오른쪽 끝으로 옮겼어요",
-  "pub_date": "2026-12-11T05:21:00+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.77/DogleDogle_0.1.77_test.apk",
-  "sha256": "efd429f5ffc5422183b45baf755bf619598f5c6642adb5439ef8ea72ecc51237",
-  "size": 198058268
+  "code": 78,
+  "version": "0.1.78",
+  "notes": "화면 버튼을 정리했어요. 따라 쓰기·놀이·유리 낙서에서 뒤로 버튼이 빠지고, 난이도는 시작·배우기·놀기·낙서하기에만 나와요. 메뉴의 이동 줄을 뺐고, 글자 재질·크기·모양은 \"글자 꾸미기\" 하나로 합쳤어요. 설정(자물쇠)이 화면 위로 사라지던 것도 고쳤어요",
+  "pub_date": "2026-12-11T06:36:19+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.78/DogleDogle_0.1.78_test.apk",
+  "sha256": "da9bc1bcbac496d56e114b51aaa9234fb798e30a03ea1476e5a17b88fc76e0e7",
+  "size": 198066716
 }
