@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.19",
-    "notes":  "기기끼리 여러 파일·폴더째 가져오기·보내기, 이미 있는 파일은 건너뜀",
-    "pub_date":  "2026-12-11T11:16:21Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.19/ChajaPix_0.1.19_x64-setup.exe",
-    "sha256":  "d3cc15ff485669c25cddfc4639f92f60566122ba7dd255a2ca24e665515478f6",
-    "size":  15049093
+    "version":  "0.1.20",
+    "notes":  "모아보기: 시작 직후 스캔 중에도 확대하면 또렷한 그림",
+    "pub_date":  "2026-12-11T11:29:14Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.20/ChajaPix_0.1.20_x64-setup.exe",
+    "sha256":  "a4efe28b8a9e03d275bb377515e96d3c2b9879ade13e885b6e6a2ef86db3b738",
+    "size":  15048732
 }
