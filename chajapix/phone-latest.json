@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.1",
-    "notes":  "휴대폰에서 태그·별점·메모·장소를 고치고 와이파이로 PC와 동기화(⋮ → PC와 짝 맺기…)",
-    "pub_date":  "2026-12-10T11:22:57Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.1/ChajaPix-phone_0.1.1_arm64_v8a.apk",
-    "sha256":  "fe20724c370f195ba6ee4c6f8f21c84c59b9ecf3a09c22c0091b9815482391d4",
-    "size":  24010042
+    "version":  "0.1.2",
+    "notes":  "모든 파일 탭: 폴더로 보기(뒤로·앞으로·위로·주소), 찾기·하위 폴더 포함, 종류 단추. 사진이 아닌 파일도 열기와 태그·별점·메모.",
+    "pub_date":  "2026-12-11T05:42:50Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.2/ChajaPix-phone_0.1.2_arm64_v8a.apk",
+    "sha256":  "c79319d5fe2259222d7761013c80c1fcffcf78f765956f6c14fa0d9bcf62902e",
+    "size":  24153590
 }
