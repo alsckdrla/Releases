@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.13",
-    "notes":  "모아보기에서 확대하면 사진을 크게 다시 읽어 또렷하게 보입니다",
-    "pub_date":  "2026-12-11T01:21:12Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.13/ChajaPix_0.1.13_x64-setup.exe",
-    "sha256":  "e3435e35f3cb80e14c2f3452cb660e62c0d2e7122da6df794ccbfaba253d6a4d",
-    "size":  14946532
+    "version":  "0.1.14",
+    "notes":  "모든 파일 쪽을 탐색기처럼: 뒤로·앞으로·위로 단추, 주소칸과 찾기 칸, 하위 폴더 포함. 수정한 때 분류(오늘·어제·지난주…). 휴대폰에만 있는 사진의 태그를 PC로.",
+    "pub_date":  "2026-12-11T05:21:33Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.14/ChajaPix_0.1.14_x64-setup.exe",
+    "sha256":  "1d5f907e566287500a3ba4a540a0b49e5316192a9f804374e1d7653d6d790aa5",
+    "size":  14964179
 }
