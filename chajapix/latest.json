@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.21",
-    "notes":  "새 창(Ctrl+N)으로 모든 파일을 창 여러 개로 보기, 결과·옆 탐색기에 끌어 놓아 옮기기·복사(탐색기처럼).",
-    "pub_date":  "2026-12-11T12:58:57Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.21/ChajaPix_0.1.21_x64-setup.exe",
-    "sha256":  "577dbf98312713992047900791d25f64c911ad2e72f5f2a1d5ed2f4cea416c3c",
-    "size":  15052765
+    "version":  "0.1.22",
+    "notes":  "양쪽 패널 폭을 경계선으로 조절할 수 있게 고침",
+    "pub_date":  "2026-12-11T17:31:28Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.22/ChajaPix_0.1.22_x64-setup.exe",
+    "sha256":  "95bf2fac606e0399c58698957f5ed8b406b6cca14dc07e7ceb1b4206e76a56d2",
+    "size":  15106497
 }
