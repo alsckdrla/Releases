@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.33",
-    "notes":  "즐겨찾기 거르기 칸, 이름순/수동 정렬 단추(수동이면 끌어 순서 바꾸기)",
-    "pub_date":  "2026-12-12T12:00:50Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.33/ChajaPix_0.1.33_x64-setup.exe",
-    "sha256":  "19e9ee557aa0e6640ede25a3ae02462e958a158e51b4d9fdd61443bb82b36522",
-    "size":  15220491
+    "version":  "0.1.34",
+    "notes":  "PC는 바뀐 것 없음(휴대폰 앱 판과 맞춤)",
+    "pub_date":  "2026-12-12T12:57:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.34/ChajaPix_0.1.34_x64-setup.exe",
+    "sha256":  "b4a84a3588e62fee6ce0eb665dd0de5c1ce41adc7b3ef2dac8270dfa8d4ebcf1",
+    "size":  15221907
 }
