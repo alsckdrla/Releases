@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.13",
-    "notes":  "모든 파일에서 고른 것 막대가 한 줄에 들어가 비교 단추가 보임(복사·옮기기는 ⋮), 네모로 보이던 ✕·화살표를 그린 아이콘으로, 동영상·문서 썸네일에 확장자 표시",
-    "pub_date":  "2026-12-12T07:45:09Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.13/ChajaPix-phone_0.1.13_arm64_v8a.apk",
-    "sha256":  "392eacea2a5d5dd33107623d86d0960dd478b76fa5101a300151a405334b1904",
-    "size":  30900306
+    "version":  "0.1.14",
+    "notes":  "썸네일 가리기(파일 ⋮·고른 것 ⋮, 정렬 메뉴의 가린 썸네일 목록), 타일 오른쪽 위 빈 별로 즐겨찾기, 고른 것 막대가 잘리지 않고 비교 단추가 늘 보임",
+    "pub_date":  "2026-12-12T08:28:13Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.14/ChajaPix-phone_0.1.14_arm64_v8a.apk",
+    "sha256":  "975c8a853cd17b6c49f218135d4c0afeebf9bf15c1062b1a7b512e7b4fc0736b",
+    "size":  30916690
 }
