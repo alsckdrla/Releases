@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.26",
-    "notes":  "연결 프로그램: 확장자·종류별로 열 프로그램 정하기(설정 창 \"연결 프로그램\", 오른쪽 메뉴 \"연결 프로그램 ▸\"), 한글·오피스 문서·동영상·텍스트 썸네일, 오른쪽 메뉴 위에 별점·태그·메모",
-    "pub_date":  "2026-12-12T05:24:07Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.26/ChajaPix_0.1.26_x64-setup.exe",
-    "sha256":  "fca98074d71d005d79e02becf430f1c69ff259fd44060de5f3712aded210650b",
-    "size":  15180425
+    "version":  "0.1.27",
+    "notes":  "탐색기 즐겨찾기 가져오기(즐겨찾기 패널·파일 메뉴), 파일 종류 프리셋(종류 단추 맨 왼쪽: 추가·체크한 것 삭제)",
+    "pub_date":  "2026-12-12T06:54:44Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.27/ChajaPix_0.1.27_x64-setup.exe",
+    "sha256":  "ce6e03d60e103b4822c9ac723f75106f7b1790eff7ad81f4be71eb587440d898",
+    "size":  15198679
 }
