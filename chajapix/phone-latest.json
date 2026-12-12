@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.17",
-    "notes":  "즐겨찾기 화면(⋮ → 즐겨찾기): 거르기, 이름순/수동 정렬, 손잡이로 끌어 순서 바꾸기",
-    "pub_date":  "2026-12-12T12:04:15Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.17/ChajaPix-phone_0.1.17_arm64_v8a.apk",
-    "sha256":  "cb0a15651b32bb7a41a3ebfe7807e1801509305e4dfb8f21227283fdb66e8bd8",
-    "size":  30965842
+    "version":  "0.1.18",
+    "notes":  "찾기 칸 왼쪽 즐겨찾기 단추, 첫 탭 이름 \"태그한 파일\", 찾기 칸을 누르면 태그·메모·장소 목록에서 고르기",
+    "pub_date":  "2026-12-12T12:56:56Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.18/ChajaPix-phone_0.1.18_arm64_v8a.apk",
+    "sha256":  "99ad138089331e4a4f79c93cf9f9fa62dec191cc1cd3e0c3e055ccfa713bb14a",
+    "size":  30994514
 }
