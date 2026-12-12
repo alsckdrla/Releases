@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.12",
-    "notes":  "파일 왼쪽 위 체크 상자(누르면 고름, 대각선으로 끌면 여러 개), 파일 종류 프리셋(추가·체크한 것 삭제)",
-    "pub_date":  "2026-12-12T06:56:32Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.12/ChajaPix-phone_0.1.12_arm64_v8a.apk",
-    "sha256":  "2aaedf4478267bdc20e12bf980c79fb722610ec32d9554412c0bd473021cb8c0",
-    "size":  30892114
+    "version":  "0.1.13",
+    "notes":  "모든 파일에서 고른 것 막대가 한 줄에 들어가 비교 단추가 보임(복사·옮기기는 ⋮), 네모로 보이던 ✕·화살표를 그린 아이콘으로, 동영상·문서 썸네일에 확장자 표시",
+    "pub_date":  "2026-12-12T07:45:09Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.13/ChajaPix-phone_0.1.13_arm64_v8a.apk",
+    "sha256":  "392eacea2a5d5dd33107623d86d0960dd478b76fa5101a300151a405334b1904",
+    "size":  30900306
 }
