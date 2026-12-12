@@ -1,9 +1,9 @@
 {
-  "code": 80,
-  "version": "0.1.80",
-  "notes": "버튼을 누르면 도글이가 버튼 이름을 끝까지 말한 다음에 놀이의 첫 낱말을 말해요(\"글자…\"에서 잘리지 않아요). 놀이에서 맞히면 칭찬을 다 듣고 다음 낱말로 넘어가요",
-  "pub_date": "2026-12-11T12:54:52+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.80/DogleDogle_0.1.80_test.apk",
-  "sha256": "09bf053766deda1b41d5d8e97211bdfdd300b0c12edc0fc662a4c745fa6f3f4f",
-  "size": 198102164
+  "code": 81,
+  "version": "0.1.81",
+  "notes": "배우기 화면의 책 위에 있던 반짝이·점 장식을 뺐어요(로고 둘레 장식은 그대로예요). 놀기의 바구니·글자 찾기 카드가 새 그림으로 바뀌었어요",
+  "pub_date": "2026-12-12T03:52:29+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.81/DogleDogle_0.1.81_test.apk",
+  "sha256": "5aef090821391e93a9492078d0a2a0667c44cbc96de7204140122c13d48a4cf2",
+  "size": 198096152
 }
