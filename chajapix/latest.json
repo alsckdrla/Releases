@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.22",
-    "notes":  "양쪽 패널 폭을 경계선으로 조절할 수 있게 고침",
-    "pub_date":  "2026-12-11T17:31:28Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.22/ChajaPix_0.1.22_x64-setup.exe",
-    "sha256":  "95bf2fac606e0399c58698957f5ed8b406b6cca14dc07e7ceb1b4206e76a56d2",
-    "size":  15106497
+    "version":  "0.1.23",
+    "notes":  "폴더 아이콘에 안의 최신 사진·파일, 분류할 때 폴더도 각 묶음에(폴더 따로 체크), 모든 파일 화면에 새 창·닫기 단추",
+    "pub_date":  "2026-12-12T02:13:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.23/ChajaPix_0.1.23_x64-setup.exe",
+    "sha256":  "6d2b6e5679312bc0172379a7f04eb142f460eb449ae260c6107abb0147c8492a",
+    "size":  15071209
 }
