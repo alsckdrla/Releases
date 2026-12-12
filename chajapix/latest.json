@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.31",
-    "notes":  "파일·폴더 칸 오른쪽 위 별을 눌러 즐겨찾기 넣기/빼기(고른 것 모두에), 빈 별은 연하게",
-    "pub_date":  "2026-12-12T08:59:46Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.31/ChajaPix_0.1.31_x64-setup.exe",
-    "sha256":  "e2c2e28ca18177939d772dce22f7285ab7ba3d45510c8f3ac6b9b2f4cdd96727",
-    "size":  15209629
+    "version":  "0.1.32",
+    "notes":  "시작할 때 여는 폴더를 먼저 보여 줌, 비교 보기에서 고른 사진을 끌어 자리 바꾸기",
+    "pub_date":  "2026-12-12T11:05:49Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.32/ChajaPix_0.1.32_x64-setup.exe",
+    "sha256":  "9420f3fa522fe2a1f60e7c7d00128d138d31d5be995a4692fa2bf85990ed6277",
+    "size":  15215378
 }
