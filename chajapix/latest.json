@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.25",
-    "notes":  "새 창·시작 폴더 단추의 화살표가 검은 칸으로 잘려 보이던 것 고침",
-    "pub_date":  "2026-12-12T04:06:19Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.25/ChajaPix_0.1.25_x64-setup.exe",
-    "sha256":  "43c9ef2956dff326bcca88b76cfa2a648fa9083b7bf343351ba28e2acfa266b2",
-    "size":  15145317
+    "version":  "0.1.26",
+    "notes":  "연결 프로그램: 확장자·종류별로 열 프로그램 정하기(설정 창 \"연결 프로그램\", 오른쪽 메뉴 \"연결 프로그램 ▸\"), 한글·오피스 문서·동영상·텍스트 썸네일, 오른쪽 메뉴 위에 별점·태그·메모",
+    "pub_date":  "2026-12-12T05:24:07Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.26/ChajaPix_0.1.26_x64-setup.exe",
+    "sha256":  "fca98074d71d005d79e02becf430f1c69ff259fd44060de5f3712aded210650b",
+    "size":  15180425
 }
