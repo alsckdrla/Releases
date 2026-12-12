@@ -1,9 +1,9 @@
 {
-  "code": 81,
-  "version": "0.1.81",
-  "notes": "배우기 화면의 책 위에 있던 반짝이·점 장식을 뺐어요(로고 둘레 장식은 그대로예요). 놀기의 바구니·글자 찾기 카드가 새 그림으로 바뀌었어요",
-  "pub_date": "2026-12-12T03:52:29+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.81/DogleDogle_0.1.81_test.apk",
-  "sha256": "5aef090821391e93a9492078d0a2a0667c44cbc96de7204140122c13d48a4cf2",
-  "size": 198096152
+  "code": 82,
+  "version": "0.1.82",
+  "notes": "자석 글자 판에서 한참 아무도 안 만지면 도글이들이 떼로 몰려나와요. 커다래진 도글이 둘이 조각을 머리에 이고 날라 와 글자를 만들고 \"짠! 너도 만들어 볼래?\" 하고 물어요(만지면 바로 끝나요)",
+  "pub_date": "2026-12-12T13:06:00+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.82/DogleDogle_0.1.82_test.apk",
+  "sha256": "47de925e36b1b283a1ceaf0afb4354faedea9fca22ca04d390857e34dbefaef8",
+  "size": 198505148
 }
