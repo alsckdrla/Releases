@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.30",
-    "notes":  "썸네일 가리기(오른쪽 클릭 \"썸네일 가리기\", 보기 → 표시 → 가린 썸네일, 설정 → 가린 썸네일 목록·모두 다시 보이기)",
-    "pub_date":  "2026-12-12T08:26:08Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.30/ChajaPix_0.1.30_x64-setup.exe",
-    "sha256":  "e7ff903d929734d6bb7f0109a36154d3d333072adb12697025062c978676e266",
-    "size":  15203586
+    "version":  "0.1.31",
+    "notes":  "파일·폴더 칸 오른쪽 위 별을 눌러 즐겨찾기 넣기/빼기(고른 것 모두에), 빈 별은 연하게",
+    "pub_date":  "2026-12-12T08:59:46Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.31/ChajaPix_0.1.31_x64-setup.exe",
+    "sha256":  "e2c2e28ca18177939d772dce22f7285ab7ba3d45510c8f3ac6b9b2f4cdd96727",
+    "size":  15209629
 }
