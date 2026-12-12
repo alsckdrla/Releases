@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.9",
-    "notes":  "스크롤 속도: 기본을 더 빠르게, ⋮ 메뉴 \"스크롤 속도…\"에서 다섯 단계로 조절, 빠르게 밀수록 더 멀리",
-    "pub_date":  "2026-12-12T04:07:59Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.9/ChajaPix-phone_0.1.9_arm64_v8a.apk",
-    "sha256":  "083c87010f43597b1bf6157c6f366f906a2a2af1ad7a1ad9bb53ef8256b9038e",
-    "size":  30761042
+    "version":  "0.1.10",
+    "notes":  "칸 나누기·찾기·정렬 단추가 네모로 깨져 보이던 것 고침, 메뉴가 떠 있을 때 바깥을 누르면 메뉴만 닫힘",
+    "pub_date":  "2026-12-12T04:28:55Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.10/ChajaPix-phone_0.1.10_arm64_v8a.apk",
+    "sha256":  "8659bedee945b15885701a93076fa5578ebd1bd84fc2425cfd593b1ae19af15a",
+    "size":  30765138
 }
