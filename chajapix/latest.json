@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.24",
-    "notes":  "탐색기처럼: Shift+오른쪽 클릭 Windows 메뉴, Ctrl+Z로 파일 작업 되돌리기, Ctrl+Shift+N 새 폴더, 내 PC·휴지통 보기, ZIP을 폴더처럼, 숨긴 항목·확장명 표시, 탭(Ctrl+Shift+T), 자세히 보기의 속성 열과 열 제목 정렬, 미리 보기 창(Alt+P), 설정에서 폴더를 ChajaPix로 열기(체크 해제·제거하면 원래대로)",
-    "pub_date":  "2026-12-12T03:33:14Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.24/ChajaPix_0.1.24_x64-setup.exe",
-    "sha256":  "5b3896f0911729a631349e88e95cf026a8b7d4c21b7c84b21690529f3199584d",
-    "size":  15140429
+    "version":  "0.1.25",
+    "notes":  "새 창·시작 폴더 단추의 화살표가 검은 칸으로 잘려 보이던 것 고침",
+    "pub_date":  "2026-12-12T04:06:19Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.25/ChajaPix_0.1.25_x64-setup.exe",
+    "sha256":  "43c9ef2956dff326bcca88b76cfa2a648fa9083b7bf343351ba28e2acfa266b2",
+    "size":  15145317
 }
