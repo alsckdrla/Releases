@@ -1,8 +1,8 @@
 {
-  "version": "2.1.2",
-  "notes": "원클릭 실행을 pull → 커밋 → push 순서로 바꾸고, 커밋 안 한 파일이 있어도 pull (겹치는 파일이 있으면 알려줌)",
-  "pub_date": "2026-12-12T15:00:43Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.2/GitSyncCheck_2.1.2.exe",
-  "sha256": "289f03b85334e10a5116c7cc66cd9442d24f7794cdf33395aca0dd52edb3f94c",
-  "size": 99328
+  "version": "2.1.3",
+  "notes": "점검하기 없이도 프로젝트 목록이 바로 나오고, 여러 프로젝트를 골라(Ctrl·Shift 클릭) 오른쪽 클릭으로 릴리즈·커밋·pull·push를 한 번에 체크",
+  "pub_date": "2026-12-12T16:13:11Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.3/GitSyncCheck_2.1.3.exe",
+  "sha256": "ae67cb89a7073110989f961132cfffdf5e46092520ca1bc8c050e7d5016ebe3f",
+  "size": 103936
 }
