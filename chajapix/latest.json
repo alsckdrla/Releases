@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.28",
-    "notes":  "파일 보기에서 빈 곳을 끌어 여러 개 고르기(Shift 더하기·Ctrl 뒤집기), 사진 보기·비교 보기 위 막대가 0.6초 만에 사라짐",
-    "pub_date":  "2026-12-12T07:22:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.28/ChajaPix_0.1.28_x64-setup.exe",
-    "sha256":  "130ec528b6584f9544275b807ac5efd6b15efa9af00fdfa5f67fc1e7cfbb954a",
-    "size":  15200983
+    "version":  "0.1.29",
+    "notes":  "설정 → 일반에 \"지금 업데이트 확인\" 단추(수동으로 새 판 확인·설치)",
+    "pub_date":  "2026-12-12T07:43:12Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.29/ChajaPix_0.1.29_x64-setup.exe",
+    "sha256":  "c24e5c5303bf048f82c064fc363d86cccd375bfd22a56b4e9e5d0a0f39a0902e",
+    "size":  15201262
 }
