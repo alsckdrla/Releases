@@ -43,3 +43,11 @@
 - [최신 APK](https://github.com/alsckdrla/Releases/releases/download/chajapix-latest/ChajaPix-phone_latest_arm64_v8a.apk): 휴대폰에서 받아 설치합니다(처음에 "출처를 알 수 없는 앱" 허용). PC의 "파일 → 휴대폰용 태그 내보내기…"로 만든 ZIP을 앱에서 가져오면 PC의 태그로 휴대폰 사진을 찾아 봅니다.
 - 설치한 뒤에는 앱이 새 판을 알려 주고 스스로 업데이트합니다 (`chajapix/phone-latest.json`)
 <!-- /chajapix-phone -->
+
+<!-- gitsynccheck -->
+## GitSyncCheck (Git 동기화 점검)
+
+- PC(Windows 10·11) 처음 받기: [GitSyncCheck.exe](https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-latest/GitSyncCheck.exe) (설치 없이 실행 → "설치하기"로 Claude Code 연동)
+- 서명되지 않은 exe라 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"
+- 설치한 뒤에는 Claude Code를 켤 때 스스로 업데이트합니다 (`gitsynccheck/latest.json`)
+<!-- /gitsynccheck -->
