@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.7",
-    "notes":  "모든 파일을 1–3칸으로 나눠 보기(세로 위아래·가로 좌우), 칸 사이 복사·옮기기와 기기로 보내기·가져오기, 즐겨찾기.",
-    "pub_date":  "2026-12-11T13:01:03Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.7/ChajaPix-phone_0.1.7_arm64_v8a.apk",
-    "sha256":  "45f140ca9c57cfbfedc0119dca9f405ba37af51c41da5c7b61ae3451a0489d78",
-    "size":  30605394
+    "version":  "0.1.8",
+    "notes":  "모든 파일: PC처럼 정렬·분류(폴더도 묶음에), 폴더 아이콘에 안의 파일, 칸 수 고르기·칸 닫기, 시작 폴더, 파일·폴더 ⋮ 메뉴(이름 바꾸기·지우기·자세히), 더 작은 입력칸·단추",
+    "pub_date":  "2026-12-12T02:20:15Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.8/ChajaPix-phone_0.1.8_arm64_v8a.apk",
+    "sha256":  "5064463097941b6f4ecff8eb76dbf11020d80a45f9fef0c9bc08ff2190ba56ae",
+    "size":  30744658
 }
