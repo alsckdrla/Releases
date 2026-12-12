@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.1",
-    "notes":  "바뀐 파일을 실제 개수로 세고, 200개가 넘으면 원클릭 커밋·push를 자동 체크하지 않음",
-    "pub_date":  "2026-12-12T04:31:46Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.1/GitSyncCheck_2.1.1.exe",
-    "sha256":  "f05e693e0aa5735ae53ccb33a1bd1087188e784bd0cdac370c0f838b92a30a00",
-    "size":  98816
+  "version": "2.1.2",
+  "notes": "원클릭 실행을 pull → 커밋 → push 순서로 바꾸고, 커밋 안 한 파일이 있어도 pull (겹치는 파일이 있으면 알려줌)",
+  "pub_date": "2026-12-12T15:00:43Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.2/GitSyncCheck_2.1.2.exe",
+  "sha256": "289f03b85334e10a5116c7cc66cd9442d24f7794cdf33395aca0dd52edb3f94c",
+  "size": 99328
 }
