@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.8",
-    "notes":  "모든 파일: PC처럼 정렬·분류(폴더도 묶음에), 폴더 아이콘에 안의 파일, 칸 수 고르기·칸 닫기, 시작 폴더, 파일·폴더 ⋮ 메뉴(이름 바꾸기·지우기·자세히), 더 작은 입력칸·단추",
-    "pub_date":  "2026-12-12T02:20:15Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.8/ChajaPix-phone_0.1.8_arm64_v8a.apk",
-    "sha256":  "5064463097941b6f4ecff8eb76dbf11020d80a45f9fef0c9bc08ff2190ba56ae",
-    "size":  30744658
+    "version":  "0.1.9",
+    "notes":  "스크롤 속도: 기본을 더 빠르게, ⋮ 메뉴 \"스크롤 속도…\"에서 다섯 단계로 조절, 빠르게 밀수록 더 멀리",
+    "pub_date":  "2026-12-12T04:07:59Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.9/ChajaPix-phone_0.1.9_arm64_v8a.apk",
+    "sha256":  "083c87010f43597b1bf6157c6f366f906a2a2af1ad7a1ad9bb53ef8256b9038e",
+    "size":  30761042
 }
