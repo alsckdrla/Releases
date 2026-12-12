@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.11",
-    "notes":  "사진이 아닌 파일은 누르면 바로 앱으로(⋮ \"연결 앱…\"에서 확장자·종류별로 정하기), 동영상·PDF·문서·앨범 그림 썸네일, ⋮ 메뉴 위에 별점·태그·메모, 사진 2–4장 비교 보기",
-    "pub_date":  "2026-12-12T05:25:47Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.11/ChajaPix-phone_0.1.11_arm64_v8a.apk",
-    "sha256":  "4022871deb181b544ab131ba9506eed678e309f777a1447a6f72b0c1f4df994b",
-    "size":  30851154
+    "version":  "0.1.12",
+    "notes":  "파일 왼쪽 위 체크 상자(누르면 고름, 대각선으로 끌면 여러 개), 파일 종류 프리셋(추가·체크한 것 삭제)",
+    "pub_date":  "2026-12-12T06:56:32Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.12/ChajaPix-phone_0.1.12_arm64_v8a.apk",
+    "sha256":  "2aaedf4478267bdc20e12bf980c79fb722610ec32d9554412c0bd473021cb8c0",
+    "size":  30892114
 }
