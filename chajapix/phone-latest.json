@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.10",
-    "notes":  "칸 나누기·찾기·정렬 단추가 네모로 깨져 보이던 것 고침, 메뉴가 떠 있을 때 바깥을 누르면 메뉴만 닫힘",
-    "pub_date":  "2026-12-12T04:28:55Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.10/ChajaPix-phone_0.1.10_arm64_v8a.apk",
-    "sha256":  "8659bedee945b15885701a93076fa5578ebd1bd84fc2425cfd593b1ae19af15a",
-    "size":  30765138
+    "version":  "0.1.11",
+    "notes":  "사진이 아닌 파일은 누르면 바로 앱으로(⋮ \"연결 앱…\"에서 확장자·종류별로 정하기), 동영상·PDF·문서·앨범 그림 썸네일, ⋮ 메뉴 위에 별점·태그·메모, 사진 2–4장 비교 보기",
+    "pub_date":  "2026-12-12T05:25:47Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.11/ChajaPix-phone_0.1.11_arm64_v8a.apk",
+    "sha256":  "4022871deb181b544ab131ba9506eed678e309f777a1447a6f72b0c1f4df994b",
+    "size":  30851154
 }
