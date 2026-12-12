@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.15",
-    "notes":  "파일 칸 오른쪽 위 빈 별을 더 연하게",
-    "pub_date":  "2026-12-12T09:01:43Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.15/ChajaPix-phone_0.1.15_arm64_v8a.apk",
-    "sha256":  "54bdf6d15eeb030759ff21feb6d9ad397de20011af2c4b77b2b4b987aea62379",
-    "size":  30916690
+    "version":  "0.1.16",
+    "notes":  "비교 보기를 PC처럼(장 수 제한 없음, 확대·이동, 이름 표시, 두 번 누르고 끌어 자리 바꾸기), 끌어 고를 때 상자 보이기",
+    "pub_date":  "2026-12-12T11:07:45Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.16/ChajaPix-phone_0.1.16_arm64_v8a.apk",
+    "sha256":  "1305c8bf0d9729ffba62ad71b26efe3d4449e67c6494637f2be8bfc532be27f1",
+    "size":  30941266
 }
