@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.3",
-    "notes":  "- 모아보기 메모 카드를 꾹 눌러 즐겨찾기에 넣을 수 있고, 찾기 칸 목록의 장소에도 별이 생겼습니다.\r\n- 모아보기 메모에 필기가 보입니다(PC와 한 번 동기화한 뒤).\r\n- 맨 위 폴더에서 위로 단추를 눌러도 모든 파일 보기로 바뀌지 않습니다.",
-    "pub_date":  "2026-12-14T09:14:21Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.3/mcFiles-phone_0.2.3_arm64_v8a.apk",
-    "sha256":  "fa5f1a8db6c3a92c5651e1ab50e8f75b81296a32cabf5c18f493a21cda1e38a7",
-    "size":  33570987
+    "version":  "0.2.4",
+    "notes":  "- 파일 정보 화면에 동영상 장면, PDF 첫 쪽, 문서 미리 보기가 보입니다(휴대폰이 만들 수 있는 것만).",
+    "pub_date":  "2026-12-14T10:18:16Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.4/mcFiles-phone_0.2.4_arm64_v8a.apk",
+    "sha256":  "e08c967b5006438cf02b2c8afcd9a71eef9fa430b6c94df4702f05f32e642a1e",
+    "size":  33575083
 }
