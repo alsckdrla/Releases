@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.4",
-    "notes":  "창을 열면 바로 점검, 점검 중 일시정지·재개·취소",
-    "pub_date":  "2026-12-14T01:04:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.4/GitSyncCheck_2.1.4.exe",
-    "sha256":  "73565ab0196bb67c5ac2911ad65db42d58d3d8d93eb6fcceeb59e54c459cc2eb",
-    "size":  107008
+    "version":  "2.1.5",
+    "notes":  "프로젝트 폴더 목록과 점검 표에 찾기 칸 (입력하는 대로 맞는 것만 표시)",
+    "pub_date":  "2026-12-14T06:12:08Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.5/GitSyncCheck_2.1.5.exe",
+    "sha256":  "ac2474f21d43ccef9ea95316853c2419e6678a6f56f18712f801d834b096b90f",
+    "size":  111616
 }
