@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.5",
-    "notes":  "- 처음 화면 즐겨찾기에서 탭을 오가면 프로그램이 꺼지던 문제를 고쳤습니다.",
-    "pub_date":  "2026-12-14T10:16:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.5/mcFiles_0.2.5_x64-setup.exe",
-    "sha256":  "f18168ad720cbbeb2c9f57759df7d3bf54aacd2cbf99a65ca0a6763b16b8ced4",
-    "size":  15430585
+    "version":  "0.2.6",
+    "notes":  "- 처음 화면 즐겨찾기에서 탭을 바꾸면 바로 바뀌고, 그림은 그 뒤에 채워집니다. 한 번 본 탭은 바로 그대로 나옵니다.\r\n- 처음 화면 즐겨찾기에서 폴더·태그·그룹·장소를 열면 새 탭으로 열립니다. 그 탭에서 뒤로 가면 탭이 닫히고 처음 화면 즐겨찾기로 돌아갑니다.",
+    "pub_date":  "2026-12-14T11:25:21Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.6/mcFiles_0.2.6_x64-setup.exe",
+    "sha256":  "c99291b602086ce40360c442e2cc66dbc2531ada0933700ef1b48511afd143d9",
+    "size":  15436106
 }
