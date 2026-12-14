@@ -1,9 +1,9 @@
 {
-  "code": 64,
-  "version": "0.1.64",
-  "notes": "지우기 밀기에서 오른쪽 위로 이전 단계로 돌아간 뒤 그 자리에 있어도 되고 왼쪽 아래로 가운데까지 돌아와도 다른 밀기가 되지 않음",
-  "pub_date": "2026-12-14T03:10:45+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.64/mcKeypad_0.1.64.apk",
-  "sha256": "42811e94209ce6d3324b60258b13726e78577d18672617be8b0c28eb203399f2",
-  "size": 2037610
+  "code": 65,
+  "version": "0.1.65",
+  "notes": "밀기 안내에서 이전 단계 버튼을 오른쪽 위 대각선 자리로 옮김. 밀기 안내에 손가락을 따라 움직이는 파란 점 표시",
+  "pub_date": "2026-12-14T03:34:32+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.65/mcKeypad_0.1.65.apk",
+  "sha256": "b8d9a91256fec135df34fb866d459a8470a474a1de452f66d5e8f80a94498af7",
+  "size": 2038498
 }
