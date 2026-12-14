@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.0",
-    "notes":  "이름이 mcFiles로 바뀐 새 앱입니다(옛 ChajaPix 앱은 지워 주세요). 폴더마다 정렬·분류 기억, 폴더 따로를 풀면 폴더도 파일 사이에 같은 정렬로",
-    "pub_date":  "2026-12-14T06:15:23Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.0/mcFiles-phone_0.2.0_arm64_v8a.apk",
-    "sha256":  "967e664a97af390c7cdf771eb235f48f9df22f475fb4bd8e802d54af7dafcb3d",
-    "size":  33534123
+    "version":  "0.2.1",
+    "notes":  "- 첫 화면에 \"즐겨찾기\" 탭이 생겼습니다(마지막 탭으로 열림, 위에 즐겨찾기 탭 머리).\r\n- PC 태그와 모아보기도 즐겨찾기에 넣을 수 있고, 아이콘으로 폴더와 구분됩니다.\r\n- 모아보기 목록과 태그 목록의 별을 누르면 바로 즐겨찾기에 넣고 뺍니다. 탭이 여럿이면 어느 탭인지 묻습니다.",
+    "pub_date":  "2026-12-14T07:49:02Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.1/mcFiles-phone_0.2.1_arm64_v8a.apk",
+    "sha256":  "d9443a5a6db81494d6a544786ac6250eb086c862b644a4eb0059ff20fa8179c9",
+    "size":  33542315
 }
