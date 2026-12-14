@@ -1,9 +1,9 @@
 {
-  "code": 61,
-  "version": "0.1.61",
-  "notes": "음성 모드에서도 지우기 키 둘로 나누기: 한 단위씩 지우기와 한 글자씩 지우기 (설정 지우기 둘로 나누기를 켰을 때)",
-  "pub_date": "2026-12-10T00:45:40+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.61/mcKeypad_0.1.61.apk",
-  "sha256": "af8676e4a176020d396717d1ecb5758d4f272ff245c18141a06a741cfa4fe466",
-  "size": 2029802
+  "code": 62,
+  "version": "0.1.62",
+  "notes": "밀기 옵션 보여주기(기본 켬): 키를 꾹 누르면 밀기 옵션을 보여 주고 밀어서 고름, 그대로 떼면 입력 안 함, 지우기는 두 번 눌러 누르고 있으면 연속 지우기. 천지인 123은 숫자판, 왼쪽 아래 별 키는 특문 키. 지우기 둘로 나누기 때 두 키 모두 밀기(키마다 따로 설정)",
+  "pub_date": "2026-12-14T01:28:19+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.62/mcKeypad_0.1.62.apk",
+  "sha256": "803e18ee118f522da348007882c926894af3658fa5eed58dfc876a1dea1d07bb",
+  "size": 2035710
 }
