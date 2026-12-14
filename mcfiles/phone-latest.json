@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.4",
-    "notes":  "- 파일 정보 화면에 동영상 장면, PDF 첫 쪽, 문서 미리 보기가 보입니다(휴대폰이 만들 수 있는 것만).",
-    "pub_date":  "2026-12-14T10:18:16Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.4/mcFiles-phone_0.2.4_arm64_v8a.apk",
-    "sha256":  "e08c967b5006438cf02b2c8afcd9a71eef9fa430b6c94df4702f05f32e642a1e",
-    "size":  33575083
+    "version":  "0.2.5",
+    "notes":  "- 사진 썸네일이 더 빨리 뜹니다(휴대폰이 만들어 둔 작은 그림과 캐시를 씀). HEIC 사진도 썸네일이 나옵니다.\r\n- 폴더 이동과 찾기가 더 빨라졌습니다.",
+    "pub_date":  "2026-12-14T11:27:03Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.5/mcFiles-phone_0.2.5_arm64_v8a.apk",
+    "sha256":  "6afc4b92c07bb643a409cc52ad4263514fbd1a6e481d05ffdbd01b39605fb2cd",
+    "size":  33579179
 }
