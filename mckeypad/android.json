@@ -1,9 +1,9 @@
 {
-  "code": 62,
-  "version": "0.1.62",
-  "notes": "밀기 옵션 보여주기(기본 켬): 키를 꾹 누르면 밀기 옵션을 보여 주고 밀어서 고름, 그대로 떼면 입력 안 함, 지우기는 두 번 눌러 누르고 있으면 연속 지우기. 천지인 123은 숫자판, 왼쪽 아래 별 키는 특문 키. 지우기 둘로 나누기 때 두 키 모두 밀기(키마다 따로 설정)",
-  "pub_date": "2026-12-14T01:28:19+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.62/mcKeypad_0.1.62.apk",
-  "sha256": "803e18ee118f522da348007882c926894af3658fa5eed58dfc876a1dea1d07bb",
-  "size": 2035710
+  "code": 63,
+  "version": "0.1.63",
+  "notes": "지우기 밀기 중 오른쪽 위 대각선으로 밀면 이전 단계로 돌아감. 고른 단어 선택은 되돌리고 실행 취소는 다시 실행, 안내 오른쪽 위에 이전 단계 표시",
+  "pub_date": "2026-12-14T02:55:20+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.63/mcKeypad_0.1.63.apk",
+  "sha256": "45abf52f31608d4fa9451a74a162e830bd4c6fdf17e6c318a36e63dcf1fba78a",
+  "size": 2037470
 }
