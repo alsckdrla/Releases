@@ -1,9 +1,9 @@
 {
-  "code": 63,
-  "version": "0.1.63",
-  "notes": "지우기 밀기 중 오른쪽 위 대각선으로 밀면 이전 단계로 돌아감. 고른 단어 선택은 되돌리고 실행 취소는 다시 실행, 안내 오른쪽 위에 이전 단계 표시",
-  "pub_date": "2026-12-14T02:55:20+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.63/mcKeypad_0.1.63.apk",
-  "sha256": "45abf52f31608d4fa9451a74a162e830bd4c6fdf17e6c318a36e63dcf1fba78a",
-  "size": 2037470
+  "code": 64,
+  "version": "0.1.64",
+  "notes": "지우기 밀기에서 오른쪽 위로 이전 단계로 돌아간 뒤 그 자리에 있어도 되고 왼쪽 아래로 가운데까지 돌아와도 다른 밀기가 되지 않음",
+  "pub_date": "2026-12-14T03:10:45+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.64/mcKeypad_0.1.64.apk",
+  "sha256": "42811e94209ce6d3324b60258b13726e78577d18672617be8b0c28eb203399f2",
+  "size": 2037610
 }
