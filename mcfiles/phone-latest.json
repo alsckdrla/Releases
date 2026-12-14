@@ -1,0 +1,8 @@
+{
+    "version":  "0.2.0",
+    "notes":  "이름이 mcFiles로 바뀐 새 앱입니다(옛 ChajaPix 앱은 지워 주세요). 폴더마다 정렬·분류 기억, 폴더 따로를 풀면 폴더도 파일 사이에 같은 정렬로",
+    "pub_date":  "2026-12-14T06:15:23Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.0/mcFiles-phone_0.2.0_arm64_v8a.apk",
+    "sha256":  "967e664a97af390c7cdf771eb235f48f9df22f475fb4bd8e802d54af7dafcb3d",
+    "size":  33534123
+}
