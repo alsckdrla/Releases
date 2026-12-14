@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.7",
-    "notes":  "- 찾기 칸에 낱말을 쓰면 이름이 맞는 폴더도 파일 앞에 나옵니다(맞는 폴더 중 가장 위의 것만).",
-    "pub_date":  "2026-12-14T13:09:58Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.7/mcFiles_0.2.7_x64-setup.exe",
-    "sha256":  "a7485fcdef72a9b2aae701d040ff56c16b701e3af37ae597fd2dce22882c7449",
-    "size":  15437984
+    "version":  "0.2.8",
+    "notes":  "파일 이름을 탐색기처럼 4줄까지 보여 주고, 줄마다 가장 긴 이름에 맞춰 높이가 달라집니다.",
+    "pub_date":  "2026-12-14T14:36:37Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.8/mcFiles_0.2.8_x64-setup.exe",
+    "sha256":  "3183aab89665234abd3e45420d805c2bd574a87675b328f248842271837cf7c4",
+    "size":  15487784
 }
