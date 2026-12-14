@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.20",
-    "notes":  "즐겨찾기 탭(꾹 눌러 이름 바꾸기·옮기기·삭제, 다른 탭의 같은 즐겨찾기 찾기), 커스텀 수정일 분류, 끌어 고르기 상자가 스크롤을 따라가고 버벅이지 않음.",
-    "pub_date":  "2026-12-14T03:09:36Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.20/ChajaPix-phone_0.1.20_arm64_v8a.apk",
-    "sha256":  "7b94e9caa7c69acf0f7ea211483725e0fc3a9ae39daec42875b0d17931257b94",
-    "size":  31080530
+    "version":  "0.1.21",
+    "notes":  "사진·폴더 정보에 스케치, 폴더 정보 화면, 위치와 주소 보기, 정보 복사·붙여넣기, 복사·잘라내기·붙여넣기와 알림, 뒤로·앞으로 꾹 눌러 기록 목록, 긴 이름 가로 넘김",
+    "pub_date":  "2026-12-14T04:29:47Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.21/ChajaPix-phone_0.1.21_arm64_v8a.apk",
+    "sha256":  "d2e7ca59ad0431c7057c5191ea93d5324ab11961fd55653aa22ae99e258b5ce4",
+    "size":  31174738
 }
