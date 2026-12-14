@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.0",
-    "notes":  "이름이 ChajaPix에서 mcFiles로 바뀌었습니다. 업데이트하면 태그·설정·즐겨찾기와 Windows 연결(사진 열기·폴더 열기·Win+E·시작 프로그램)이 그대로 옮겨지고 옛 ChajaPix는 지워집니다. 빠른 색인을 쓰고 있었다면 관리자 확인이 한 번 뜹니다. 그 밖에: 폴더 따로를 풀면 폴더도 파일 사이에 같은 정렬로, 폴더 따로 체크 상자를 분류 칸 왼쪽에, 다른 쪽에 갔다 돌아온 뒤 뒤로 가기가 모든 파일까지 가던 문제 고침",
-    "pub_date":  "2026-12-14T06:13:26Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.0/mcFiles_0.2.0_x64-setup.exe",
-    "sha256":  "50583bdacff10c02e24c6326cf94874e213ab4678438b5985ecc99d0b5c0d118",
-    "size":  15401252
+    "version":  "0.2.1",
+    "notes":  "지우기 질문에서 Enter가 \"예\"로, F2를 누르면 아이콘 밑 이름에서 바로 고치기(Enter·다른 곳 누르면 바꿈, Esc 그대로, Tab 바꾸고 다음 파일, 새 폴더도), 즐겨찾기 탭이 많으면 한 글자까지 줄고 넘치면 ▾ 목록 하나·탭 테두리·전체 이름 풍선 도움말, 다른 프로그램이 앞에 있어도 풍선 도움말, 파일 칸 도움말에 전체 이름",
+    "pub_date":  "2026-12-14T07:14:21Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.1/mcFiles_0.2.1_x64-setup.exe",
+    "sha256":  "02e6aa3e91b0288817f31a2fb7980b5073741655c5dc167319de561ebbf59f48",
+    "size":  15406723
 }
