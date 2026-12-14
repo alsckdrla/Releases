@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.3",
-    "notes":  "- 처음 화면 즐겨찾기에서 폴더를 두 번 누르면 모든 파일 쪽에서 그 폴더가 열립니다(전에는 처음 화면에 그대로 있었음).\r\n- 즐겨찾기의 폴더와 파일이 탐색기처럼 보입니다: 폴더에는 안의 최신 사진, 파일은 썸네일.\r\n- 태그·그룹·모아보기만 따로 아이콘과 사진(모아보기는 앞 카드 네 장)으로 보입니다.\r\n- 즐겨찾기 탭 머리가 늘 보입니다.",
-    "pub_date":  "2026-12-14T08:22:22Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.3/mcFiles_0.2.3_x64-setup.exe",
-    "sha256":  "4dac967ea40e3a171331727dff60f2be3b494da57e839bfd24bd4b0e93ca7857",
-    "size":  15423458
+    "version":  "0.2.4",
+    "notes":  "- 메모·스케치(모아보기 메모 카드)와 장소도 즐겨찾기에 넣을 수 있습니다: 메모 카드 오른쪽 클릭, 장소 창 목록 오른쪽 클릭.\r\n- 즐겨찾기의 메모는 그 모아보기에서 그 카드를 가운데로 보여 주고, 장소는 그곳 파일을 찾습니다.\r\n- 처음 화면 즐겨찾기에 메모는 메모지 그대로, 장소·태그는 그 사진이 보입니다. 메모·스케치·장소 아이콘을 새로 그렸습니다.",
+    "pub_date":  "2026-12-14T09:12:35Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.4/mcFiles_0.2.4_x64-setup.exe",
+    "sha256":  "3904dbb0e8f220df8dc3b1db8bb1e650a9ea1a3526cb8e376591b217d16c57dc",
+    "size":  15429835
 }
