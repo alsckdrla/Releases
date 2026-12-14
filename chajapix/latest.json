@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.35",
-    "notes":  "빠른 색인(Everything 방식, 설정 → 찾을 위치에서 켜기), 시작할 때 바뀐 폴더만 바로 확인, 일간·주간·월간·연간 분류, 탐색기에서 열기",
-    "pub_date":  "2026-12-13T14:35:18Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.35/ChajaPix_0.1.35_x64-setup.exe",
-    "sha256":  "3600fdb91695c8440061c17d85f34d6851db8fe190c250ef6c8b0ee2054c0418",
-    "size":  15365946
+    "version":  "0.1.36",
+    "notes":  "즐겨찾기 탭(이름·추가·삭제·탭 사이 옮기기, 다른 탭의 같은 즐겨찾기 찾기), 즐겨찾기/폴더·태그/메모·처음 화면 경계선 끌어 옮기기, 제목 줄 크롬 같은 탭(모아보기·처음·모든 파일 탭, ×와 +), 파일 종류 \"바로 가기\"와 폴더 바로 가기를 같은 창에서 열기, Win+E로 새 창, 폴더마다 정렬·분류 기억, 오른쪽 클릭 = Windows 메뉴(Shift = ChajaPix 메뉴, 설정에서 바꿈), 커스텀 수정일 분류.",
+    "pub_date":  "2026-12-14T03:07:56Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-v0.1.36/ChajaPix_0.1.36_x64-setup.exe",
+    "sha256":  "38c9a417652bcc81dc2219cba9702ce43bcb03f8f96f0df1b2f93c393b5950e0",
+    "size":  15346421
 }
