@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.7",
-    "notes":  "- 스크롤이 더 부드러워졌습니다(쓸기 시작할 때 손가락을 바로 따라오고, 지나간 칸을 다시 써서 덜 버벅입니다).\r\n- 찾기 칸에 낱말을 쓰면 이름이 맞는 폴더도 나옵니다.\r\n- 뒤로 갈 곳이 없을 때 \"한 번 더 누르면 종료됩니다.\"가 뜨고, 2초 안에 한 번 더 누르면 종료합니다.",
-    "pub_date":  "2026-12-14T13:11:29Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.7/mcFiles-phone_0.2.7_arm64_v8a.apk",
-    "sha256":  "ec85a5cdd6b720f5ac15eabb71d7112a18bd4435f795ea9838f340b9158809ea",
-    "size":  34570586
+    "version":  "0.2.8",
+    "notes":  "모든 파일 화면에서 파일 이름을 4줄까지 보여 주고, 줄마다 가장 긴 이름에 맞춰 높이가 달라집니다.",
+    "pub_date":  "2026-12-14T14:38:43Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.8/mcFiles-phone_0.2.8_arm64_v8a.apk",
+    "sha256":  "b8e36fb841a90b06e93c86c17443a3c5b643f80582d3b0b2a8c64efb17d43d28",
+    "size":  31874726
 }
