@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.5",
-    "notes":  "프로젝트 폴더 목록과 점검 표에 찾기 칸 (입력하는 대로 맞는 것만 표시)",
-    "pub_date":  "2026-12-14T06:12:08Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.5/GitSyncCheck_2.1.5.exe",
-    "sha256":  "ac2474f21d43ccef9ea95316853c2419e6678a6f56f18712f801d834b096b90f",
-    "size":  111616
+  "version": "2.1.6",
+  "notes": "빌드 칸(build 스크립트 자동 찾기·빌드 대상 고르기), 새 프로젝트 프롬프트 복사 버튼",
+  "pub_date": "2026-12-14T15:09:39Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.6/GitSyncCheck_2.1.6.exe",
+  "sha256": "69e25ed77cd3eae86050246382aba32a723cd4053109ac878654dd8c2bac526a",
+  "size": 134656
 }
