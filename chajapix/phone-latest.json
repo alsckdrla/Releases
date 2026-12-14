@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.18",
-    "notes":  "찾기 칸 왼쪽 즐겨찾기 단추, 첫 탭 이름 \"태그한 파일\", 찾기 칸을 누르면 태그·메모·장소 목록에서 고르기",
-    "pub_date":  "2026-12-12T12:56:56Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.18/ChajaPix-phone_0.1.18_arm64_v8a.apk",
-    "sha256":  "99ad138089331e4a4f79c93cf9f9fa62dec191cc1cd3e0c3e055ccfa713bb14a",
-    "size":  30994514
+    "version":  "0.1.19",
+    "notes":  "바뀐 것만 받기, Android 15·16에서 켜자마자 죽던 문제 고침, 타일 메모 단추, 빠른 스크롤",
+    "pub_date":  "2026-12-14T00:54:58Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/chajapix-phone-v0.1.19/ChajaPix-phone_0.1.19_arm64_v8a.apk",
+    "sha256":  "fb47403fd0a76ec9621e9c73642c6838358b05b4ebb1d2504e7f905258ce03d8",
+    "size":  31023186
 }
