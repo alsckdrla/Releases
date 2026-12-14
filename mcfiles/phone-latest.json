@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.2",
-    "notes":  "- 즐겨찾기의 폴더와 파일이 모든 파일 탭과 같은 모양으로 보입니다(폴더 안 사진, 파일 썸네일).\r\n- 태그·모아보기 즐겨찾기에 그 사진과 아이콘이 보입니다.\r\n- 즐겨찾기 탭에서 연 폴더나 태그에서 뒤로 가면 즐겨찾기 탭으로 돌아갑니다.",
-    "pub_date":  "2026-12-14T08:23:53Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.2/mcFiles-phone_0.2.2_arm64_v8a.apk",
-    "sha256":  "a45e6325a6011aa32c66e04dc8c244300bed8a6fa6197c6c74dcc92a7d9f2e10",
-    "size":  33558699
+    "version":  "0.2.3",
+    "notes":  "- 모아보기 메모 카드를 꾹 눌러 즐겨찾기에 넣을 수 있고, 찾기 칸 목록의 장소에도 별이 생겼습니다.\r\n- 모아보기 메모에 필기가 보입니다(PC와 한 번 동기화한 뒤).\r\n- 맨 위 폴더에서 위로 단추를 눌러도 모든 파일 보기로 바뀌지 않습니다.",
+    "pub_date":  "2026-12-14T09:14:21Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.3/mcFiles-phone_0.2.3_arm64_v8a.apk",
+    "sha256":  "fa5f1a8db6c3a92c5651e1ab50e8f75b81296a32cabf5c18f493a21cda1e38a7",
+    "size":  33570987
 }
