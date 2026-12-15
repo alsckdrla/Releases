@@ -1,9 +1,9 @@
 {
-  "code": 83,
-  "version": "0.1.83",
-  "notes": "글자 만들기에서 글자를 다 만들었는데 안 읽어 주던 문제를 고쳤어요. 흐린 글자(호·귤·얼굴 등)의 자음과 모음이 겹치지 않아요. 배우기·놀이 중에도 난이도를 바꿀 수 있어요. 판 모양 \"사실적\"은 \"화이트보드\"로 바꾸고 자석 글자에서 학교 책상은 뺐어요. 메뉴와 난이도 버튼은 이름을 말하지 않아요",
-  "pub_date": "2026-12-15T08:46:40+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.83/DogleDogle_0.1.83_test.apk",
-  "sha256": "56eb8749d7c607371000ad277d0f13b0afbf8addf9d9ddb1cdd0f513b63bd41a",
-  "size": 198587368
+  "code": 84,
+  "version": "0.1.84",
+  "notes": "자석 글자 판에서 도글이들이 글자 만들기를 보여 줄 때도 도글이 목소리로 말해요(\"심심하다! 내가 글자 하나 만들어 볼게!\", \"짠! 너도 만들어 볼래?\" 등 새 녹음 4줄)",
+  "pub_date": "2026-12-15T10:38:02+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.84/DogleDogle_0.1.84_test.apk",
+  "sha256": "83a2db9e9b00111029feb7e755a2f8d53cb9006935256d462de709f722425273",
+  "size": 198663368
 }
