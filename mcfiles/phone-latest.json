@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.14",
-    "notes":  "- 새로 찍은 사진과 파일 추가·삭제·이름 바꾸기가 앱을 다시 켜지 않아도 바로 보입니다. 보던 자리와 고른 파일은 그대로입니다.\r\n- 파일이 많은 폴더도 바로 들어갑니다.\r\n- 파일 정보 화면 위에 휴지통 단추가 생겼습니다. 묻고 나서 완전히 지우며, 되돌릴 수 없습니다.\r\n- 찾기·거르기 칸 오른쪽 끝의 ×를 누르면 글자를 모두 지웁니다.",
-    "pub_date":  "2026-12-15T12:06:11Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.14/mcFiles-phone_0.2.14_arm64_v8a.apk",
-    "sha256":  "6aa9b5d49459d04e26ab7e8d58fa98c50053ab27660e271efa29fb070aa205c0",
-    "size":  34955610
+    "version":  "0.2.15",
+    "notes":  "사진·영상을 한 번 누르면 회전·장소·휴지통·정보 단추가 한 줄로 나옵니다. 화면은 사진 비율에 맞춰 저절로 돕니다(회전 단추를 누르면 직접, 꾹 누르면 자동). 두 손가락 사이를 중심으로 확대, 영상은 재생 단추를 눌러야 재생, 찾기 칸 옆 위치 단추.",
+    "pub_date":  "2026-12-15T15:37:53Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.15/mcFiles-phone_0.2.15_arm64_v8a.apk",
+    "sha256":  "21b3b8e06bbb5fd02dc35c33d9586c55d6aeffa28e5a47ed1e9a9b8bde287f7f",
+    "size":  32284326
 }
