@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.7",
-    "notes":  "작업 기록: 최근 pull·커밋·push·빌드·릴리즈를 다시 보기 (보관 기간 자동 삭제, 수동 삭제)",
-    "pub_date":  "2026-12-15T01:19:47Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.7/GitSyncCheck_2.1.7.exe",
-    "sha256":  "6ad5269c31d2bebb635081895d18a18a388efa52b6b2778694a929ee884d2da7",
-    "size":  158208
+  "version": "2.1.8",
+  "notes": "폴더 목록 여러 개 선택(드래그 박스)·우클릭 메뉴, 고른 폴더만 점검, 설치 상태에 맞는 버튼",
+  "pub_date": "2026-12-15T14:41:14Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.8/GitSyncCheck_2.1.8.exe",
+  "sha256": "ad16471269cb1defe74190128bd1f8082d9093da53dc4e2dd527beac158078b9",
+  "size": 170496
 }
