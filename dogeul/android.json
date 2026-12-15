@@ -1,9 +1,9 @@
 {
-  "code": 82,
-  "version": "0.1.82",
-  "notes": "자석 글자 판에서 한참 아무도 안 만지면 도글이들이 떼로 몰려나와요. 커다래진 도글이 둘이 조각을 머리에 이고 날라 와 글자를 만들고 \"짠! 너도 만들어 볼래?\" 하고 물어요(만지면 바로 끝나요)",
-  "pub_date": "2026-12-12T13:06:00+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.82/DogleDogle_0.1.82_test.apk",
-  "sha256": "47de925e36b1b283a1ceaf0afb4354faedea9fca22ca04d390857e34dbefaef8",
-  "size": 198505148
+  "code": 83,
+  "version": "0.1.83",
+  "notes": "글자 만들기에서 글자를 다 만들었는데 안 읽어 주던 문제를 고쳤어요. 흐린 글자(호·귤·얼굴 등)의 자음과 모음이 겹치지 않아요. 배우기·놀이 중에도 난이도를 바꿀 수 있어요. 판 모양 \"사실적\"은 \"화이트보드\"로 바꾸고 자석 글자에서 학교 책상은 뺐어요. 메뉴와 난이도 버튼은 이름을 말하지 않아요",
+  "pub_date": "2026-12-15T08:46:40+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.83/DogleDogle_0.1.83_test.apk",
+  "sha256": "56eb8749d7c607371000ad277d0f13b0afbf8addf9d9ddb1cdd0f513b63bd41a",
+  "size": 198587368
 }
