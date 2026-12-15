@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.12",
-    "notes":  "- 오른쪽 태그 창에 \"지도\" 단추가 생겼습니다. 누르면 장소가 있는 파일을 지도에서 봅니다(Ctrl+Shift+M과 같습니다).",
-    "pub_date":  "2026-12-15T07:11:54Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.12/mcFiles_0.2.12_x64-setup.exe",
-    "sha256":  "7ac264a658173c13cfa8fd247932d1a7bda1a59836c1671542de78246888213e",
-    "size":  15550657
+    "version":  "0.2.13",
+    "notes":  "- 주소창 왼쪽(위로 단추 옆)에 홈 단추가 생겼습니다. 누르면 시작 폴더로 갑니다.\r\n- 창을 최소화했거나 트레이에 있을 때는 파일이 바뀌어도 목록을 다시 찾지 않고, 창을 다시 열 때 한 번에 새로 보여 줍니다.\r\n- \"지금 사진 장소 정보 저장\"은 배터리로 쓰는 동안 쉬고, 전원을 연결하면 이어서 합니다.\r\n- 변경 기록(USN 일지)이 없는 드라이브를 10분마다 모두 다시 읽던 문제를 고쳤습니다.",
+    "pub_date":  "2026-12-15T08:45:42Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.13/mcFiles_0.2.13_x64-setup.exe",
+    "sha256":  "6e9f54eb67d2bd765123033b6d9e9e7b4f76a1e3f3a3b29eca3c578f23cda213",
+    "size":  15557159
 }
