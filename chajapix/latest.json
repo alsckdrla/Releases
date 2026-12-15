@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.14",
-    "notes":  "- \"+\"로 여는 모든 파일 새 탭이 시작 폴더로 열립니다(Ctrl+Shift+T도 같음). 지금 폴더를 새 탭으로 열려면 \"+\" 메뉴의 \"여기를 새 탭으로\"를 누르세요.\r\n- 파일이나 폴더가 많은 폴더도 바로 들어가고, 시간이 걸리면 \"여는 중…\"을 먼저 보입니다.\r\n- 거르기 칸 오른쪽 끝의 ×(모두 지우기)가 다크 테마에서도 보입니다.",
-    "pub_date":  "2026-12-15T12:04:16Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.14/mcFiles_0.2.14_x64-setup.exe",
-    "sha256":  "17bedf021da0ed4c659a38349d95a13f07bfe21c6e89431067f1acece244af94",
-    "size":  15560238
+    "version":  "0.2.15",
+    "notes":  "창 가장자리와 꼭짓점을 끌어 크기를 바꾸고 위쪽 빈 곳을 끌어 옮길 수 있습니다. 파일 이름 바꾸기·옮기기·복사·지우기도 다시 실행(Ctrl+Y, Ctrl+Shift+Z)됩니다. 사진 위에 찍은 곳을 보이는 위치 단추, 오른쪽 클릭 장소 자동 저장, 거꾸로 나오던 동영상 썸네일 고침.",
+    "pub_date":  "2026-12-15T15:36:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.15/mcFiles_0.2.15_x64-setup.exe",
+    "sha256":  "cab73f143b5f9d79b8fff4eb4233fe0d3b14c179ee7e2120d04455015d54ec5f",
+    "size":  15619054
 }
