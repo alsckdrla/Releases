@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.13",
-    "notes":  "- 내장 저장소·SD 카드·USB 드라이브·NAS를 한곳에서 고릅니다. \"모든 파일\" 탭을 한 번 더 누르거나 오른쪽 위 점 세 개 메뉴의 \"드라이브\"를 누르세요.\r\n- SD 카드의 폴더에서 빈 폴더 보기와 복사가 되지 않던 문제를 고쳤습니다.\r\n- 화면 나누기를 태그한 파일·즐겨찾기 화면에서도 쓸 수 있고, 나눈 칸마다 태그한 파일·모든 파일·즐겨찾기를 따로 볼 수 있습니다.\r\n- 주소창 왼쪽에 홈 단추가 생겼습니다. 누르면 시작 폴더로 갑니다.\r\n- 앱이 화면에 없을 때는 와이파이 수신과 사진·NAS 훑기를 멈춰 배터리를 아낍니다. 돌아오면 다시 합니다.",
-    "pub_date":  "2026-12-15T08:48:06Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.13/mcFiles-phone_0.2.13_arm64_v8a.apk",
-    "sha256":  "0faf7df0489ccb174136aadcf6219ddb436d6606d470670fa4385320f2e57b6f",
-    "size":  34914650
+    "version":  "0.2.14",
+    "notes":  "- 새로 찍은 사진과 파일 추가·삭제·이름 바꾸기가 앱을 다시 켜지 않아도 바로 보입니다. 보던 자리와 고른 파일은 그대로입니다.\r\n- 파일이 많은 폴더도 바로 들어갑니다.\r\n- 파일 정보 화면 위에 휴지통 단추가 생겼습니다. 묻고 나서 완전히 지우며, 되돌릴 수 없습니다.\r\n- 찾기·거르기 칸 오른쪽 끝의 ×를 누르면 글자를 모두 지웁니다.",
+    "pub_date":  "2026-12-15T12:06:11Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.14/mcFiles-phone_0.2.14_arm64_v8a.apk",
+    "sha256":  "6aa9b5d49459d04e26ab7e8d58fa98c50053ab27660e271efa29fb070aa205c0",
+    "size":  34955610
 }
