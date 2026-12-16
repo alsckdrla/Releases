@@ -1,9 +1,9 @@
 {
-  "code": 67,
-  "version": "0.1.67",
-  "notes": "음성 입력에서 잘못 들은 말을 다른 후보로 바꾸기: 들은 말 아래에 다른 후보 버튼이 나오고, 누르면 입력칸의 그 말이 바뀜. 다시 누르면 되돌림. 최근 세 구절까지",
-  "pub_date": "2026-12-16T02:34:19+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.67/mcKeypad_0.1.67.apk",
-  "sha256": "277089b086fb0a7db3938079f638abd9f5f39f6c5d5e945a4929f85f64e5da98",
-  "size": 2047198
+  "code": 68,
+  "version": "0.1.68",
+  "notes": "음성 입력의 다른 후보 단어 보여주기를 앱 설정에서 켜고 끌 수 있음(기본 켬)",
+  "pub_date": "2026-12-16T02:47:39+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.68/mcKeypad_0.1.68.apk",
+  "sha256": "cc773a437582088d44d66dcdfb694857e9107310564478671e931b8346b3453a",
+  "size": 2048406
 }
