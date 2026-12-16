@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.15",
-    "notes":  "사진·영상을 한 번 누르면 회전·장소·휴지통·정보 단추가 한 줄로 나옵니다. 화면은 사진 비율에 맞춰 저절로 돕니다(회전 단추를 누르면 직접, 꾹 누르면 자동). 두 손가락 사이를 중심으로 확대, 영상은 재생 단추를 눌러야 재생, 찾기 칸 옆 위치 단추.",
-    "pub_date":  "2026-12-15T15:37:53Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.15/mcFiles-phone_0.2.15_arm64_v8a.apk",
-    "sha256":  "21b3b8e06bbb5fd02dc35c33d9586c55d6aeffa28e5a47ed1e9a9b8bde287f7f",
-    "size":  32284326
+    "version":  "0.2.16",
+    "notes":  "- 사진·동영상을 볼 때 화면 자동 회전이 이제 처음에 꺼져 있고, 켜고 끈 값을 다음에도 기억합니다. 사진 아래 돌리기 단추를 꾹 누르거나 설정의 \"화면 자동 회전\"에서 바꿉니다.\r\n- 동영상을 크게 볼 때 그림이 흐리던 문제를 고쳤습니다. 동영상의 원래 해상도로 보입니다.\r\n- PDF와 HEIC 사진의 큰 그림도 선명해졌습니다.",
+    "pub_date":  "2026-12-16T01:42:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.16/mcFiles-phone_0.2.16_arm64_v8a.apk",
+    "sha256":  "4164bec027c1628be498e98861ab1c5e043445ece5802bb0ea9eb2d84995ec43",
+    "size":  34988378
 }
