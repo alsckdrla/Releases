@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.15",
-    "notes":  "창 가장자리와 꼭짓점을 끌어 크기를 바꾸고 위쪽 빈 곳을 끌어 옮길 수 있습니다. 파일 이름 바꾸기·옮기기·복사·지우기도 다시 실행(Ctrl+Y, Ctrl+Shift+Z)됩니다. 사진 위에 찍은 곳을 보이는 위치 단추, 오른쪽 클릭 장소 자동 저장, 거꾸로 나오던 동영상 썸네일 고침.",
-    "pub_date":  "2026-12-15T15:36:39Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.15/mcFiles_0.2.15_x64-setup.exe",
-    "sha256":  "cab73f143b5f9d79b8fff4eb4233fe0d3b14c179ee7e2120d04455015d54ec5f",
-    "size":  15619054
+    "version":  "0.2.16",
+    "notes":  "- 이름 바꾸기에서 이름을 고치고 Tab을 눌러도 다음 파일의 이름 입력칸이 바로 열립니다.\r\n- 여러 파일 이름 바꾸기와 되돌리기가 파일을 잠깐 읽는 중이라는 이유로 실패하던 문제를 고쳤습니다.",
+    "pub_date":  "2026-12-16T02:51:42Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.16/mcFiles_0.2.16_x64-setup.exe",
+    "sha256":  "09dbb5c2b065ed175c343d9fb2086f8102d12ecefa522e14ffa61724f3109857",
+    "size":  15568414
 }
