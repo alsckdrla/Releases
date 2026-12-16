@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.18",
-    "notes":  "- 폴더도 복사하고 잘라낼 수 있습니다(Ctrl+C, Ctrl+X, 오른쪽 클릭 메뉴). 파일과 함께 골라도 됩니다.\r\n- 잘라낸 뒤 Esc를 누르면 잘라내기가 취소됩니다.",
-    "pub_date":  "2026-12-16T08:39:56Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.18/mcFiles_0.2.18_x64-setup.exe",
-    "sha256":  "cfc5484e13740bf4998400dc5b23c9b762e1226a1ea32f5c73c2954ce998b98f",
-    "size":  15582907
+    "version":  "0.2.19",
+    "notes":  "- 처음 탭의 즐겨찾기에서 폴더에 들어갔다가 뒤로 돌아온 뒤, 앞으로(→, Alt+→, 마우스 앞으로 단추)를 누르면 그 폴더가 다시 열립니다. 태그·그룹·장소 즐겨찾기도 같습니다.",
+    "pub_date":  "2026-12-16T11:18:04Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.19/mcFiles_0.2.19_x64-setup.exe",
+    "sha256":  "2e0db78775cd3ca902f9696bc307b27a2dee5ccd2b627f9cf499d63cfcb340a0",
+    "size":  15585444
 }
