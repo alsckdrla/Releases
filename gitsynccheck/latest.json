@@ -1,8 +1,8 @@
 {
-  "version": "2.1.8",
-  "notes": "폴더 목록 여러 개 선택(드래그 박스)·우클릭 메뉴, 고른 폴더만 점검, 설치 상태에 맞는 버튼",
-  "pub_date": "2026-12-15T14:41:14Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.8/GitSyncCheck_2.1.8.exe",
-  "sha256": "ad16471269cb1defe74190128bd1f8082d9093da53dc4e2dd527beac158078b9",
-  "size": 170496
+    "version":  "2.1.9",
+    "notes":  "창을 세로로 더 길게, 닫을 때의 창 크기 기억, 화면 가운데에 열기",
+    "pub_date":  "2026-12-16T01:26:13Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.9/GitSyncCheck_2.1.9.exe",
+    "sha256":  "20d22b025a4905800e3d0e07b181c8e7704535f8e1c47c0676c6320a1d2dd01d",
+    "size":  172032
 }
