@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.16",
-    "notes":  "- 사진·동영상을 볼 때 화면 자동 회전이 이제 처음에 꺼져 있고, 켜고 끈 값을 다음에도 기억합니다. 사진 아래 돌리기 단추를 꾹 누르거나 설정의 \"화면 자동 회전\"에서 바꿉니다.\r\n- 동영상을 크게 볼 때 그림이 흐리던 문제를 고쳤습니다. 동영상의 원래 해상도로 보입니다.\r\n- PDF와 HEIC 사진의 큰 그림도 선명해졌습니다.",
-    "pub_date":  "2026-12-16T01:42:39Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.16/mcFiles-phone_0.2.16_arm64_v8a.apk",
-    "sha256":  "4164bec027c1628be498e98861ab1c5e043445ece5802bb0ea9eb2d84995ec43",
-    "size":  34988378
+    "version":  "0.2.17",
+    "notes":  "- 설정에서 \"새 판 확인\"을 누르면 그 화면 위에 바로 \"업데이트\" 단추가 나옵니다. 이번에 하지 않으려면 \"나중에\"를 누르세요.\r\n- 첫 화면의 업데이트 알림에도 \"나중에\"가 생겼습니다.",
+    "pub_date":  "2026-12-16T02:53:19Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.17/mcFiles-phone_0.2.17_arm64_v8a.apk",
+    "sha256":  "1aa9c8a7040f772971a69e0033993c333741835449e1201436a4bf76d76b3245",
+    "size":  34992474
 }
