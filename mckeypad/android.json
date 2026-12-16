@@ -1,9 +1,9 @@
 {
-  "code": 65,
-  "version": "0.1.65",
-  "notes": "밀기 안내에서 이전 단계 버튼을 오른쪽 위 대각선 자리로 옮김. 밀기 안내에 손가락을 따라 움직이는 파란 점 표시",
-  "pub_date": "2026-12-14T03:34:32+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.65/mcKeypad_0.1.65.apk",
-  "sha256": "b8d9a91256fec135df34fb866d459a8470a474a1de452f66d5e8f80a94498af7",
-  "size": 2038498
+  "code": 66,
+  "version": "0.1.66",
+  "notes": "음성 입력 개선: 들을 준비가 되면 이제 말하세요 표시와 진동, 말을 잠깐 멈춰도 끊지 않고 이어 듣기(안드로이드 13 이상), 앞 문장이 사라지던 문제 고침, 영문 키판에서도 한국어로 듣기(설정에서 끌 수 있음), 40초 동안 말이 없으면 멈춤",
+  "pub_date": "2026-12-16T01:47:03+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.66/mcKeypad_0.1.66.apk",
+  "sha256": "e8999b9ea1b1ae9b08e0a37ed9938b5a41146ea59940e0e15bb2b6ff76c6a980",
+  "size": 2041718
 }
