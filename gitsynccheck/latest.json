@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.9",
-    "notes":  "창을 세로로 더 길게, 닫을 때의 창 크기 기억, 화면 가운데에 열기",
-    "pub_date":  "2026-12-16T01:26:13Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.9/GitSyncCheck_2.1.9.exe",
-    "sha256":  "20d22b025a4905800e3d0e07b181c8e7704535f8e1c47c0676c6320a1d2dd01d",
-    "size":  172032
+  "version": "2.1.10",
+  "notes": "폴더를 추가·삭제해도 점검하지 않음 (점검은 창을 열 때만 자동)",
+  "pub_date": "2026-12-17T14:57:37Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.10/GitSyncCheck_2.1.10.exe",
+  "sha256": "7e813326263aab5fd32dc7b417384a877f5d92540c6312f4af68630a33c561a7",
+  "size": 173568
 }
