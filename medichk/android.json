@@ -1,0 +1,9 @@
+{
+  "code": 2,
+  "version": "1.0.2",
+  "notes": "복용기간(시작일·종료일) 수정, 체크상태 일괄 변경, 앱 자동 업데이트",
+  "pub_date": "2026-12-17T14:41:48+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/medichk-v1.0.2/MediChk_1.0.2.apk",
+  "sha256": "c60ef1e6efda4a7399671cc30001810a7db12208e70452483fac7fb4f224280d",
+  "size": 7471238
+}
