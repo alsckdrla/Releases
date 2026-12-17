@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.19",
-    "notes":  "- 잘라내면 주소 줄 아래에 \"잘라냄\" 줄과 \"취소\" 버튼이 나옵니다. 누르면 잘라내기가 취소됩니다.",
-    "pub_date":  "2026-12-16T08:41:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.19/mcFiles-phone_0.2.19_arm64_v8a.apk",
-    "sha256":  "d4236672cad1aa2c6ac8854f3718e8f601b1afb84f0c430ed856405badaa1f58",
-    "size":  35008858
+    "version":  "0.2.20",
+    "notes":  "- 주소 칸이 폴더 이름 줄로 보입니다. 이름을 누르면 그 폴더로 가고, 줄은 옆으로 밀어 볼 수 있습니다. 빈 끝을 누르거나 이름을 꾹 누르면 경로를 글로 쓰고, 쓰는 동안은 주소 칸이 줄 전체로 넓어집니다.",
+    "pub_date":  "2026-12-17T05:57:43Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.20/mcFiles-phone_0.2.20_arm64_v8a.apk",
+    "sha256":  "477ea9eb463d735d651a82771f88b236a8896493bb2f4c3e1288904f759b9ff7",
+    "size":  35021146
 }
