@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.23",
-    "notes":  "- 주소 칸의 폴더 이름을 누르면 편집 상태가 되던 것을 고쳤습니다. 이제 이름을 누르면 그 폴더로 가고, 빈 곳을 누르면 경로를 글로 씁니다.\r\n- 폴더마다 따로 기억한 정렬·분류를 목록으로 봅니다(보기 메뉴·빈 곳 오른쪽 클릭·설정의 \"목록…\"). 다른 폴더와 다른 것이 위에 있고, 여러 폴더를 골라 한 번에 바꾸거나 잊을 수 있습니다.\r\n- 파일 이름을 고칠 때 \"_\"가 잘려 보이던 것을 고쳤습니다.",
-    "pub_date":  "2026-12-17T07:07:51Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.23/mcFiles_0.2.23_x64-setup.exe",
-    "sha256":  "ead090cf3cdec3fd2cb9586d6e58de070eda51b016f9654b9bd67feba2e1bb1e",
-    "size":  15644883
+    "version":  "0.2.24",
+    "notes":  "- 아래 상태 줄 \"최신 상태\" 오른쪽에 고른 파일 정보가 나옵니다: 파일 크기, 사진은 픽셀 크기, 동영상은 화면 크기와 길이. 여럿을 고르면 개수와 크기 합, 폴더는 이름.",
+    "pub_date":  "2026-12-17T09:37:45Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.24/mcFiles_0.2.24_x64-setup.exe",
+    "sha256":  "ab73f235189bdb77a99a5737032a1009fde3122246e243bec551f23cde5c5f1b",
+    "size":  15648838
 }
