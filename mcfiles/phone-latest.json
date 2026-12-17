@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.21",
-    "notes":  "- 주소를 쓰는 중에 화면의 폴더를 눌러 이동하면 쓰기가 끝납니다.\r\n- 정렬 메뉴가 넓어져 긴 항목이 잘리지 않습니다. 정렬 기준·분류 방법 같은 하위 메뉴 맨 위에 \"뒤로\"가 있습니다.\r\n- 폴더마다 따로 기억한 정렬·분류를 목록으로 봅니다(정렬 메뉴 \"폴더마다 기억한 정렬·분류…\"). 다른 폴더와 다른 것이 위에 있고, 여러 폴더를 골라 한 번에 바꾸거나 잊을 수 있습니다.",
-    "pub_date":  "2026-12-17T07:05:51Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.21/mcFiles-phone_0.2.21_arm64_v8a.apk",
-    "sha256":  "8c5ee471471eb19d44537cd52f6af47da6e06139db677fc516894d5bf289ebd8",
-    "size":  35053914
+    "version":  "0.2.22",
+    "notes":  "- 스케치 종이가 어두운 회색, 검정 선은 흰색으로 보입니다(PC 라이트에서는 검정).\r\n- 색 동그라미 끝 \"+\": 색 사각형·색상 막대·# 번호로 아무 색이나, 고른 색은 동그라미로 남습니다.\r\n- \"채우기\": 선으로 닫힌 곳을 칠하고, 열려 있으면 바깥 전체를 칠합니다.",
+    "pub_date":  "2026-12-17T10:43:15Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.22/mcFiles-phone_0.2.22_arm64_v8a.apk",
+    "sha256":  "d4d2254d2235ac265a6340aec0585239379ca42878b047a7612888c2c89607a3",
+    "size":  35090778
 }
