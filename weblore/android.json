@@ -1,8 +1,8 @@
 {
-  "version": "0.5.69",
-  "notes": "지도에서 그룹 접기 (접힌 상자 · 플러그로 선 잇기), 그룹 안 그룹 경계선 띄우기, 카드 겉면에 제목 · 내용 · 그림 고르기 (그림만 카드 · 그림 여러 장)",
-  "pub_date": "2026-12-07T07:36:05.328Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.69/Weblore_0.5.69_android.apk",
-  "sha256": "de776c4d546929c23906a2805b2e38fd391dae6320c7decaeee03ad782ce1f6e",
-  "size": 25119628
+  "version": "0.5.70",
+  "notes": "작품 지우기 (PC 는 휴지통으로, 저장소에서도 지우기) · 다른 작품과 카드 주고받기 (Ctrl+C → 다른 작품에서 Ctrl+V, 다른 작품으로 보내기, 다른 작품에서 가져오기)",
+  "pub_date": "2026-12-17T15:17:24.519Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.70/Weblore_0.5.70_android.apk",
+  "sha256": "8deace36500ad66b3a9f339d6fc4c985ba5e8beb545b6e59126b27331c6f6109",
+  "size": 25221636
 }
