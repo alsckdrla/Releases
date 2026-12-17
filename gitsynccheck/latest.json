@@ -1,8 +1,8 @@
 {
-  "version": "2.1.10",
-  "notes": "폴더를 추가·삭제해도 점검하지 않음 (점검은 창을 열 때만 자동)",
-  "pub_date": "2026-12-17T14:57:37Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.10/GitSyncCheck_2.1.10.exe",
-  "sha256": "7e813326263aab5fd32dc7b417384a877f5d92540c6312f4af68630a33c561a7",
-  "size": 173568
+  "version": "2.1.11",
+  "notes": "업데이트 확인 버튼 (창을 열 때 말고도 언제든 새 판 확인)",
+  "pub_date": "2026-12-17T15:12:49Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.11/GitSyncCheck_2.1.11.exe",
+  "sha256": "076451cf4ebb19c5f9a10fec917a6a20519b7b21c30212756f5c00730dbedb4d",
+  "size": 174592
 }
