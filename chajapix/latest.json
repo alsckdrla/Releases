@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.25",
-    "notes":  "- \"폴더 따로\"일 때도 폴더가 정렬 기준과 오름차순/내림차순을 따릅니다(수정한 날짜는 폴더 자기 날짜, 그 밖에는 이름).\r\n- 커스텀 수정일 창에서 \"처음에 접어 둘 것\"을 고를 수 있습니다(오늘·어제·지난주… 그 이전 묶음들·날짜 없음). 손으로 연 묶음은 열린 채로 남습니다.\r\n- 위 탭을 끌어서 순서를 바꿀 수 있습니다.",
-    "pub_date":  "2026-12-17T09:57:10Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.25/mcFiles_0.2.25_x64-setup.exe",
-    "sha256":  "284d6dab6726f9411ea419ebb18ea1ccffab90d6cb4ddf9b81196ba0fbe98515",
-    "size":  15654531
+    "version":  "0.2.26",
+    "notes":  "- 필기판 종이가 테마를 따릅니다: 라이트는 흰 종이에 검정 선, 다크는 어두운 회색 종이에 흰 선(검정·흰색만 뒤집고 회색·색깔은 그대로).\r\n- 색 메뉴 \"다른 색…\": 포토샵처럼 색 사각형·색상 막대·H/S/B·R/G/B·# 번호로 아무 색이나 고르기, 전에 고른 색 8개 기억.\r\n- 페인트 통: 선으로 닫힌 곳을 채우고, 열려 있으면 바깥 전체를 채웁니다. 칠은 선 밑에, 지우개로 지우기, 실행 취소 한 번.",
+    "pub_date":  "2026-12-17T10:41:24Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.26/mcFiles_0.2.26_x64-setup.exe",
+    "sha256":  "0a67b5930f6d3faba643b90ed567cd01075b70280475a4f0bc45a70961dfa448",
+    "size":  15671000
 }
