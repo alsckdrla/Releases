@@ -1,11 +1,11 @@
 {
-  "version": "0.5.70",
-  "notes": "작품 지우기 (PC 는 휴지통으로, 저장소에서도 지우기) · 다른 작품과 카드 주고받기 (Ctrl+C → 다른 작품에서 Ctrl+V, 다른 작품으로 보내기, 다른 작품에서 가져오기)",
-  "pub_date": "2026-12-17T15:17:24.519Z",
+  "version": "0.5.71",
+  "notes": "최근 작품을 오른쪽 클릭(휴대폰은 꾹 누르기)하면 메뉴: 열기 · 바로가기 만들기 · 목록에서 빼기 · 작품 지우기",
+  "pub_date": "2026-12-17T15:52:35.112Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlhBR1UvTytyeVE5MXF1aXNjWUJtUTNURTRFeWVINW9JaDNNNkVWcXd5NThtYkxJSW9YUmVsWXg4anhZaXBMeGJWWE5xWDM0dFdWYzJnYVhqQU85MXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIwNjIyCWZpbGU6V2VibG9yZV8wLjUuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MAo0YjNHY3lweHl2MDUxOWtscGtrdFZuakZBN05KQ3QvZVh6Z2djMXRVaWhKSkZHVFphN1pVL0txS0RLQlNYckIwRWxrdG52WElJL3locytEYW9hMndBZz09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.70/Weblore_0.5.70_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmNsK3h1aEk2N0Q0MmtMaERvOGxmcVBoam5ZbjdOZXlsV0FmN1hWUWVDcjhjTUp6Z1RCWUFxVjdSR2t6YkY2cEtDM2ZDbjR1OGdxU2U5TEp3dUVxSFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyNzM4CWZpbGU6V2VibG9yZV8wLjUuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MQplMDYvWS91cVIxLzUwbzJMNFRqWkZFVjNJT05zT2RmbzR1RzJNaHpmeHI4NVNTTUxjcVp6Q1lLbHpXZDdGY1FrczdpYTBmS3NwaGFDZ2FxQkVNL3hDUT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.71/Weblore_0.5.71_x64-setup.exe"
     }
   }
 }

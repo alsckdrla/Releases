@@ -1,8 +1,8 @@
 {
-  "version": "0.5.70",
-  "notes": "작품 지우기 (PC 는 휴지통으로, 저장소에서도 지우기) · 다른 작품과 카드 주고받기 (Ctrl+C → 다른 작품에서 Ctrl+V, 다른 작품으로 보내기, 다른 작품에서 가져오기)",
-  "pub_date": "2026-12-17T15:17:24.519Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.70/Weblore_0.5.70_android.apk",
-  "sha256": "8deace36500ad66b3a9f339d6fc4c985ba5e8beb545b6e59126b27331c6f6109",
+  "version": "0.5.71",
+  "notes": "최근 작품을 오른쪽 클릭(휴대폰은 꾹 누르기)하면 메뉴: 열기 · 바로가기 만들기 · 목록에서 빼기 · 작품 지우기",
+  "pub_date": "2026-12-17T15:52:35.112Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.71/Weblore_0.5.71_android.apk",
+  "sha256": "262ee08b5d044257d7b6bc91b5db8790cbd9452cb788db3e79a7568d7880c332",
   "size": 25221636
 }
