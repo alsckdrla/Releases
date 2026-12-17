@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.21",
-    "notes":  "- 태그(그룹·장소)로 파일을 본 화면도 뒤로·앞으로 기록에 들어갑니다. 뒤로 가면 그 폴더에서 찾던 말도 함께 돌아옵니다.\r\n- 폴더 오른쪽 클릭 메뉴에 \"태그 붙이기\"가 생겼습니다. \"하위 폴더에도\"·\"하위 파일에도\"를 체크하면 아래에 있는 것에도 한 번에 붙고, 둘 다 해제하면 고른 폴더에만 붙습니다. Ctrl+Z로 한 번에 되돌립니다.",
-    "pub_date":  "2026-12-17T03:30:50Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.21/mcFiles_0.2.21_x64-setup.exe",
-    "sha256":  "16b7ce1e547d6af529d4919d3e7e52de62e044e839d9354a43e2b24a6d710a36",
-    "size":  15625407
+    "version":  "0.2.22",
+    "notes":  "- 주소 칸이 윈도우 탐색기처럼 폴더 이름 단추로 보입니다. 이름을 누르면 그 폴더로 가고, 이름 뒤 › 를 누르면 그 안의 폴더 목록에서 골라 갈 수 있습니다. 빈 곳을 누르면 전처럼 경로를 글로 씁니다.\r\n- 주소 칸이 창 너비만큼 길어졌습니다. 옆 파일 탐색기 칸의 경로도 같습니다.",
+    "pub_date":  "2026-12-17T05:58:43Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.22/mcFiles_0.2.22_x64-setup.exe",
+    "sha256":  "5f6e9956839607b0469e35256dffe1d877cd46475032644fd6a8c5a37cc58fa9",
+    "size":  15634337
 }
