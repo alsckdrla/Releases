@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.26",
-    "notes":  "- 필기판 종이가 테마를 따릅니다: 라이트는 흰 종이에 검정 선, 다크는 어두운 회색 종이에 흰 선(검정·흰색만 뒤집고 회색·색깔은 그대로).\r\n- 색 메뉴 \"다른 색…\": 포토샵처럼 색 사각형·색상 막대·H/S/B·R/G/B·# 번호로 아무 색이나 고르기, 전에 고른 색 8개 기억.\r\n- 페인트 통: 선으로 닫힌 곳을 채우고, 열려 있으면 바깥 전체를 채웁니다. 칠은 선 밑에, 지우개로 지우기, 실행 취소 한 번.",
-    "pub_date":  "2026-12-17T10:41:24Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.26/mcFiles_0.2.26_x64-setup.exe",
-    "sha256":  "0a67b5930f6d3faba643b90ed567cd01075b70280475a4f0bc45a70961dfa448",
-    "size":  15671000
+    "version":  "0.2.27",
+    "notes":  "- 결과 위 줄 \"위치\" 옆에 \"메모\" 단추: 사진 칸 오른쪽 아래 메모 단추를 보이거나 숨깁니다(기본 보임, 다음에도 기억).\r\n- 숨겨도 Ctrl+I나 오른쪽 클릭 메뉴로 정보 창을 열 수 있습니다.",
+    "pub_date":  "2026-12-17T13:10:21Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.27/mcFiles_0.2.27_x64-setup.exe",
+    "sha256":  "8ff6444d830df408e5a277c7d96321a6ba24dc628e04929db3deabfe003f89f0",
+    "size":  15669821
 }
