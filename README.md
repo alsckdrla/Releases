@@ -51,3 +51,10 @@
 - 서명되지 않은 exe라 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"
 - 설치한 뒤에는 Claude Code를 켤 때 스스로 업데이트합니다 (`gitsynccheck/latest.json`)
 <!-- /gitsynccheck -->
+
+<!-- medichk -->
+## MediChk (약 복용 체크)
+
+- 안드로이드 휴대폰 처음 설치: [1.0.2 APK](https://github.com/alsckdrla/Releases/releases/download/medichk-v1.0.2/MediChk_1.0.2.apk) (휴대폰에서 받아 열기 → "이 출처 허용" → 설치)
+- 설치한 뒤에는 앱을 열 때 새 판을 알려 주고 스스로 업데이트합니다 (`medichk/android.json`)
+<!-- /medichk -->
