@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.27",
-    "notes":  "- 결과 위 줄 \"위치\" 옆에 \"메모\" 단추: 사진 칸 오른쪽 아래 메모 단추를 보이거나 숨깁니다(기본 보임, 다음에도 기억).\r\n- 숨겨도 Ctrl+I나 오른쪽 클릭 메뉴로 정보 창을 열 수 있습니다.",
-    "pub_date":  "2026-12-17T13:10:21Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.27/mcFiles_0.2.27_x64-setup.exe",
-    "sha256":  "8ff6444d830df408e5a277c7d96321a6ba24dc628e04929db3deabfe003f89f0",
-    "size":  15669821
+    "version":  "0.2.28",
+    "notes":  "태그·장소·메모·필기·메모 카드도 지우면 휴지통으로 가고 휴지통 창에서 되살립니다. 폴더 오른쪽 클릭 \u0027다시 읽기…\u0027(하위 폴더 포함 선택)와 \u0027색인에서 빼기…\u0027. NAS 추가 창에 https:// WebDAV 주소도 됩니다. 다른 프로그램의 열기·저장 창 제목 줄에 mcFiles 단추(그 창에서 Ctrl+G = mcFiles에 보이는 폴더). 하위 폴더 포함을 끄면 찾기도 그 폴더만.",
+    "pub_date":  "2026-12-17T16:19:04Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.28/mcFiles_0.2.28_x64-setup.exe",
+    "sha256":  "93caa1f12bbca17a2120eda9dc4e02db2b3064c1460e0d195d52aadc6483ad7c",
+    "size":  15752996
 }
