@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.36",
-    "notes":  "- F2로 이름을 바꾼 뒤 파일 목록이 한 줄쯤 위로 올라가던 문제를 고쳤습니다. 이제 보던 자리 그대로입니다.\r\n- 이름을 고치는 중에 위/아래 화살표나 Page Up/Down을 누르면 다른 파일로 선택이 옮겨지던 문제를 고쳤습니다. 이제 위 화살표는 이름의 처음, 아래 화살표는 끝으로 커서를 옮깁니다(Shift를 함께 누르면 고르기).",
-    "pub_date":  "2026-12-18T12:05:06Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.36/mcFiles_0.2.36_x64-setup.exe",
-    "sha256":  "5409e0df67a412a58dbdc6bd105733069e3f605aeca0ef2736631ac7d49ac745",
-    "size":  15742886
+    "version":  "0.2.37",
+    "notes":  "- 파일 복사·이동(붙여넣기, 끌어 놓기)을 취소하면 화면 가운데에 \"n개 복사를 취소했습니다\" / \"n개 이동을 취소했습니다\"가 뜹니다.\r\n- 복사·이동이 실패하면 \"n개 복사하지 못했습니다\" / \"n개 이동하지 못했습니다\"가 뜹니다. 이때는 \"붙여넣었습니다\" 알림이 나오지 않습니다.",
+    "pub_date":  "2026-12-18T12:30:40Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.37/mcFiles_0.2.37_x64-setup.exe",
+    "sha256":  "a8015d8ab39ecfffae2d534240c50b83da46966d6e3ce6ae2188a03d996f066d",
+    "size":  15741110
 }
