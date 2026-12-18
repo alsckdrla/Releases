@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.25",
-    "notes":  "- 정렬 메뉴의 \"분류·정렬 개별 저장\": 체크한 폴더만 자기 분류·정렬을 기억합니다. \"폴더 따로\"는 \"폴더 따로 보기\"로 이름을 바꿨습니다.\r\n- 사진 위에 필기: 사진 보기 아래·위 막대의 펜 단추로 그립니다. PC와 서로 동기화됩니다. 필기한 사진은 칸에도 겹쳐 보입니다(설정에서 끄기).\r\n- 필기와 사진 위 필기에 형광펜, 펜·형광펜 굵기가 생겼습니다.\r\n- \"태그·메모·장소 목록\"의 메모 아래에 \"필기\"와 \"그림 위 필기\"를 따로 모아 봅니다.\r\n- 파일을 붙여넣으면 붙여넣은 파일이 골라진 채로 보입니다.",
-    "pub_date":  "2026-12-18T03:06:24Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.25/mcFiles-phone_0.2.25_arm64_v8a.apk",
-    "sha256":  "50c975822a3c8feff987113099bc0cf793f3cbd20a4c6ac0ae5e283a1d0a1a10",
-    "size":  35225946
+    "version":  "0.2.26",
+    "notes":  "- 칸을 두 손가락으로 벌리거나 오므리면 끌어 고르기 대신 칸 크기가 바뀝니다.\r\n- 끌어 고른 뒤 빈 곳을 누르면 고른 것이 풀리고 선택 모드도 꺼집니다.",
+    "pub_date":  "2026-12-18T04:31:26Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.26/mcFiles-phone_0.2.26_arm64_v8a.apk",
+    "sha256":  "da4a66694671aa03af3e258352c60c68af28587690bfa94f478cbd723b77bba4",
+    "size":  35230042
 }
