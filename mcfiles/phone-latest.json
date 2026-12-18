@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.26",
-    "notes":  "- 칸을 두 손가락으로 벌리거나 오므리면 끌어 고르기 대신 칸 크기가 바뀝니다.\r\n- 끌어 고른 뒤 빈 곳을 누르면 고른 것이 풀리고 선택 모드도 꺼집니다.",
-    "pub_date":  "2026-12-18T04:31:26Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.26/mcFiles-phone_0.2.26_arm64_v8a.apk",
-    "sha256":  "da4a66694671aa03af3e258352c60c68af28587690bfa94f478cbd723b77bba4",
-    "size":  35230042
+    "version":  "0.2.27",
+    "notes":  "- 즐겨찾기 탭을 꾹 눌러 끌면 다른 탭이 비켜서며 놓일 자리가 보이고, 떼면 그 자리로 옮겨집니다. 움직이지 않고 떼면 탭 메뉴가 열립니다.",
+    "pub_date":  "2026-12-18T06:43:37Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.27/mcFiles-phone_0.2.27_arm64_v8a.apk",
+    "sha256":  "2c0a50a4a6c9babbb38d72c097140abd82c6c524adfe22e94f31109af49d8c88",
+    "size":  35234138
 }
