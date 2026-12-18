@@ -1,9 +1,9 @@
 {
-  "code": 87,
-  "version": "0.1.87",
-  "notes": "화이트보드 판 바탕을 연분홍·연두 두 색으로, 글자판·메뉴 창에 부드러운 그림자, 글자 재질 네모를 글자 크기 버튼과 같은 크기로, 도글이 버튼 노란색을 연하게",
-  "pub_date": "2026-12-17T13:06:12+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.87/DogleDogle_0.1.87_test.apk",
-  "sha256": "d0d12bd23c39eca33b33d6675a1cb9503e7c1d370ad270a3b1cf6f11a8bbac77",
-  "size": 198835171
+  "code": 88,
+  "version": "0.1.88",
+  "notes": "놀이 화면 버튼을 새로 그린 그림으로 바꿨어요: 뒤로·앞으로, 메뉴 안의 지도·크게 보기·작게 보기·다 보기·판 모양·도글이 −/+, 오른쪽의 사진·읽어 주기·완성·휴지통. 도글이 버튼도 같은 크기와 그림자로 맞췄고 도글이 수는 파란 글씨로 보여요",
+  "pub_date": "2026-12-18T08:15:42+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.88/DogleDogle_0.1.88_test.apk",
+  "sha256": "a63559c48b57c7d56fa956bb4098c270f5958c51206101825a34af26190f7209",
+  "size": 199583813
 }
