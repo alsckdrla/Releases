@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.28",
-    "notes":  "태그·장소·메모·필기·메모 카드도 지우면 휴지통으로 가고 휴지통 창에서 되살립니다. 폴더 오른쪽 클릭 \u0027다시 읽기…\u0027(하위 폴더 포함 선택)와 \u0027색인에서 빼기…\u0027. NAS 추가 창에 https:// WebDAV 주소도 됩니다. 다른 프로그램의 열기·저장 창 제목 줄에 mcFiles 단추(그 창에서 Ctrl+G = mcFiles에 보이는 폴더). 하위 폴더 포함을 끄면 찾기도 그 폴더만.",
-    "pub_date":  "2026-12-17T16:19:04Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.28/mcFiles_0.2.28_x64-setup.exe",
-    "sha256":  "93caa1f12bbca17a2120eda9dc4e02db2b3064c1460e0d195d52aadc6483ad7c",
-    "size":  15752996
+    "version":  "0.2.29",
+    "notes":  "- 다른 프로그램의 열기·저장·폴더 선택 창 대신 mcFiles 창에서 고르기(설정 → 탐색기에서 켜기, 처음엔 꺼짐): 즐겨찾기(탭 모두)·태그로 찾고, 고르면 그 프로그램에 넣고 열기/저장을 대신 누릅니다. 위 \"Windows 창으로\"로 원래 창과 오갑니다. 원래 창의 \"mcFiles ▾\" 메뉴에서도 열 수 있습니다.\r\n- 결과 위의 폴더 메모 줄이 \"폴더 따로·분류·정렬\"과 같은 줄에 놓입니다.\r\n- 사진 칸 오른쪽 아래 메모 단추는 처음에 꺼져 있습니다(위 줄 \"메모\" 단추로 켜기).",
+    "pub_date":  "2026-12-18T01:41:21Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.29/mcFiles_0.2.29_x64-setup.exe",
+    "sha256":  "fbb760e9d1519a079678e9e4f1eaf8e13ce344d0eb4a9bb9c60068c43e7c47fa",
+    "size":  15717827
 }
