@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.33",
-    "notes":  "- 설정 창 단축키 기본값이 F10이 되었습니다(설정 창 \"단축키\"에서 바꿀 수 있습니다).\r\n- 설정 \"일반\"의 묶음 제목을 더 크고 굵게, 밑줄로 눈에 띄게 했습니다.\r\n- 처음 탭이 있을 때 하나 더 연 처음 탭의 즐겨찾기에서 탭 머리가 안 보이던 문제를 고쳤습니다.\r\n- 탐색기 대신하기는 기본값이 모두 꺼짐입니다. 다른 프로그램 열기 창의 \"mcFiles ▾\" 단추와 Ctrl+G도 꺼져 있고, 켜진 것은 Win+Shift+E(윈도우 탐색기 열기)뿐입니다. 쓰려면 설정 \"탐색기\"에서 켜세요.\r\n- \"창을 닫아도 mcFiles를 트레이에 남기기\"를 설정 \"탐색기\"의 \"그 창 대신 mcFiles 창에서 고르기\" 바로 아래로 옮겼습니다.",
-    "pub_date":  "2026-12-18T08:09:25Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.33/mcFiles_0.2.33_x64-setup.exe",
-    "sha256":  "0ea4addf4c46d7aa3faeb042c5cce4c32a757ffab8679cadf6d5434032857deb",
-    "size":  15741780
+    "version":  "0.2.34",
+    "notes":  "- 다른 프로그램의 저장 창을 mcFiles 창으로 받을 때 파일 이름이 빈칸으로 뜨던 문제를 고쳤습니다. 고른 이름도 이제 저장 창에 제대로 들어갑니다.\r\n- 설정 \"탐색기\"의 mcFiles 창 고르기를 세 가지로 정리했습니다: 켜기/끄기, 먼저 뜰 창(Windows 창 먼저 / mcFiles 창 먼저), 창을 닫아도 트레이에 남기기.\r\n- mcFiles 창 고르기가 켜져 있으면 Windows 창 위에 늘 mcFiles 단추가 보이고, 메뉴 맨 위 \"mcFiles 창에서 고르기\"로 언제든 넘어갈 수 있습니다. mcFiles 창에서는 \"Windows 창으로\" 단추로 돌아갑니다.\r\n- \"mcFiles 창 먼저\"일 때 그 프로그램의 원래 창이 잠깐 보였다가 바뀐다는 안내를 넣었습니다.",
+    "pub_date":  "2026-12-18T10:32:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.34/mcFiles_0.2.34_x64-setup.exe",
+    "sha256":  "dfeef3ba124b1905bce16d2c062a5fc0691de0d7d48051ad51e99c7bc870c896",
+    "size":  15739301
 }
