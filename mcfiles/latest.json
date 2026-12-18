@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.35",
-    "notes":  "- \"mcFiles 창 먼저\"일 때 다른 프로그램의 원래 열기·저장 창이 나오는 순간 바로 투명해져 거의 보이지 않습니다. mcFiles 창이 맡지 못하는 창은 곧바로 원래대로 보입니다.\r\n- 프로그램이 이름을 넘겨 준 저장(다운로드 등)이면 저장 단추에 포커스가 있어 Enter만 누르면 저장됩니다. Esc는 그대로 취소입니다.\r\n- 저장 창에서 파일 형식 목록을 읽고 바꾸지 못하던 문제를 고쳤습니다.\r\n- 설정 \"탐색기\" 쪽 안내 문구가 눌려 잘리던 것을 고쳐, 길면 스크롤됩니다.",
-    "pub_date":  "2026-12-18T10:57:02Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.35/mcFiles_0.2.35_x64-setup.exe",
-    "sha256":  "6770e97710d924ab8068065d87d75f4026588f264aa1a78e370e0524412044cb",
-    "size":  15740116
+    "version":  "0.2.36",
+    "notes":  "- F2로 이름을 바꾼 뒤 파일 목록이 한 줄쯤 위로 올라가던 문제를 고쳤습니다. 이제 보던 자리 그대로입니다.\r\n- 이름을 고치는 중에 위/아래 화살표나 Page Up/Down을 누르면 다른 파일로 선택이 옮겨지던 문제를 고쳤습니다. 이제 위 화살표는 이름의 처음, 아래 화살표는 끝으로 커서를 옮깁니다(Shift를 함께 누르면 고르기).",
+    "pub_date":  "2026-12-18T12:05:06Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.36/mcFiles_0.2.36_x64-setup.exe",
+    "sha256":  "5409e0df67a412a58dbdc6bd105733069e3f605aeca0ef2736631ac7d49ac745",
+    "size":  15742886
 }
