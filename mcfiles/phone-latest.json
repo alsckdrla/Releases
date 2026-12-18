@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.23",
-    "notes":  "휴대폰에서 지운 파일·폴더는 안드로이드 휴지통으로 갑니다. ⋮ \u0027휴지통: 메모·필기\u0027와 \u0027안드로이드 휴지통\u0027에서 되살리거나 완전히 지웁니다. NAS 폴더 \u0027다시 읽기\u0027(연결이 끊겨 비어 보일 때, 하위 폴더 포함 선택). 정렬·분류 메뉴에 지금 값, 고른 것 ⋮ 메뉴에 복사·잘라내기·붙여넣기, 복사·잘라내면 선택 모드가 끝납니다.",
-    "pub_date":  "2026-12-17T16:20:59Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.23/mcFiles-phone_0.2.23_arm64_v8a.apk",
-    "sha256":  "f15a8936e75f6dd10f562bcfc28b339dfc4e6357f8d4f4916881226db6e90490",
-    "size":  32485030
+    "version":  "0.2.24",
+    "notes":  "- \"모든 파일\"·\"태그한 파일\" 격자에서 두 손가락으로 칸 크기 조절: 벌리면 크게(한 줄에 적게), 오므리면 작게(많이). 정한 크기는 기억하고, 손가락 밑 파일은 제자리에 남습니다.",
+    "pub_date":  "2026-12-18T01:43:32Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.24/mcFiles-phone_0.2.24_arm64_v8a.apk",
+    "sha256":  "858113e0bd1a0fee313c776f69c1ad671978216d946f35db0fcdf92befdace4f",
+    "size":  35193178
 }
