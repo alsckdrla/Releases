@@ -1,9 +1,9 @@
 {
-  "code": 90,
-  "version": "0.1.90",
-  "notes": "산책 대사도 도글이 목소리로 들려줘요: \"엄마가 심부름을 부탁했어!\", \"공원 도착!\", \"좋아, 다음은 연못으로 가자!\", \"다녀왔습니다!\" 같은 산책 대사 13개와 산책 버튼 이름을 녹음으로 바꿨어요. 이제 기계 목소리로 나오는 도글이 대사가 없어요",
-  "pub_date": "2026-12-18T12:08:50+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.90/DogleDogle_0.1.90_test.apk",
-  "sha256": "8288cb81affbdbfdd58111d08b49c8d321037d9dd57c8b5294086ea03dc000e1",
-  "size": 200665617
+  "code": 91,
+  "version": "0.1.91",
+  "notes": "산책 이야기마다 놀이가 달라요: 심부름 가는 날엔 들르는 곳마다 쪽지 낱말과 같은 이름표를 찾고(쉬움 3개, 보통·어려움 4개, 어려움은 쪽지를 듣기만 해요), 소풍 가는 날엔 그대로 낱말을 만들어요",
+  "pub_date": "2026-12-18T12:34:15+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.91/DogleDogle_0.1.91_test.apk",
+  "sha256": "ed98a45d229f674eb501b15cd3accc4fa7643aac2d3f6ae92c682140e133602f",
+  "size": 200659933
 }
