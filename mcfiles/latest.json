@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.37",
-    "notes":  "- 파일 복사·이동(붙여넣기, 끌어 놓기)을 취소하면 화면 가운데에 \"n개 복사를 취소했습니다\" / \"n개 이동을 취소했습니다\"가 뜹니다.\r\n- 복사·이동이 실패하면 \"n개 복사하지 못했습니다\" / \"n개 이동하지 못했습니다\"가 뜹니다. 이때는 \"붙여넣었습니다\" 알림이 나오지 않습니다.",
-    "pub_date":  "2026-12-18T12:30:40Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.37/mcFiles_0.2.37_x64-setup.exe",
-    "sha256":  "a8015d8ab39ecfffae2d534240c50b83da46966d6e3ce6ae2188a03d996f066d",
-    "size":  15741110
+    "version":  "0.2.38",
+    "notes":  "- 복사·이동 중 \"파일 바꾸기 또는 건너뛰기\" 질문을 Esc(또는 X)로 닫았는데도 \"붙여넣었습니다\"가 뜨던 것을 고쳤습니다. 이제 \"n개 복사를 취소했습니다\"가 뜹니다.\r\n- 폴더를 복사하다 중간에 취소해도 \"붙여넣었습니다\"가 뜨던 것을 고쳤습니다.",
+    "pub_date":  "2026-12-18T12:50:03Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.38/mcFiles_0.2.38_x64-setup.exe",
+    "sha256":  "06b1a4d88bb9f9a3ae301b54277b6b192b6f018f9f163e06a0ca47f54631c01b",
+    "size":  15742582
 }
