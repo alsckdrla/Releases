@@ -1,9 +1,9 @@
 {
-  "code": 95,
-  "version": "0.1.95",
-  "notes": "산책에 새 이야기 세 가지가 생겼어요: 봉투와 같은 문패를 찾는 편지 배달, 갈림길을 지나 할머니 댁 찾아가기, 낙엽 밑 글자를 주워 낱말을 만드는 모자 찾는 날. 가까이·조금 멀리·아주 멀리 세 코스가 있고, 가던 길을 이어서 갈 수 있어요. 만난 낱말 친구는 지도에 살아요",
-  "pub_date": "2026-12-19T08:54:21+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.95/DogleDogle_0.1.95_test.apk",
-  "sha256": "d79577127281878437e1cd560349f146db631cbdecd993e6e730914e3d5ad838",
-  "size": 204996705
+  "code": 96,
+  "version": "0.1.96",
+  "notes": "산책 여섯 번째 이야기 \"비 오는 날\": 소리만 듣고 물웅덩이와 우산 밑에서 친구들을 찾아요. 어려움은 듣고 낱말을 만들어요. 무지개를 찾으면 비가 그치고, 도글이는 그제야 거꾸로 든 우산을 바로 들어요",
+  "pub_date": "2026-12-19T10:25:22+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.96/DogleDogle_0.1.96_test.apk",
+  "sha256": "192ad83e78b798980540865e7ad566a9d65289fcac18dcfaf6ee719d3995b79a",
+  "size": 205581514
 }
