@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.30",
-    "notes":  "- 사진·영상이 많은 폴더에 들어가면 알고 있는 파일부터 바로 보여 주고, 나머지는 뒤에서 채웁니다.\r\n- 보고 있는 폴더의 파일이 바뀌어도 화면의 그림이 깜박이지 않습니다.\r\n- 찾기 칸 옆 \"메모\" 단추로 파일마다 보이는 메모 단추를 켜고 끌 수 있습니다.\r\n- 개별 저장한 폴더 분류·정렬의 \"잊기\" 이름을 \"지우기\"로 바꿨습니다.",
-    "pub_date":  "2026-12-19T06:15:33Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.30/mcFiles-phone_0.2.30_arm64_v8a.apk",
-    "sha256":  "406896312697b61ab3e1f0c357a3e0add0a90723cd02e5a76478bbbdffa48b85",
+    "version":  "0.2.31",
+    "notes":  "- 폴더에 들어갔다가 뒤로 가면 보던 자리로 돌아갑니다. 앞으로(→)와 위로(↑)도 같습니다.\r\n- 스크롤 속도의 튕김 배수 기본값을 1로 바꿨습니다. 손가락이 움직인 속도 그대로 튕깁니다. 직접 고른 값은 그대로 둡니다.",
+    "pub_date":  "2026-12-19T07:16:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.31/mcFiles-phone_0.2.31_arm64_v8a.apk",
+    "sha256":  "3909dd1cc09bed9faa9773413a1bef177d0727ce28781a3dbf42ae44e9da6563",
     "size":  35271002
 }
