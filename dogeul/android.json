@@ -1,9 +1,9 @@
 {
-  "code": 94,
-  "version": "0.1.94",
-  "notes": "산책의 과일가게가 풍성해졌어요: 판매대 양옆에 이름표 달린 과일 상자가 놓이고, 심부름에서는 과일이 담긴 상자를 골라요(과일을 눌러도 돼요). 소풍에서는 만들 낱말의 과일이 글자 둘레에 놓여요. 어려움에서는 상자가 천으로 덮여 있다가 찾으면 걷혀요",
-  "pub_date": "2026-12-19T05:32:36+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.94/DogleDogle_0.1.94_test.apk",
-  "sha256": "7af2356d7b431087698fffc7b6ba88d6c8d6c7ef2a5af4c371cb7c22fa7b163b",
-  "size": 201326360
+  "code": 95,
+  "version": "0.1.95",
+  "notes": "산책에 새 이야기 세 가지가 생겼어요: 봉투와 같은 문패를 찾는 편지 배달, 갈림길을 지나 할머니 댁 찾아가기, 낙엽 밑 글자를 주워 낱말을 만드는 모자 찾는 날. 가까이·조금 멀리·아주 멀리 세 코스가 있고, 가던 길을 이어서 갈 수 있어요. 만난 낱말 친구는 지도에 살아요",
+  "pub_date": "2026-12-19T08:54:21+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.95/DogleDogle_0.1.95_test.apk",
+  "sha256": "d79577127281878437e1cd560349f146db631cbdecd993e6e730914e3d5ad838",
+  "size": 204996705
 }
