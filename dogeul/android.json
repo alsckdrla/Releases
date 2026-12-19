@@ -1,9 +1,9 @@
 {
-  "code": 92,
-  "version": "0.1.92",
-  "notes": "산책에서 가게에 도착하면 판이 과일가게 판매대로 바뀌어요: 빨강·흰 줄무늬 천을 두른 나무 판매대 위에서 이름표를 찾고 낱말을 만들어요. 산책이 끝나면 원래 고른 판으로 돌아가요",
-  "pub_date": "2026-12-19T02:08:41+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.92/DogleDogle_0.1.92_test.apk",
-  "sha256": "0dbb7dbef106704d632743423642474e0752d47b4017ff151fad434bc0946a02",
-  "size": 200725289
+  "code": 93,
+  "version": "0.1.93",
+  "notes": "메인 화면에 \"산책하기\" 카드가 생겼어요: 누르면 바로 도글이와 동네 산책을 떠나고, 끝나면 메인 화면으로 돌아와요(배우기의 초록 산책 버튼은 없어졌어요). 산책 지도에서 뒤로 키를 누르면 낙서하기로 가던 것도 고쳤어요",
+  "pub_date": "2026-12-19T02:52:56+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.93/DogleDogle_0.1.93_test.apk",
+  "sha256": "4db02a6dc74703d65eb884076f38693a1bbb1b24ce7ef4b649a8981ee479a684",
+  "size": 200769052
 }
