@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.45",
-    "notes":  "- 목록을 새로 읽거나, 이름을 바꾸거나, 글꼴·테마·창 너비가 바뀔 때 화면이 저절로 밀리던 것을 고쳤습니다. 보던 파일이 그 자리에 남습니다.\r\n- 맨 위에 보이던 파일을 지워도 화면이 밀리지 않습니다.\r\n- 분류를 접거나 펼 때 누른 제목 줄이 그 자리에 남습니다.\r\n- 느린 드라이브나 큰 폴더에서 뒤로 갈 때, 골라 둔 파일과 스크롤 자리가 안 돌아오던 것을 고쳤습니다.",
-    "pub_date":  "2026-12-19T10:47:13Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.45/mcFiles_0.2.45_x64-setup.exe",
-    "sha256":  "eec95f8f641781eca4ea52766d525ae88af8f70ca383724aa94cb767449f8881",
-    "size":  15799759
+    "version":  "0.2.46",
+    "notes":  "- 연결한 NAS의 폴더가 비어 보이던 것을 고쳤습니다. 색인하지 않아도 폴더를 열면 바로 보입니다.\r\n- \"찾을 위치\"에서 뺀 드라이브도 폴더를 열면 바로 보입니다.\r\n- NAS 드라이브에 이름을 붙일 수 있고, 왼쪽 목록에 Z(이름):처럼 보입니다. 이름은 NAS 추가·바꾸기 창에서 정하고, 비워 두면 Z(NAS):로 보입니다.\r\n- 트레이에 남기기를 켜 두었을 때 \"다시 시작\"이 안 되던 것을 고쳤습니다.",
+    "pub_date":  "2026-12-19T13:22:26Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.46/mcFiles_0.2.46_x64-setup.exe",
+    "sha256":  "9c1e2b039f83d7700245cff23a6c520c5e3841c3af47de09a89e9ab567d125c3",
+    "size":  15812613
 }
