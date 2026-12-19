@@ -1,9 +1,9 @@
 {
-  "code": 91,
-  "version": "0.1.91",
-  "notes": "산책 이야기마다 놀이가 달라요: 심부름 가는 날엔 들르는 곳마다 쪽지 낱말과 같은 이름표를 찾고(쉬움 3개, 보통·어려움 4개, 어려움은 쪽지를 듣기만 해요), 소풍 가는 날엔 그대로 낱말을 만들어요",
-  "pub_date": "2026-12-18T12:34:15+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.91/DogleDogle_0.1.91_test.apk",
-  "sha256": "ed98a45d229f674eb501b15cd3accc4fa7643aac2d3f6ae92c682140e133602f",
-  "size": 200659933
+  "code": 92,
+  "version": "0.1.92",
+  "notes": "산책에서 가게에 도착하면 판이 과일가게 판매대로 바뀌어요: 빨강·흰 줄무늬 천을 두른 나무 판매대 위에서 이름표를 찾고 낱말을 만들어요. 산책이 끝나면 원래 고른 판으로 돌아가요",
+  "pub_date": "2026-12-19T02:08:41+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.92/DogleDogle_0.1.92_test.apk",
+  "sha256": "0dbb7dbef106704d632743423642474e0752d47b4017ff151fad434bc0946a02",
+  "size": 200725289
 }
