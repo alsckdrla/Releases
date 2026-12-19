@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.31",
-    "notes":  "- 폴더에 들어갔다가 뒤로 가면 보던 자리로 돌아갑니다. 앞으로(→)와 위로(↑)도 같습니다.\r\n- 스크롤 속도의 튕김 배수 기본값을 1로 바꿨습니다. 손가락이 움직인 속도 그대로 튕깁니다. 직접 고른 값은 그대로 둡니다.",
-    "pub_date":  "2026-12-19T07:16:18Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.31/mcFiles-phone_0.2.31_arm64_v8a.apk",
-    "sha256":  "3909dd1cc09bed9faa9773413a1bef177d0727ce28781a3dbf42ae44e9da6563",
-    "size":  35271002
+    "version":  "0.2.32",
+    "notes":  "- \"태그한 파일\"에 태그 붙은 폴더도 나옵니다. 아래 \"폴더 안에 n개 더\"나 \"하위 폴더 포함\"으로 폴더 안의 파일까지 펼칩니다.\r\n- 태그를 여러 개 고를 수 있습니다. 누르면 더해지고, 꾹 누르면 모두·하나라도·제외를 고릅니다.\r\n- 태그에서 들어간 폴더는 위로나 뒤로를 누르면 태그 화면으로 돌아옵니다.",
+    "pub_date":  "2026-12-19T08:24:42Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.32/mcFiles-phone_0.2.32_arm64_v8a.apk",
+    "sha256":  "e020608576060dce73558150b9014c6d9b17bd6eab9cf9c218f417be85a649c0",
+    "size":  35295578
 }
