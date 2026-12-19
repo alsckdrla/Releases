@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.29",
-    "notes":  "- 지도에서 사진 썸네일이 서로 겹치지 않습니다. 겹칠 만큼 가까운 묶음은 하나로 합쳐 개수를 보여 주고, 확대하면 다시 나뉩니다.",
-    "pub_date":  "2026-12-19T02:35:49Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.29/mcFiles-phone_0.2.29_arm64_v8a.apk",
-    "sha256":  "7825d95e18050f0e8cc05b37fbecdcb1fd966d5ecb999a0e1e6d4f60b74120d8",
-    "size":  35262810
+    "version":  "0.2.30",
+    "notes":  "- 사진·영상이 많은 폴더에 들어가면 알고 있는 파일부터 바로 보여 주고, 나머지는 뒤에서 채웁니다.\r\n- 보고 있는 폴더의 파일이 바뀌어도 화면의 그림이 깜박이지 않습니다.\r\n- 찾기 칸 옆 \"메모\" 단추로 파일마다 보이는 메모 단추를 켜고 끌 수 있습니다.\r\n- 개별 저장한 폴더 분류·정렬의 \"잊기\" 이름을 \"지우기\"로 바꿨습니다.",
+    "pub_date":  "2026-12-19T06:15:33Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.30/mcFiles-phone_0.2.30_arm64_v8a.apk",
+    "sha256":  "406896312697b61ab3e1f0c357a3e0add0a90723cd02e5a76478bbbdffa48b85",
+    "size":  35271002
 }
