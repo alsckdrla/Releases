@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.27",
-    "notes":  "- 즐겨찾기 탭을 꾹 눌러 끌면 다른 탭이 비켜서며 놓일 자리가 보이고, 떼면 그 자리로 옮겨집니다. 움직이지 않고 떼면 탭 메뉴가 열립니다.",
-    "pub_date":  "2026-12-18T06:43:37Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.27/mcFiles-phone_0.2.27_arm64_v8a.apk",
-    "sha256":  "2c0a50a4a6c9babbb38d72c097140abd82c6c524adfe22e94f31109af49d8c88",
-    "size":  35234138
+    "version":  "0.2.28",
+    "notes":  "- 사진·영상 썸네일과 폴더 열기가 훨씬 빨라졌습니다. 한 번 본 폴더는 거의 바로 뜹니다.\r\n- 썸네일은 앱의 임시 저장 공간에 300MB까지만 보관하고 오래된 것부터 지웁니다. 원본 파일은 바꾸지 않습니다.",
+    "pub_date":  "2026-12-19T02:11:19Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.28/mcFiles-phone_0.2.28_arm64_v8a.apk",
+    "sha256":  "a55652a4fc7fda3b908201d3b02f82e7e9456484ee2684abeb18f15d219a5cff",
+    "size":  35254618
 }
