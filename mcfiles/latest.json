@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.39",
-    "notes":  "- 사진이 이제 전체 화면으로 열립니다. 설정 → 뷰어의 \"사진을 전체 화면으로 열기\"를 끄면 전처럼 마지막에 보던 모양으로 열립니다.\r\n- 사진 창 위 막대에 \"정보\" 단추가 생겼습니다(I). 기본 정보·별점·날짜·장소·메모·필기를 보고 고칠 수 있습니다.\r\n- 사진 창의 장소 옆에 지도 단추가 늘 보입니다. 장소가 있으면 그곳으로, 없으면 전체 지도로 들어갑니다.\r\n- 파일 선택을 풀거나 다른 폴더로 옮겨도 메모 칸에 \"그림 위 필기\" 썸네일이 남던 것을 고쳤습니다.",
-    "pub_date":  "2026-12-19T02:09:20Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.39/mcFiles_0.2.39_x64-setup.exe",
-    "sha256":  "507ac84ef63c8c603650c31a3124e6306fcda14836d83ac04655ca0485615f1f",
-    "size":  15745305
+    "version":  "0.2.40",
+    "notes":  "- 지도에서 사진 썸네일이 서로 겹치지 않습니다. 겹칠 만큼 가까운 묶음은 하나로 합쳐 개수를 보여 주고, 확대하면 다시 나뉩니다.",
+    "pub_date":  "2026-12-19T02:33:45Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.40/mcFiles_0.2.40_x64-setup.exe",
+    "sha256":  "b59ba8723be91700ab94c659c571ab86da0680c3d16cf1da084a7494e5e7be1c",
+    "size":  15751060
 }
