@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.28",
-    "notes":  "- 사진·영상 썸네일과 폴더 열기가 훨씬 빨라졌습니다. 한 번 본 폴더는 거의 바로 뜹니다.\r\n- 썸네일은 앱의 임시 저장 공간에 300MB까지만 보관하고 오래된 것부터 지웁니다. 원본 파일은 바꾸지 않습니다.",
-    "pub_date":  "2026-12-19T02:11:19Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.28/mcFiles-phone_0.2.28_arm64_v8a.apk",
-    "sha256":  "a55652a4fc7fda3b908201d3b02f82e7e9456484ee2684abeb18f15d219a5cff",
-    "size":  35254618
+    "version":  "0.2.29",
+    "notes":  "- 지도에서 사진 썸네일이 서로 겹치지 않습니다. 겹칠 만큼 가까운 묶음은 하나로 합쳐 개수를 보여 주고, 확대하면 다시 나뉩니다.",
+    "pub_date":  "2026-12-19T02:35:49Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.29/mcFiles-phone_0.2.29_arm64_v8a.apk",
+    "sha256":  "7825d95e18050f0e8cc05b37fbecdcb1fd966d5ecb999a0e1e6d4f60b74120d8",
+    "size":  35262810
 }
