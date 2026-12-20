@@ -1,9 +1,9 @@
 {
-  "code": 98,
-  "version": "0.1.98",
-  "notes": "산책 \"비 오는 날\": 도글이가 거꾸로 쓴 우산을 아이가 콕 눌러 바로 세워 줘요. 판과 지도 어디서든 누를 수 있고, 도글이가 고맙다고 해요. 우산 막대가 너무 길던 것도 고쳤어요",
-  "pub_date": "2026-12-20T05:15:25+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.98/DogleDogle_0.1.98_test.apk",
-  "sha256": "2c815b2a43bf067c693ece65103907189a429e2933d8c5bc92296fd80592bf92",
-  "size": 207901471
+  "code": 99,
+  "version": "0.1.99",
+  "notes": "산책 \"비 오는 날\": 우산을 고쳐 줬을 때 도글이가 하는 말 2개도 이제 도글이 목소리로 나와요",
+  "pub_date": "2026-12-20T05:37:01+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.99/DogleDogle_0.1.99_test.apk",
+  "sha256": "233dd4e0866dbc3d2ae444d4eae3228a4a8b68854352febe5a5ad6d413eea60d",
+  "size": 207964003
 }
