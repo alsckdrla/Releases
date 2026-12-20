@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.42",
-    "notes":  "앨범에 들어가고 나오는 것이 바로 됩니다. 사진·영상은 화면 가운데를 중심으로 부드럽게 돌고 자동 회전이 빨라졌습니다. 가로로 보다가 나와도 세로 화면으로 바로 돌아옵니다.",
-    "pub_date":  "2026-12-20T09:54:42Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.42/mcFiles-phone_0.2.42_arm64_v8a.apk",
-    "sha256":  "337aeb1669bc2e182c9ab196e80a306f4d9ae2c6c02881fb7ea9256ddb6b18a0",
-    "size":  32882342
+    "version":  "0.2.43",
+    "notes":  "사진·영상을 크게 볼 때 안드로이드 하단바와 겹치지 않습니다(사진만 볼 때는 하단바도 숨음). 메모를 쓸 때 키보드가 메모 칸을 가리지 않습니다.",
+    "pub_date":  "2026-12-20T10:30:14Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.43/mcFiles-phone_0.2.43_arm64_v8a.apk",
+    "sha256":  "cfa6676cfe88c14be3061510223f4eb37dc6a71bd9dd108aef0e12c552b8b025",
+    "size":  32898726
 }
