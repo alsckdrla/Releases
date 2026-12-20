@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.0",
-    "notes":  "필기감 시험판입니다. 필압에 따라 굵기와 농도가 변하는 선, 선 보정과 예측, FPS와 지연 표시, 자동 측정이 들어 있습니다.",
-    "pub_date":  "2026-12-20T02:13:00Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.2.0/mcSketch_0.2.0_x64-setup.exe",
-    "sha256":  "7b62f5cc2583c096855fad59742d1803bbf2eca8b97e3f857795893f3f46f30d",
-    "size":  2252473
+    "version":  "0.2.1",
+    "notes":  "연필, 콘테, 지우개가 생겼습니다. 종이 결이 드러나는 질감에 가장자리도 자연스럽게 거칩니다. 도구마다 굵기와 농도를 따로 기억하고, 필압을 세 단계로 고를 수 있습니다.",
+    "pub_date":  "2026-12-20T02:56:17Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.2.1/mcSketch_0.2.1_x64-setup.exe",
+    "sha256":  "b8c05b5d70ccda0403b49a35268be794837fe8d2abbe81e0dfee23186939fcb4",
+    "size":  2265104
 }
