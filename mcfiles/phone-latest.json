@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.37",
-    "notes":  "- NAS를 여러 개 등록할 수 있습니다.\r\n- 파일 탭과 갤러리가 같은 드라이브를 봅니다. 드라이브마다 마지막에 보던 폴더로 열립니다.\r\n- 색인할 드라이브를 설정에서 켜고 끕니다. SD 카드·USB·NAS는 켜지 않으면 연 폴더만 읽습니다.\r\n- NAS 전체를 읽는 것은 와이파이일 때만 하고, 멈추면 다음에 이어서 읽습니다.\r\n- 폴더·파일의 메뉴에 \"색인…\"이 생겼습니다. 색인에서 제외한 폴더는 열 때만 읽고 이름과 썸네일을 남기지 않으며, 갤러리·태그·지도·PC 동기화에 나오지 않습니다.",
-    "pub_date":  "2026-12-20T01:45:25Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.37/mcFiles-phone_0.2.37_arm64_v8a.apk",
-    "sha256":  "a8596963bf1771c9d2651cc791f036d0b58837497504f8addfc7cd9ab2f39e67",
-    "size":  35492186
+    "version":  "0.2.38",
+    "notes":  "- 다른 파일에 그린 필기를 불러올 수 있습니다. 그림 위 필기와 메모 옆 필기 모두 되고, 사본이 지금 필기에 더해집니다.\n- 메모장(.txt)·워드(.docx)·한글(.hwpx)·오픈도큐먼트(.odt) 문서의 글을 메모로 불러올 수 있습니다. 있던 메모 뒤에 붙습니다.\n- 정보 화면의 메모 아래 \"불러오기…\"를 누르면 됩니다. 필기 화면과 사진 위 그리기 막대에도 단추가 있습니다.\n- 불러온 것은 실행 취소 한 번으로 되돌립니다.",
+    "pub_date":  "2026-12-20T02:15:15Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.38/mcFiles-phone_0.2.38_arm64_v8a.apk",
+    "sha256":  "76640fd88ee9204cf7884145efdb2f8524205f939199621ddef5c59cf5347e46",
+    "size":  35533146
 }
