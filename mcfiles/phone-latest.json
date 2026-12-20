@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.41",
-    "notes":  "- 색인을 끈 NAS도 일반 탐색기처럼, 폴더에 들어갈 때마다 새로 읽습니다. 전에는 1분 안에 다시 열면 새로 읽지 않았습니다.\r\n- 보일 파일 종류를 바꿨을 때 위에 나오던 종류 이름과 × 줄을 없앴습니다. 이제 오른쪽 위 종류 단추의 색으로만 알려 줍니다.",
-    "pub_date":  "2026-12-20T04:37:34Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.41/mcFiles-phone_0.2.41_arm64_v8a.apk",
-    "sha256":  "7b0aae0a71c87991d5338fdcf5a684ec35f43e6f6a9ef4957bc139cfff9419bd",
-    "size":  35557722
+    "version":  "0.2.42",
+    "notes":  "앨범에 들어가고 나오는 것이 바로 됩니다. 사진·영상은 화면 가운데를 중심으로 부드럽게 돌고 자동 회전이 빨라졌습니다. 가로로 보다가 나와도 세로 화면으로 바로 돌아옵니다.",
+    "pub_date":  "2026-12-20T09:54:42Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.42/mcFiles-phone_0.2.42_arm64_v8a.apk",
+    "sha256":  "337aeb1669bc2e182c9ab196e80a306f4d9ae2c6c02881fb7ea9256ddb6b18a0",
+    "size":  32882342
 }
