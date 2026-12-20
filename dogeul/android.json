@@ -1,9 +1,9 @@
 {
-  "code": 97,
-  "version": "0.1.97",
-  "notes": "산책 마지막 이야기 \"생일잔치\": 손님 이름표와 도글이 케이크에 글씨를 써요. 쉬움은 빼먹은 첫 글자, 보통은 따라 쓰기, 어려움은 보고 쓰기. 끝에는 생일 노래를 듣고 사진을 찍어요. 할머니 댁·모자·비 오는 날·생일잔치 대사도 모두 도글이 목소리로 나와요",
-  "pub_date": "2026-12-19T12:40:51+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.97/DogleDogle_0.1.97_test.apk",
-  "sha256": "e6fcd93acaf56c49537ba13ecd32365a133bfb0cd706182508dfaa4c5312ad8c",
-  "size": 207882307
+  "code": 98,
+  "version": "0.1.98",
+  "notes": "산책 \"비 오는 날\": 도글이가 거꾸로 쓴 우산을 아이가 콕 눌러 바로 세워 줘요. 판과 지도 어디서든 누를 수 있고, 도글이가 고맙다고 해요. 우산 막대가 너무 길던 것도 고쳤어요",
+  "pub_date": "2026-12-20T05:15:25+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.98/DogleDogle_0.1.98_test.apk",
+  "sha256": "2c815b2a43bf067c693ece65103907189a429e2933d8c5bc92296fd80592bf92",
+  "size": 207901471
 }
