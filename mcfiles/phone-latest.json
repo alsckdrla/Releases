@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.36",
-    "notes":  "- NAS를 공유 폴더 이름 없이도 연결할 수 있습니다(WebDAV). 연결하면 공유 폴더가 모두 보입니다.\r\n- NAS를 전부 훑지 않고, 여는 폴더만 바로 읽습니다.\r\n- 갤러리 위에서 휴대폰·NAS·다른 기기를 고를 수 있습니다. NAS를 고르면 NAS의 사진과 앨범이 보입니다.\r\n- 막 복사해서 아직 안 보이던 휴대폰 파일도 폴더를 열면 보입니다.",
-    "pub_date":  "2026-12-19T13:24:28Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.36/mcFiles-phone_0.2.36_arm64_v8a.apk",
-    "sha256":  "0a5ac909fbedfd9e56819f643087455cfc44daffde7054982b14894a82172acf",
-    "size":  35377498
+    "version":  "0.2.37",
+    "notes":  "- NAS를 여러 개 등록할 수 있습니다.\r\n- 파일 탭과 갤러리가 같은 드라이브를 봅니다. 드라이브마다 마지막에 보던 폴더로 열립니다.\r\n- 색인할 드라이브를 설정에서 켜고 끕니다. SD 카드·USB·NAS는 켜지 않으면 연 폴더만 읽습니다.\r\n- NAS 전체를 읽는 것은 와이파이일 때만 하고, 멈추면 다음에 이어서 읽습니다.\r\n- 폴더·파일의 메뉴에 \"색인…\"이 생겼습니다. 색인에서 제외한 폴더는 열 때만 읽고 이름과 썸네일을 남기지 않으며, 갤러리·태그·지도·PC 동기화에 나오지 않습니다.",
+    "pub_date":  "2026-12-20T01:45:25Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.37/mcFiles-phone_0.2.37_arm64_v8a.apk",
+    "sha256":  "a8596963bf1771c9d2651cc791f036d0b58837497504f8addfc7cd9ab2f39e67",
+    "size":  35492186
 }
