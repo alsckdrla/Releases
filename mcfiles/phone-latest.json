@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.38",
-    "notes":  "- 다른 파일에 그린 필기를 불러올 수 있습니다. 그림 위 필기와 메모 옆 필기 모두 되고, 사본이 지금 필기에 더해집니다.\n- 메모장(.txt)·워드(.docx)·한글(.hwpx)·오픈도큐먼트(.odt) 문서의 글을 메모로 불러올 수 있습니다. 있던 메모 뒤에 붙습니다.\n- 정보 화면의 메모 아래 \"불러오기…\"를 누르면 됩니다. 필기 화면과 사진 위 그리기 막대에도 단추가 있습니다.\n- 불러온 것은 실행 취소 한 번으로 되돌립니다.",
-    "pub_date":  "2026-12-20T02:15:15Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.38/mcFiles-phone_0.2.38_arm64_v8a.apk",
-    "sha256":  "76640fd88ee9204cf7884145efdb2f8524205f939199621ddef5c59cf5347e46",
-    "size":  35533146
+    "version":  "0.2.39",
+    "notes":  "- 폴더마다 보이는 파일 종류도 따로 저장할 수 있습니다. \"보기\"나 \"종류\"에서 \"분류·정렬·종류 개별 저장\"을 켠 폴더는 그 폴더에서 고른 종류만 보입니다. 다른 폴더는 그대로입니다.\r\n- http://로 적은 NAS(WebDAV) 주소가 막히던 문제를 고쳤습니다. 같은 포트에 https로 먼저 연결하고, https가 없을 때만 http로 연결합니다.\r\n- 종류를 하나만 켜 두고 앱을 다시 열었을 때 종류 단추가 제대로 바뀌지 않을 수 있던 문제를 고쳤습니다.",
+    "pub_date":  "2026-12-20T03:03:55Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.39/mcFiles-phone_0.2.39_arm64_v8a.apk",
+    "sha256":  "f2f5f8d70f67df78dd190e393942042b1c415589fb29976c236ebefb6a898848",
+    "size":  35541338
 }
