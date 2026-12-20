@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.43",
-    "notes":  "사진·영상을 크게 볼 때 안드로이드 하단바와 겹치지 않습니다(사진만 볼 때는 하단바도 숨음). 메모를 쓸 때 키보드가 메모 칸을 가리지 않습니다.",
-    "pub_date":  "2026-12-20T10:30:14Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.43/mcFiles-phone_0.2.43_arm64_v8a.apk",
-    "sha256":  "cfa6676cfe88c14be3061510223f4eb37dc6a71bd9dd108aef0e12c552b8b025",
-    "size":  32898726
+  "version": "0.2.44",
+  "notes": "사진·동영상·메모·필기를 다른 앱으로 공유합니다(필기 넣기, 위치 빼기, ZIP). 회전 단추를 길게 누르면 기울기에 따라 회전하고, 회전 시간은 설정에서 정합니다. 사진을 위로 밀면 막대, 아래로 밀면 목록으로 갑니다. 동영상 길이가 보입니다. 갤러리 앨범이 빨라졌고 여러 앨범을 하나로 합칠 수 있습니다.",
+  "pub_date": "2026-12-20T14:39:06Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.44/mcFiles-phone_0.2.44_arm64_v8a.apk",
+  "sha256": "d6f98c9ba5243e4f25cd3d2c43c9da02c0ecffe08998614065581e4829bafece",
+  "size": 33037990
 }
