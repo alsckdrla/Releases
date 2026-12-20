@@ -1,8 +1,8 @@
 {
-  "version": "0.2.45",
-  "notes": "사진·동영상을 크게 볼 때 좌우로 넘기기가 안 되던 것을 고쳤습니다. 하단 막대가 손가락을 따라 오르내리고, 넘기다가 되돌리면 원래 사진으로 돌아갑니다.",
-  "pub_date": "2026-12-20T14:56:18Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.45/mcFiles-phone_0.2.45_arm64_v8a.apk",
-  "sha256": "e37efc1b4f765e338582690a8c0faa5e88f3ab3f3e3050553e9bf00b385fcba6",
+  "version": "0.2.46",
+  "notes": "사진·동영상을 크게 볼 때, 넘어가는 도중에 또 밀면 이어서 넘어갑니다(가로·세로 모두). 빠르게 여러 번 밀면 민 만큼 넘어갑니다.",
+  "pub_date": "2026-12-20T15:10:34Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.46/mcFiles-phone_0.2.46_arm64_v8a.apk",
+  "sha256": "aa322ae5f3cc97e7dc3ed5ec722b2e0a4bb0d72f36709a7ae2e29b6d47cf10cc",
   "size": 33042086
 }
