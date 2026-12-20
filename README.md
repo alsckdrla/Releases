@@ -58,3 +58,11 @@
 - 안드로이드 휴대폰 처음 설치: [1.0.2 APK](https://github.com/alsckdrla/Releases/releases/download/medichk-v1.0.2/MediChk_1.0.2.apk) (휴대폰에서 받아 열기 → "이 출처 허용" → 설치)
 - 설치한 뒤에는 앱을 열 때 새 판을 알려 주고 스스로 업데이트합니다 (`medichk/android.json`)
 <!-- /medichk -->
+
+<!-- mcsketch -->
+## mcSketch (스케치)
+
+- PC(Windows 10·11, 64비트) 처음 설치: [최신 설치 파일](https://github.com/alsckdrla/Releases/releases/download/mcsketch-latest/mcSketch_latest_x64-setup.exe) (관리자 권한 없이 사용자 폴더에 설치)
+- 안드로이드(10 이상) 휴대폰·태블릿 처음 설치: [최신 APK](https://github.com/alsckdrla/Releases/releases/download/mcsketch-latest/mcSketch_latest.apk) (받아서 열기 → "이 출처 허용" → 설치)
+- 설치한 뒤에는 앱이 새 버전을 알려 주고 스스로 업데이트합니다 (`mcsketch/latest.json` · `mcsketch/android.json`)
+<!-- /mcsketch -->

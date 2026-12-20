@@ -1,0 +1,8 @@
+{
+    "version":  "0.2.0",
+    "notes":  "필기감 시험판입니다. 필압에 따라 굵기와 농도가 변하는 선, 선 보정과 예측, FPS와 지연 표시, 자동 측정이 들어 있습니다.",
+    "pub_date":  "2026-12-20T02:13:00Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.2.0/mcSketch_0.2.0_x64-setup.exe",
+    "sha256":  "7b62f5cc2583c096855fad59742d1803bbf2eca8b97e3f857795893f3f46f30d",
+    "size":  2252473
+}
