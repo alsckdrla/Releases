@@ -1,9 +1,9 @@
 {
-    "version":  "0.6.0",
-    "code":  6000,
-    "notes":  "색 팔레트: 색 창과 색 선택 창(HSB, RGB, Lab, CMYK, 컬러코드), 나만의 팔레트를 만들어 저장하고 여러 개를 열어 두고 쓰기, 스포이드, 벌어진 틈을 막아 주는 채우기",
-    "pub_date":  "2026-12-20T14:49:47Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.6.0/mcSketch_0.6.0.apk",
-    "sha256":  "449e49769359dd321a397648b08df2e0ffbb9eee73021757a33285494d483749",
-    "size":  6907009
+    "version":  "0.7.0",
+    "code":  7000,
+    "notes":  "패널 배치: 도구, 색, 팔레트, 레이어 창을 떼어내고, 옮기고, 다시 붙이고, 탭으로 묶기. 배치는 저장되고 “보기 → 창을 처음 자리로”로 되돌림",
+    "pub_date":  "2026-12-20T15:36:09Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.7.0/mcSketch_0.7.0.apk",
+    "sha256":  "16640bab96446fbd9572167bb7ddc091f81921f39b94649c3176703338096316",
+    "size":  7021697
 }
