@@ -1,8 +1,8 @@
 {
-  "version": "0.2.46",
-  "notes": "사진·동영상을 크게 볼 때, 넘어가는 도중에 또 밀면 이어서 넘어갑니다(가로·세로 모두). 빠르게 여러 번 밀면 민 만큼 넘어갑니다.",
-  "pub_date": "2026-12-20T15:10:34Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.46/mcFiles-phone_0.2.46_arm64_v8a.apk",
-  "sha256": "aa322ae5f3cc97e7dc3ed5ec722b2e0a4bb0d72f36709a7ae2e29b6d47cf10cc",
-  "size": 33042086
+  "version": "0.2.47",
+  "notes": "설정 화면을 연결·보기·사진·기타 네 탭으로 나눴습니다. 좌우로 밀어서도 바뀌고, 마지막에 본 탭으로 열립니다.",
+  "pub_date": "2026-12-20T15:21:36Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.47/mcFiles-phone_0.2.47_arm64_v8a.apk",
+  "sha256": "0cf5c5b18e56224d4d14265610cea96aa58c03bf6f7b697f225bc5df8d00012d",
+  "size": 33046182
 }
