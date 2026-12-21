@@ -1,8 +1,8 @@
 {
-  "version": "0.2.58",
-  "notes": "잇달아 쓸어 넘길 때 목록이 멈추던 것을 고쳤습니다. 손을 뗄 때의 속도를 터치 시각으로 마지막 0.1초 동안 잽니다. 스크롤 기본값: 쓸어 넘기는 속도 배수 1.2, 끄는 동안 목록이 움직이는 거리 110%.",
-  "pub_date": "2026-12-21T14:31:04Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.58/mcFiles-phone_0.2.58_arm64_v8a.apk",
-  "sha256": "ed9fc76eee14d03886cd66c9a75eaf7f508574c39617c52b30119aeeadfd4a0c",
-  "size": 33148582
+  "version": "0.2.59",
+  "notes": "스크롤 기본값: 최대 속도 30000, 쓸어 넘기는 속도 배수 1.5, 끄는 동안 목록이 움직이는 거리 100%. 파일·갤러리 탭에서 고른 뒤 더 보기의 \"기기 (파일 보내고 가져오기)\"로 다른 기기에 보낼 수 있습니다.",
+  "pub_date": "2026-12-21T15:12:36Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.59/mcFiles-phone_0.2.59_arm64_v8a.apk",
+  "sha256": "dc4639708c95a9bdb19a047e037c778064c95641ace2eabe49f658773a95d890",
+  "size": 33156774
 }
