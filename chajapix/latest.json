@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.55",
-    "notes":  "- 사진 창에서 Ctrl+P나 위 막대의 프린터 단추로 인쇄할 수 있습니다. 탐색기에서 오른쪽 클릭 \"인쇄\"한 것과 같은 Windows 사진 인쇄 창이 뜹니다.",
-    "pub_date":  "2026-12-21T02:50:03Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.55/mcFiles_0.2.55_x64-setup.exe",
-    "sha256":  "fdcabbaeb059054ead86618469ce2a8f23e2c84c925aca6d6a85c4f31a2f6028",
-    "size":  15978610
+    "version":  "0.2.56",
+    "notes":  "- 폴더를 열면 디스크를 다시 읽어, 바뀐 것이 있으면 바로 반영합니다.\r\n- Windows·Program Files·ProgramData·AppData 같은 시스템 폴더도 폴더 화면에 보입니다. 안의 파일은 열 때 읽고, 전체 찾기에는 나오지 않습니다.\r\n- 숨김 폴더는 탐색기처럼 \"숨김 항목\"을 켜면 보이고, 숨김과 시스템이 함께 붙은 폴더($Recycle.Bin 등)는 늘 숨깁니다.",
+    "pub_date":  "2026-12-21T04:20:51Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.56/mcFiles_0.2.56_x64-setup.exe",
+    "sha256":  "d9ff5a6f0fea6a3dd0103803cec6bef46fe8354f491bf07e7d4a60763211cfb6",
+    "size":  15976758
 }
