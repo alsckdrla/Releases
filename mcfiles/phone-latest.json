@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.55",
-    "notes":  "- 사진·동영상이 많은 폴더를 여는 동안에도 뒤로 단추와 폴더 이동이 바로 됩니다. 칸은 몇 줄씩 나눠 채우고, 썸네일 만들기·목록 읽기는 화면보다 뒤로 돌립니다.\n- 큰 폴더를 처음 열 때 화면이 멈추던 시간을 줄였습니다.",
-    "pub_date":  "2026-12-21T11:05:03Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.55/mcFiles-phone_0.2.55_arm64_v8a.apk",
-    "sha256":  "458adea962c6b933e63c084b423af4020ef417cf9db336113547f5d82804fac4",
-    "size":  35840346
+    "version":  "0.2.56",
+    "notes":  "- 폴더를 연 직후, 썸네일이 오기 전에 사진 가장자리를 누르거나 쓸어도 바로 열리고 스크롤됩니다(전에는 빈 곳으로 보아 반응이 없었습니다).\r\n- 갤러리에서 앨범 목록으로 돌아온 자리가 밀리면 다시 맞춥니다.",
+    "pub_date":  "2026-12-21T12:19:05Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.56/mcFiles-phone_0.2.56_arm64_v8a.apk",
+    "sha256":  "1a8b31f5fa1c0c24471852bceb5daafe33a9decdd31593a2cf463471b2f17e93",
+    "size":  35844442
 }
