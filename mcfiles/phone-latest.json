@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.56",
-    "notes":  "- 폴더를 연 직후, 썸네일이 오기 전에 사진 가장자리를 누르거나 쓸어도 바로 열리고 스크롤됩니다(전에는 빈 곳으로 보아 반응이 없었습니다).\r\n- 갤러리에서 앨범 목록으로 돌아온 자리가 밀리면 다시 맞춥니다.",
-    "pub_date":  "2026-12-21T12:19:05Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.56/mcFiles-phone_0.2.56_arm64_v8a.apk",
-    "sha256":  "1a8b31f5fa1c0c24471852bceb5daafe33a9decdd31593a2cf463471b2f17e93",
+    "version":  "0.2.57",
+    "notes":  "- 썸네일을 읽는 동안 쓸어 넘겨도 손을 떼면 목록이 계속 흘러갑니다(전에는 가끔 누른 것처럼 멈췄습니다).\r\n- 켜자마자 \"더보기\"를 눌러도 열립니다.",
+    "pub_date":  "2026-12-21T12:52:27Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.57/mcFiles-phone_0.2.57_arm64_v8a.apk",
+    "sha256":  "c071a554c4af81265ea4515614165ece88f1a0537ad70ed7e0f3a8cad80cb218",
     "size":  35844442
 }
