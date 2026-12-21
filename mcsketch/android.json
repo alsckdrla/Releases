@@ -1,9 +1,9 @@
 {
-    "version":  "0.7.0",
-    "code":  7000,
-    "notes":  "패널 배치: 도구, 색, 팔레트, 레이어 창을 떼어내고, 옮기고, 다시 붙이고, 탭으로 묶기. 배치는 저장되고 “보기 → 창을 처음 자리로”로 되돌림",
-    "pub_date":  "2026-12-20T15:36:09Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.7.0/mcSketch_0.7.0.apk",
-    "sha256":  "16640bab96446fbd9572167bb7ddc091f81921f39b94649c3176703338096316",
-    "size":  7021697
+    "version":  "0.8.0",
+    "code":  8000,
+    "notes":  "레이어: 혼합 모드 24종, 아래 레이어에 클리핑, 투명 부분 잠금, 복제, 아래 레이어와 합치기, 이름 바꾸기, 끌어서 순서 바꾸기",
+    "pub_date":  "2026-12-21T05:07:20Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.8.0/mcSketch_0.8.0.apk",
+    "sha256":  "deb1c96facf59a5adc0f959446f121085bab44b30940e71d6f3067b4c25c00d3",
+    "size":  7201921
 }
