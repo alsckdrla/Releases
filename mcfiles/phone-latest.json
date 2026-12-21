@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.50",
-    "notes":  "- 갤러리의 \"사진\"·\"앨범\" 목록을 저장해 두어, 앱을 켜면 바로 보입니다. 그 뒤 바뀐 사진이 없으면 다시 읽지 않습니다.\r\n- 사진이나 태그가 바뀌면 그 사진만 다시 읽어 목록에 반영합니다.",
-    "pub_date":  "2026-12-21T02:52:11Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.50/mcFiles-phone_0.2.50_arm64_v8a.apk",
-    "sha256":  "3667a094856dd93183bfe31855fa4d27f7395e2fed567879f8866cfa84e07bec",
-    "size":  35815770
+    "version":  "0.2.51",
+    "notes":  "- 앱을 껐다 켜도 파일 탭의 마지막 폴더가 바로 보입니다.\r\n- 켤 때 휴대폰 사진 살펴보기를 조용히 뒤에서 합니다.\r\n- 파일 탭 아래에 드라이브의 사용 공간·전체 공간(남은 공간)을 보입니다.",
+    "pub_date":  "2026-12-21T04:22:40Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.51/mcFiles-phone_0.2.51_arm64_v8a.apk",
+    "sha256":  "d5c1cb04d12419649aea08f4135d849377cb491f5dec01de1232b853a85acb62",
+    "size":  35823962
 }
