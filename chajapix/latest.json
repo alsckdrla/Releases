@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.58",
-    "notes":  "- 정렬·분류에 \"폴더 앞으로\"를 더했습니다. \"폴더 따로\"를 끄면 나오며, 켜면 분류마다 폴더를 파일 앞에 모읍니다(예: 오늘 - 폴더1, 폴더2, 파일1, 파일2).",
-    "pub_date":  "2026-12-21T08:20:25Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.58/mcFiles_0.2.58_x64-setup.exe",
-    "sha256":  "d177ca64f5428779826ebbb4c3fd1649bc49742bd191eef7d5c2b9aeddd4e431",
-    "size":  15980348
+  "version": "0.2.59",
+  "notes": "설정에서 업데이트 확인 상자를 닫은 뒤에도 mcFiles 창이 앞에 남습니다.",
+  "pub_date": "2026-12-21T15:11:19Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.59/mcFiles_0.2.59_x64-setup.exe",
+  "sha256": "4086b258f192a0572b7ef7c7b83f5b97f11286342c67153153fb333433e7862f",
+  "size": 16024932
 }
