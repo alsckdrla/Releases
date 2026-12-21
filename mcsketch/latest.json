@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.0",
-    "notes":  "레이어: 혼합 모드 24종, 아래 레이어에 클리핑, 투명 부분 잠금, 복제, 아래 레이어와 합치기, 이름 바꾸기, 끌어서 순서 바꾸기",
-    "pub_date":  "2026-12-21T05:07:20Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.8.0/mcSketch_0.8.0_x64-setup.exe",
-    "sha256":  "2bdd44014fd38cc1fc945e0ed1d29dca2bf1dd88dea00a026dd7c2b7d3bc1c76",
-    "size":  2557340
+    "version":  "0.9.0",
+    "notes":  "레이어 마스크와 폴더, 보정 레이어(원본은 그대로 두고 나중에 값을 고치는 색보정), 색보정(색조·채도·명도, 밝기·대비, 레벨, 곡선, 색 균형, 흑백, 반전), 그라데이션, 브러시 끝 모양(각도·둥글기)과 브러시 모양 커서, Alt·펜 옆 버튼으로 스포이드, 도구 커서 아이콘, 단축키 바꾸기와 메뉴 찾기(F3), 새 앱 아이콘, 패널 놓을 곳 표시를 얇은 선으로",
+    "pub_date":  "2026-12-21T11:25:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.9.0/mcSketch_0.9.0_x64-setup.exe",
+    "sha256":  "54237364f5712188c08f68396c9208d0141b659345b4bead5e065075396f60b4",
+    "size":  2898731
 }
