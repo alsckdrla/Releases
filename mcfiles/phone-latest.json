@@ -1,8 +1,8 @@
 {
-  "version": "0.2.48",
-  "notes": "설정 \"기타\"에서 언어를 고를 수 있습니다: 휴대폰 언어대로, 한국어, English, 日本語. 고르면 바로 바뀝니다.",
-  "pub_date": "2026-12-20T15:34:36Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.48/mcFiles-phone_0.2.48_arm64_v8a.apk",
-  "sha256": "45508004fad76bf353b06bd230f6728b00446fb5c827c2e6e43f7b8d99c6b55e",
-  "size": 33050278
+    "version":  "0.2.49",
+    "notes":  "- 갤러리에서 앨범을 직접 만들 수 있습니다. 파일은 그대로 두고, \"앨범에 추가\"로 사진과 동영상을 넣고, 이름 바꾸기·삭제를 합니다.\r\n- 갤러리에서 지우면 파일은 그대로 두고 갤러리(또는 그 앨범)에서만 뺍니다. 실제로 지우려면 \"더 보기 → 파일 삭제…\"를 쓰세요. 뺀 것은 ⋮ \"갤러리에서 뺀 항목\"에서 되돌립니다.\r\n- 갤러리를 처음 열 때 사진과 동영상부터 읽어 더 빨리 보입니다.\r\n- 선택 모드 단추를 ⋮ 왼쪽으로 꺼냈고, 파일을 고르면 아래 막대에 \"이름변경\" 단추가 있습니다.\r\n- 썸네일 왼쪽 아래 파일 형식 표의 배경을 더 투명하게 했습니다.",
+    "pub_date":  "2026-12-21T02:18:01Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.49/mcFiles-phone_0.2.49_arm64_v8a.apk",
+    "sha256":  "73a61deebc82ac1a79c4bb2421542f56d47f380f595fe2153467417060e52c8f",
+    "size":  35803482
 }
