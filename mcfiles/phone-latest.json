@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.57",
-    "notes":  "- 썸네일을 읽는 동안 쓸어 넘겨도 손을 떼면 목록이 계속 흘러갑니다(전에는 가끔 누른 것처럼 멈췄습니다).\r\n- 켜자마자 \"더보기\"를 눌러도 열립니다.",
-    "pub_date":  "2026-12-21T12:52:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.57/mcFiles-phone_0.2.57_arm64_v8a.apk",
-    "sha256":  "c071a554c4af81265ea4515614165ece88f1a0537ad70ed7e0f3a8cad80cb218",
-    "size":  35844442
+  "version": "0.2.58",
+  "notes": "잇달아 쓸어 넘길 때 목록이 멈추던 것을 고쳤습니다. 손을 뗄 때의 속도를 터치 시각으로 마지막 0.1초 동안 잽니다. 스크롤 기본값: 쓸어 넘기는 속도 배수 1.2, 끄는 동안 목록이 움직이는 거리 110%.",
+  "pub_date": "2026-12-21T14:31:04Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.58/mcFiles-phone_0.2.58_arm64_v8a.apk",
+  "sha256": "ed9fc76eee14d03886cd66c9a75eaf7f508574c39617c52b30119aeeadfd4a0c",
+  "size": 33148582
 }
