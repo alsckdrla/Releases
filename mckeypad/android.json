@@ -1,9 +1,9 @@
 {
-  "code": 69,
-  "version": "0.1.69",
-  "notes": "다른 곳에서 복사한 뒤 키보드가 새로 뜰 때(파일 이름 바꾸기 등)도 복사한 글이 상단에 뜸. 3분 안에 복사했고 아직 안 띄운 글만.",
-  "pub_date": "2026-12-21T12:41:37+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.69/mcKeypad_0.1.69.apk",
-  "sha256": "414607903f1d7faac2051a106e508e203f1be8418e9ce9f40b0685dd1eda2fa1",
-  "size": 2048242
+  "code": 70,
+  "version": "0.1.70",
+  "notes": "설정 화면을 탭으로 나눔(시작 · 자판 · 입력 · 기능)",
+  "pub_date": "2026-12-21T13:50:34+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.70/mcKeypad_0.1.70.apk",
+  "sha256": "86850ada1502a2f8aa82915694c35da73b5b9f9e73096f7f74ab8f788ad4e410",
+  "size": 2051202
 }
