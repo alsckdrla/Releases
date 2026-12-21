@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.12",
-    "notes":  "원격 확인 실패 이유 표시(연결 안 됨·겹침·로그인 필요 등), 금방 난 실패는 한 번 더 시도",
-    "pub_date":  "2026-12-21T01:30:06Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.12/GitSyncCheck_2.1.12.exe",
-    "sha256":  "dc747a366e6ca9a0f9da5bbd11cfc5d18739e1a0bbadfcb4f9c356ed868a7862",
-    "size":  180736
+    "version":  "2.1.13",
+    "notes":  "점검 뒤 작업 칸(커밋·pull·push·빌드) 자동 체크 없앰 — 상태를 보고 직접 체크",
+    "pub_date":  "2026-12-21T10:40:58Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.13/GitSyncCheck_2.1.13.exe",
+    "sha256":  "04b23f6fefb5c07c0ad658d9bfc4a16498d6bbedcfe8efe66bfbb836aa5c9848",
+    "size":  180224
 }
