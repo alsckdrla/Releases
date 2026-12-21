@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.51",
-    "notes":  "- 앱을 껐다 켜도 파일 탭의 마지막 폴더가 바로 보입니다.\r\n- 켤 때 휴대폰 사진 살펴보기를 조용히 뒤에서 합니다.\r\n- 파일 탭 아래에 드라이브의 사용 공간·전체 공간(남은 공간)을 보입니다.",
-    "pub_date":  "2026-12-21T04:22:40Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.51/mcFiles-phone_0.2.51_arm64_v8a.apk",
-    "sha256":  "d5c1cb04d12419649aea08f4135d849377cb491f5dec01de1232b853a85acb62",
-    "size":  35823962
+    "version":  "0.2.52",
+    "notes":  "- 꾹 누른 채 그대로 끌면 여러 개를 고릅니다. 끌어 고르기는 상자가 아니라 Shift처럼 처음부터 손가락까지 순서대로 고릅니다.\r\n- 복사·이동하면 위 줄에 \"붙여넣기\"와 × 단추가 나오고, 붙여넣으면 선택이 꺼집니다. \"잘라내기\"는 \"이동\"으로 바꿨습니다.\r\n- 갤러리에서 고를 때 \"파일 편집\"을 체크하면 사진·동영상 파일을 실제로 복사·이동·삭제합니다. 여러 폴더를 합친 앨범에 붙여넣으면 폴더를 고릅니다.\r\n- 갤러리 아래에도 저장 공간을 보입니다.\r\n- 찾기 칸 옆 \"하위 폴더\" 단추.\r\n- 시작 폴더 기본값을 내장 저장소 맨 위로 바꾸고, 설정 \"보기\"에서 시작 폴더를 고를 수 있습니다.",
+    "pub_date":  "2026-12-21T05:48:01Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.52/mcFiles-phone_0.2.52_arm64_v8a.apk",
+    "sha256":  "01172efe7cee67f438b100f922ed5f731eed52cbef2592e99ca565a8e84a6432",
+    "size":  35836250
 }
