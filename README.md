@@ -47,9 +47,9 @@
 <!-- gitsynccheck -->
 ## GitSyncCheck (Git 동기화 점검)
 
-- PC(Windows 10·11) 처음 받기: [GitSyncCheck.exe](https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-latest/GitSyncCheck.exe) (설치 없이 실행 → "설치하기"로 Claude Code 연동)
+- PC(Windows 10·11) 처음 받기: [GitSyncCheck.exe](https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-latest/GitSyncCheck.exe) (설치 없이 실행)
 - 서명되지 않은 exe라 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"
-- 설치한 뒤에는 Claude Code를 켤 때 스스로 업데이트합니다 (`gitsynccheck/latest.json`)
+- 새 판은 프로그램 창에서 알려 주고, 누르면 업데이트합니다 (`gitsynccheck/latest.json`)
 <!-- /gitsynccheck -->
 
 <!-- medichk -->

@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.14",
-    "notes":  "프로젝트 폴더 목록에 번호와 폴더·프로젝트 개수 표시",
-    "pub_date":  "2026-12-22T05:50:43Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.14/GitSyncCheck_2.1.14.exe",
-    "sha256":  "ff6a1b797d3e3e9bd4dc81373ba0b4988c943b102153545e4fe871d46ed8ce7b",
-    "size":  180736
+  "version": "2.1.15",
+  "notes": "Claude Code를 켜고 닫을 때의 자동 점검 없앰 (창을 열 때와 직접 누를 때만), 점검하면 필요한 작업 자동 체크",
+  "pub_date": "2026-12-22T14:15:38Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.15/GitSyncCheck_2.1.15.exe",
+  "sha256": "0df13e44d3a9215165a04217ff7d8cb596fed409539cf157d23e6af7352a0379",
+  "size": 174592
 }
