@@ -1,8 +1,8 @@
 {
-  "version": "0.2.59",
-  "notes": "스크롤 기본값: 최대 속도 30000, 쓸어 넘기는 속도 배수 1.5, 끄는 동안 목록이 움직이는 거리 100%. 파일·갤러리 탭에서 고른 뒤 더 보기의 \"기기 (파일 보내고 가져오기)\"로 다른 기기에 보낼 수 있습니다.",
-  "pub_date": "2026-12-21T15:12:36Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.59/mcFiles-phone_0.2.59_arm64_v8a.apk",
-  "sha256": "dc4639708c95a9bdb19a047e037c778064c95641ace2eabe49f658773a95d890",
-  "size": 33156774
+    "version":  "0.2.60",
+    "notes":  "- NAS를 와이파이(SMB)로 연결할 때 공유 폴더를 비우면 NAS 전체가 보입니다(맨 위에 공유 폴더들). 주소는 192.168.0.20처럼 쓰면 됩니다.\r\n- \"폴더 앞으로\"가 늘 보이고 처음엔 켜져 있습니다. \"폴더 따로 보기\"를 켠 채 끄면 폴더가 파일 뒤로 갑니다.",
+    "pub_date":  "2026-12-22T03:15:28Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.60/mcFiles-phone_0.2.60_arm64_v8a.apk",
+    "sha256":  "3c9c8ab1bffcee16d8bfb833d49d192e553466c50585a014df98ddbc2a144690",
+    "size":  35864922
 }
