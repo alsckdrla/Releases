@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.13",
-    "notes":  "점검 뒤 작업 칸(커밋·pull·push·빌드) 자동 체크 없앰 — 상태를 보고 직접 체크",
-    "pub_date":  "2026-12-21T10:40:58Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.13/GitSyncCheck_2.1.13.exe",
-    "sha256":  "04b23f6fefb5c07c0ad658d9bfc4a16498d6bbedcfe8efe66bfbb836aa5c9848",
-    "size":  180224
+    "version":  "2.1.14",
+    "notes":  "프로젝트 폴더 목록에 번호와 폴더·프로젝트 개수 표시",
+    "pub_date":  "2026-12-22T05:50:43Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.14/GitSyncCheck_2.1.14.exe",
+    "sha256":  "ff6a1b797d3e3e9bd4dc81373ba0b4988c943b102153545e4fe871d46ed8ce7b",
+    "size":  180736
 }
