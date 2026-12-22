@@ -1,8 +1,8 @@
 {
-  "version": "0.2.59",
-  "notes": "설정에서 업데이트 확인 상자를 닫은 뒤에도 mcFiles 창이 앞에 남습니다.",
-  "pub_date": "2026-12-21T15:11:19Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.59/mcFiles_0.2.59_x64-setup.exe",
-  "sha256": "4086b258f192a0572b7ef7c7b83f5b97f11286342c67153153fb333433e7862f",
-  "size": 16024932
+    "version":  "0.2.60",
+    "notes":  "- NAS 추가 창에 공유 폴더 없이 \\\\nas이름(또는 IP)만 쓰면 NAS의 공유 폴더 목록이 나오고, 체크한 공유 폴더마다 드라이브가 하나씩 연결됩니다(예: Z(NAS photo):).\r\n- \"폴더 앞으로\"가 늘 보이고 처음엔 켜져 있습니다. \"폴더 따로 보기\"를 켠 채 끄면 폴더가 파일 뒤로 갑니다.\r\n- 왼쪽 파일 패널의 주소칸이 단추 아래 자기 줄로 옮겨져 넓어졌습니다.",
+    "pub_date":  "2026-12-22T03:13:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.60/mcFiles_0.2.60_x64-setup.exe",
+    "sha256":  "13f5d13dfdc508efa20df1e01b303c668e5fbd49c46d0970bfc024d68800ba57",
+    "size":  15988365
 }
