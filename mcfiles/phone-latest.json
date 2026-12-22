@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.63",
-    "notes":  "- 두 번 탭으로 확대할 때 누른 곳이 손가락 밑에 그대로 남습니다(확대 뒤 사진이 한쪽으로 미끄러지던 것 고침).\r\n- 시작할 때 새 판이 있으면 \"지금 업데이트할까요?\" 예/아니요 창이 뜹니다.",
-    "pub_date":  "2026-12-22T06:11:43Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.63/mcFiles-phone_0.2.63_arm64_v8a.apk",
-    "sha256":  "95e662b5eca9a38d43f3594ab97679751635257ef5148c840cdc3129f8ca17c1",
+    "version":  "0.2.64",
+    "notes":  "- 두 번 탭 확대·축소가 한 동작으로: 커졌다가 옮겨 가지 않고, 누른 곳을 중심으로 한 번에 부드럽게 커지고 작아집니다(세로 화면의 가로 사진에서 특히).\r\n- 핀치로 확대할 때 떨림을 줄였습니다: 손가락의 작은 흔들림을 걸러 내고, 확대 중에 사진이 멈칫하거나 튀지 않으며, 손을 떼면 부드럽게 제자리로 갑니다. 큰 사진의 가는 선이 확대 중에 반짝이지 않게 부드럽게 줄여 그립니다.",
+    "pub_date":  "2026-12-22T06:31:59Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.64/mcFiles-phone_0.2.64_arm64_v8a.apk",
+    "sha256":  "3bec6f30ff2b68a7f3e1aeae8ac94e8204339e490e6979eca57ce747f15ad019",
     "size":  35950938
 }
