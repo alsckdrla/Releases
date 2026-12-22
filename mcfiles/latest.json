@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.64",
-    "notes":  "- 테마 기본값이 \"자동\"(Windows 앱 모드를 따라감)이 됩니다. 직접 고른 테마는 그대로입니다.\r\n- 회색 테마에서도 폴더는 기본 노란색으로 보입니다. 라이트·회색 테마에서 왼쪽 폴더 나무의 폴더를 더 진한 노랑으로 해 잘 보이게 했습니다.\r\n- \"시작 폴더로 지정\": 왼쪽 즐겨찾기·폴더 나무의 폴더 오른쪽 클릭, 가운데 폴더 Shift+오른쪽 클릭. 가운데 빈 곳 Shift+오른쪽 클릭은 \"이 폴더를 시작 폴더로\".\r\n- 탭 \"+\" 메뉴에서 \"이 위치로 새 탭\" 위에 구분선을 넣었습니다.",
-    "pub_date":  "2026-12-22T07:13:33Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.64/mcFiles_0.2.64_x64-setup.exe",
-    "sha256":  "5a6c08f7848f8d5491d1b87f9003be25ce4bb811f1798af4ffb235be198aa447",
-    "size":  16035219
+    "version":  "0.2.65",
+    "notes":  "- 라이트·회색 테마에서 왼쪽 폴더 나무의 폴더 아이콘에 즐겨찾기 아이콘처럼 진한 황색의 연한 외곽선을 넣어 더 잘 보이게 했습니다.",
+    "pub_date":  "2026-12-22T07:50:32Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.65/mcFiles_0.2.65_x64-setup.exe",
+    "sha256":  "913c60085dce120bc9e6cae7e74bd6cd4c24908fa4a9b6005f563eb6a9e9c9af",
+    "size":  16035904
 }
