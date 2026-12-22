@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.60",
-    "notes":  "- NAS를 와이파이(SMB)로 연결할 때 공유 폴더를 비우면 NAS 전체가 보입니다(맨 위에 공유 폴더들). 주소는 192.168.0.20처럼 쓰면 됩니다.\r\n- \"폴더 앞으로\"가 늘 보이고 처음엔 켜져 있습니다. \"폴더 따로 보기\"를 켠 채 끄면 폴더가 파일 뒤로 갑니다.",
-    "pub_date":  "2026-12-22T03:15:28Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.60/mcFiles-phone_0.2.60_arm64_v8a.apk",
-    "sha256":  "3c9c8ab1bffcee16d8bfb833d49d192e553466c50585a014df98ddbc2a144690",
-    "size":  35864922
+    "version":  "0.2.61",
+    "notes":  "- 여러 파일 이름 한 번에 바꾸기: 파일을 여럿 고르고 아래 \"이름변경\"을 누르면 새 이름(비우면 첫 파일 이름), 덧붙일 것(번호·날짜·폴더), 위치(앞·뒤·몇 글자 뒤)를 정하고 미리 본 뒤 바꿉니다. 하나라도 안 되면 아무것도 바꾸지 않습니다.",
+    "pub_date":  "2026-12-22T04:17:59Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.61/mcFiles-phone_0.2.61_arm64_v8a.apk",
+    "sha256":  "a5c12a493c3b8f74fad9b853875c91dbe0d6c0ec547a67eb3bdd2b8e9eb535bc",
+    "size":  35934554
 }
