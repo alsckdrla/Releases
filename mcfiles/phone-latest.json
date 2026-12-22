@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.64",
-    "notes":  "- 두 번 탭 확대·축소가 한 동작으로: 커졌다가 옮겨 가지 않고, 누른 곳을 중심으로 한 번에 부드럽게 커지고 작아집니다(세로 화면의 가로 사진에서 특히).\r\n- 핀치로 확대할 때 떨림을 줄였습니다: 손가락의 작은 흔들림을 걸러 내고, 확대 중에 사진이 멈칫하거나 튀지 않으며, 손을 떼면 부드럽게 제자리로 갑니다. 큰 사진의 가는 선이 확대 중에 반짝이지 않게 부드럽게 줄여 그립니다.",
-    "pub_date":  "2026-12-22T06:31:59Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.64/mcFiles-phone_0.2.64_arm64_v8a.apk",
-    "sha256":  "3bec6f30ff2b68a7f3e1aeae8ac94e8204339e490e6979eca57ce747f15ad019",
-    "size":  35950938
+    "version":  "0.2.65",
+    "notes":  "- 테마: 설정 → 보기 → \"테마\"에서 자동(휴대폰 설정대로)·다크·라이트·회색·회색(가운데 밝게)을 고릅니다. 기본은 자동이라, 휴대폰이 라이트 모드면 밝게 보입니다.\r\n- 상단바·하단바 색과 아이콘도 테마를 따릅니다. 사진 화면의 막대와 정보 칸도 테마 색입니다(사진 뒤 바탕은 검정 그대로).\r\n- 라이트·회색 테마에서 스케치 종이는 흰색입니다.",
+    "pub_date":  "2026-12-22T07:46:30Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.65/mcFiles-phone_0.2.65_arm64_v8a.apk",
+    "sha256":  "e9677461bfc03ddcc7d9454505bd00270b44b7ab95b70e6fa6670b3f3959633a",
+    "size":  36016474
 }
