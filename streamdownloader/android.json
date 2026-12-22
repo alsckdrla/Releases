@@ -1,9 +1,9 @@
 {
-  "code": 4,
-  "version": "0.2.5",
-  "notes": "앱 안에서 새 판을 알려 주고 스스로 업데이트합니다. Instagram 릴스를 소리 있는 MP4로 받습니다.",
-  "pub_date": "2026-12-04T10:07:47+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/streamdownloader-v0.2.5/StreamDownloader_0.2.5.apk",
-  "sha256": "4f4d4fbf904d1a999ef708c27d25988bf2f0ef61eb7010419030e28492d0ac4d",
-  "size": 2261398
+  "code": 5,
+  "version": "0.2.6",
+  "notes": "다운 완료 탭에 파일 이름 찾기 칸이 생겼습니다.",
+  "pub_date": "2026-12-22T09:32:28+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/streamdownloader-v0.2.6/StreamDownloader_0.2.6.apk",
+  "sha256": "8c9accc941430f7d41f9442ee3d8950a700831c2e74f4c4d36c4777daf2fd157",
+  "size": 2263978
 }
