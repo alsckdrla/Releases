@@ -66,3 +66,12 @@
 - 안드로이드(10 이상) 휴대폰·태블릿 처음 설치: [최신 APK](https://github.com/alsckdrla/Releases/releases/download/mcsketch-latest/mcSketch_latest.apk) (받아서 열기 → "이 출처 허용" → 설치)
 - 설치한 뒤에는 앱이 새 버전을 알려 주고 스스로 업데이트합니다 (`mcsketch/latest.json` · `mcsketch/android.json`)
 <!-- /mcsketch -->
+
+<!-- mconetool -->
+## mcOneTool (SketchUp 확장)
+
+- SketchUp 2017 이상, Windows. 처음 설치: SketchUp > 확장 프로그램 관리자 > 확장 설치에서 받은 .rbz 고르기 → SketchUp 다시 시작
+- 전시판 (모두): [최신 전시판 .rbz](https://github.com/alsckdrla/Releases/releases/download/mconetool-latest/mcOneTool_latest_exhibit.rbz)
+- 기본판 (전시 묶음 없음): [최신 기본판 .rbz](https://github.com/alsckdrla/Releases/releases/download/mconetool-latest/mcOneTool_latest_basic.rbz)
+- 설치한 뒤에는 SketchUp을 켤 때 새 판을 알려 주고 설치합니다 (`mconetool/basic.json` · `mconetool/exhibit.json`). 지금 1.8.0
+<!-- /mconetool -->
