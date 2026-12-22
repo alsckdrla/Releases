@@ -1,8 +1,8 @@
 {
-  "version": "2.1.15",
-  "notes": "Claude Code를 켜고 닫을 때의 자동 점검 없앰 (창을 열 때와 직접 누를 때만), 점검하면 필요한 작업 자동 체크",
-  "pub_date": "2026-12-22T14:15:38Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.15/GitSyncCheck_2.1.15.exe",
-  "sha256": "0df13e44d3a9215165a04217ff7d8cb596fed409539cf157d23e6af7352a0379",
-  "size": 174592
+  "version": "2.1.16",
+  "notes": "점검 취소를 누르면 즉시 멈춤 (못 한 프로젝트는 \"점검 안 함\"으로 표시)",
+  "pub_date": "2026-12-22T14:28:15Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.16/GitSyncCheck_2.1.16.exe",
+  "sha256": "1a00b8ca2ea3e79860bfb916eddd9de0d8cd1868bed263cbfe3064c100d3acd1",
+  "size": 175104
 }
