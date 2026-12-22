@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.67",
-    "notes":  "- 사진을 옆으로 쓸어 넘길 때 가끔 넘어가지 않고 튕기던 것을 고쳤습니다. 짧고 빠르게 쓸어도 넘어가고, 천천히 밀 때는 화면의 1/3만 밀어도 넘어갑니다.\r\n- 사진을 넘기거나 크게 볼 때 끊기던 것을 줄였습니다. 화면 크기 사진으로 넘기고, 원본은 확대했을 때 읽습니다.\r\n- 넘기는 중에 다른 손가락이 화면에 닿거나 비스듬히 쓸어도 사진이 넘어갑니다.",
-    "pub_date":  "2026-12-22T12:14:31Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.67/mcFiles-phone_0.2.67_arm64_v8a.apk",
-    "sha256":  "76fd16c8fe726c1a46f567620de4502bae059e539e76d7a164ee91e78fbd0256",
-    "size":  36036954
+  "version": "0.2.68",
+  "notes": "영상을 크게 볼 때 옆으로 넘기기를 가볍게 했습니다. 한 번 본 영상의 큰 그림은 저장해 두고, 새 그림은 넘기기가 멈춘 뒤에 하나씩 만듭니다.",
+  "pub_date": "2026-12-22T14:44:01Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.68/mcFiles-phone_0.2.68_arm64_v8a.apk",
+  "sha256": "be9a9b5c5c1dbae7ed7601b6acc523122bbe5637c4013bb6c38e192fbdbcd80d",
+  "size": 33353382
 }
