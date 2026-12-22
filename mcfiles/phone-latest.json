@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.61",
-    "notes":  "- 여러 파일 이름 한 번에 바꾸기: 파일을 여럿 고르고 아래 \"이름변경\"을 누르면 새 이름(비우면 첫 파일 이름), 덧붙일 것(번호·날짜·폴더), 위치(앞·뒤·몇 글자 뒤)를 정하고 미리 본 뒤 바꿉니다. 하나라도 안 되면 아무것도 바꾸지 않습니다.",
-    "pub_date":  "2026-12-22T04:17:59Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.61/mcFiles-phone_0.2.61_arm64_v8a.apk",
-    "sha256":  "a5c12a493c3b8f74fad9b853875c91dbe0d6c0ec547a67eb3bdd2b8e9eb535bc",
-    "size":  35934554
+    "version":  "0.2.62",
+    "notes":  "- 사진 자동 회전: 휴대폰이 수평에서 40도 이상 기울어야 돌립니다(설정 → 사진 → \"돌리려면 기울일 각도\"에서 바꿈). 책상에 거의 눕혀 둔 채로는 돌지 않습니다.\r\n- 핀치: 두 손가락이 닿으면 옆으로 넘기기를 멈추고 그 사진을 확대합니다(첫 손가락이 먼저 조금 움직였어도). 사진을 보는 동안 화면을 휴대폰의 가장 높은 주사율로 그려 더 부드럽습니다.\r\n- 두 번 탭: 누른 곳이 화면 가운데로 오며 부드럽게 커집니다. 확대해도 사진 옆의 빈 띠는 보이지 않습니다.",
+    "pub_date":  "2026-12-22T05:18:40Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.62/mcFiles-phone_0.2.62_arm64_v8a.apk",
+    "sha256":  "54188c373866b71484292258afc3bd10b13d84917e2b970e0f4d017e23cb8377",
+    "size":  35942746
 }
