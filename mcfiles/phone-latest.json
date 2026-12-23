@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.69",
-    "notes":  "- 갤러리의 앨범 순서를 마음대로 바꿀 수 있습니다. 앨범 화면의 보기 → 정렬 기준에서 \"커스텀순\"을 고른 뒤, 앨범을 꾹 눌러 원하는 자리로 끌어 놓으세요.",
-    "pub_date":  "2026-12-23T01:51:53Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.69/mcFiles-phone_0.2.69_arm64_v8a.apk",
-    "sha256":  "5a0fca4b759530e34b08e15d93d01b9e5913addcbe2067be2c9726b3d96e0bea",
-    "size":  36065626
+    "version":  "0.2.70",
+    "notes":  "- 긴 목록의 오른쪽에 스크롤바가 항상 보입니다. 스크롤하면 굵어지고, 잡아서 끌 수도 있습니다.\r\n- 스크롤하는 동안 이름순이면 글자(1, 2 … A, B … ㄱ, ㄴ), 날짜순이면 날짜가 나옵니다. 누르면 그 위치로 바로 갑니다. 설정 → 보기에서 켜기/끄기와 사라지는 시간을 정할 수 있습니다.\r\n- 갤러리에서 합친 앨범을 \"폴더로 보기\"로 나누어 볼 수 있습니다.\r\n- 파일을 붙여넣거나 지울 때 아이콘이 부드럽게 움직입니다. 속도는 설정에서 바꿀 수 있습니다.",
+    "pub_date":  "2026-12-23T03:38:41Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.70/mcFiles-phone_0.2.70_arm64_v8a.apk",
+    "sha256":  "cda20826152432ecb829cbc026efd3e34a0189dc6cbd487c71046493e4b5f1a1",
+    "size":  36131162
 }
