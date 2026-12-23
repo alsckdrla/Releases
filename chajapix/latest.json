@@ -1,8 +1,8 @@
 {
-  "version": "0.2.73",
-  "notes": "처음 화면 즐겨찾기: 끌 때 그림이 커서에 맞게 따라옵니다. 여러 개를 골라(Ctrl·Shift·상자) 다른 탭으로 끌어 옮기거나, 오른쪽 클릭 메뉴와 Delete로 한 번에 옮기고 제거할 수 있습니다.",
-  "pub_date": "2026-12-23T15:54:58Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.73/mcFiles_0.2.73_x64-setup.exe",
-  "sha256": "de0758e6bccae4f05d27669e46461b0976e9ccfbd9b732ce802733917692257b",
-  "size": 16163692
+  "version": "0.2.74",
+  "notes": "패널 경계선: 그룹·모아보기 화면의 \"파일 찾아보기\"와 가운데 사이를 끌어서 폭을 쉽게 바꿀 수 있습니다. 모든 파일의 왼쪽 패널과 오른쪽 정보 패널도 같습니다. 모아보기 화면에서 패널이 더 넓어지지 않던 문제도 고쳤습니다.",
+  "pub_date": "2026-12-23T16:44:53Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.74/mcFiles_0.2.74_x64-setup.exe",
+  "sha256": "95ba161785b66d536e533cc0cbd773eed86f0adb78d19af683a83c01708e54e2",
+  "size": 16160613
 }
