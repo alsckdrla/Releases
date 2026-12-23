@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.71",
-    "notes":  "- 스크롤바를 오른쪽 클릭하면 \"스크롤바 옆에 글자·날짜 표시\"를 바로 켜고 끌 수 있습니다. 설정의 스위치와 같이 바뀝니다. 단축키도 정할 수 있습니다(처음에는 빈칸).",
-    "pub_date":  "2026-12-23T11:04:48Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.71/mcFiles_0.2.71_x64-setup.exe",
-    "sha256":  "306463cda1caabd4b4674874af25bf284ce201d09862cd802850c46c8b3fecf1",
-    "size":  16107318
+    "version":  "0.2.72",
+    "notes":  "- 웹하드 접속기처럼 파일을 직접 넘겨주는 프로그램에서 mcFiles로 끌어 놓아 받을 때, 탐색기와 같은 방식으로 받도록 고쳤습니다. 폴더째 받기와 큰 파일도 됩니다.\r\n- mcFiles에서 다른 프로그램으로 파일을 끌 때 탐색기와 같은 형식을 모두 넘깁니다.",
+    "pub_date":  "2026-12-23T11:27:56Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.72/mcFiles_0.2.72_x64-setup.exe",
+    "sha256":  "ffea1b76309786d3c8be0e16f0f0350e280c8b39780c4ad2d0093926008ec316",
+    "size":  16108826
 }
