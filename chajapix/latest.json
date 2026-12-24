@@ -1,8 +1,8 @@
 {
-  "version": "0.2.74",
-  "notes": "패널 경계선: 그룹·모아보기 화면의 \"파일 찾아보기\"와 가운데 사이를 끌어서 폭을 쉽게 바꿀 수 있습니다. 모든 파일의 왼쪽 패널과 오른쪽 정보 패널도 같습니다. 모아보기 화면에서 패널이 더 넓어지지 않던 문제도 고쳤습니다.",
-  "pub_date": "2026-12-23T16:44:53Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.74/mcFiles_0.2.74_x64-setup.exe",
-  "sha256": "95ba161785b66d536e533cc0cbd773eed86f0adb78d19af683a83c01708e54e2",
-  "size": 16160613
+    "version":  "0.2.75",
+    "notes":  "- 디자인·3D 파일이 미리 보기로 보입니다: 포토샵(PSD·PSB), 클립스튜디오(CLIP), SVG, 일러스트레이터(AI), Krita, Procreate, 스케치업(SKP), 오토캐드(DWG), 3ds Max, 블렌더, 그리고 OBJ·STL·GLB·FBX·PLY·3DS·3MF 같은 3D 파일.\r\n- mcSketch 파일(.mcsketch)도 레이어를 합친 그림으로 보입니다.\r\n- \"문서 미리 보기\" 설정이 \"문서와 그 밖의 파일 미리 보기 표시\"가 되었습니다(기본 꺼짐). 이제 bat·cmd·코드·텍스트와 모르는 형식도 이 설정을 따릅니다. 사진·동영상·프레젠테이션·디자인·3D 파일·글꼴·표지는 늘 보입니다.",
+    "pub_date":  "2026-12-24T02:38:01Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.75/mcFiles_0.2.75_x64-setup.exe",
+    "sha256":  "1b16b9a2005eb8cb9b8a4f98e282e7af0e7d224695594afbb539f67c6684e58c",
+    "size":  16177243
 }
