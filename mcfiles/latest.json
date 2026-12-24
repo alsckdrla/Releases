@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.84",
-    "notes":  "- 0.2.83에서 한글(hwp) 문서를 보거나 3ds Max·Revit·SolidWorks 파일의 썸네일을 만들 때 프로그램이 꺼질 수 있던 문제를 고쳤습니다.\r\n- 사진·문서·PDF 창에 \"편집\" 단추(Ctrl+E)가 생겼습니다. 처음 누르면 프로그램을 고르고, 그 뒤로는 그 형식의 파일을 정한 프로그램으로 바로 엽니다.\r\n- 정한 프로그램은 단추 옆 화살표나 설정의 \"Windows\" 쪽에서 바꾸거나 지웁니다. 두 번 눌러 여는 프로그램과는 따로입니다.\r\n- 다른 프로그램에서 고친 사진은 사진 창으로 돌아오면 바뀐 모습으로 다시 보입니다.",
-    "pub_date":  "2026-12-24T11:31:31Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.84/mcFiles_0.2.84_x64-setup.exe",
-    "sha256":  "7b64deba3c601f77f18a113b3144ba6512ea4a8e8c57095befa6e565823864b9",
-    "size":  16393735
+    "version":  "0.2.85",
+    "notes":  "- 설정의 \"Windows\" 쪽에 있는 두 목록(확장자마다 열 프로그램, 사진·문서를 편집할 프로그램)에 거르기 칸이 생겼습니다. 확장자, 종류, 프로그램 이름으로 찾습니다.\r\n- 거른 채로 묶음을 골라 바꾸면 보이는 확장자만 바뀝니다.\r\n- 다크 테마에서 문서·PDF 창의 종이 둘레 배경을 조금 더 밝게 했습니다.",
+    "pub_date":  "2026-12-24T11:54:51Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.85/mcFiles_0.2.85_x64-setup.exe",
+    "sha256":  "ef5946b988cd00107f8a695d80316c3626ca52f28a39585dfe05df98480b62fc",
+    "size":  16391592
 }
