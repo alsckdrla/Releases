@@ -1,8 +1,8 @@
 {
-  "version": "0.5.72",
-  "notes": "설정 창 · 라이트 테마, 문서 열기와 파일 첨부, 왼쪽 패널 높이 조절, 카드 중요도(별 5개), 모든 태그 창과 하위 태그, 태그 · 그룹 들어가기와 모아보기(정렬 · 움직임)",
-  "pub_date": "2026-12-24T06:54:08.356Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.72/Weblore_0.5.72_android.apk",
-  "sha256": "5b59e8d2575c6f747c2d0790d7209e2735bb104ad3313063882d2459ebaf4b04",
-  "size": 27562496
+  "version": "0.5.73",
+  "notes": "그룹 이름표 · 경계선 오른쪽 클릭 메뉴(그룹 삭제), 왼쪽 목록의 나가기 단추와 오른쪽 클릭 강조, 왼쪽 패널에서 태그를 끌어 다른 태그 아래로 넣기, 하위 카드에 상위 태그 모두 달기 · 떼기",
+  "pub_date": "2026-12-24T07:26:33.371Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.73/Weblore_0.5.73_android.apk",
+  "sha256": "41eeb4fc9be1218cea6831cf0b24d14962a63724f869c6cc505c24302e74bb90",
+  "size": 27566596
 }
