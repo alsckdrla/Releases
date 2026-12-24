@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.84",
-    "notes":  "- PDF와 워드(docx)·한글(hwp, hwpx) 문서를 mcFiles에서 바로 볼 수 있습니다. 보기만 되고, odt는 글만 보입니다.\r\n- 워드·한글은 휴대폰 너비에 맞게 글을 접어 보이고, 종이 모양으로도 볼 수 있습니다. 찾기, 글자 복사, 확대, 쪽 이동이 됩니다.\r\n- 문서와 사진 화면에 \"편집\" 단추가 생겼습니다. 처음 누르면 앱을 고르고, \"항상\"을 켜면 다음부터 그 앱으로 바로 엽니다.\r\n- 정한 앱은 편집 단추를 길게 누르거나 설정 → 보기 → \"편집할 앱…\"에서 바꾸거나 지웁니다.",
-    "pub_date":  "2026-12-24T11:33:22Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.84/mcFiles-phone_0.2.84_arm64_v8a.apk",
-    "sha256":  "9aaed44eeeb2aba77993a4665cd8a204aa8b224459c2da70ce7570a5880826e2",
-    "size":  36823386
+    "version":  "0.2.87",
+    "notes":  "폴더와 파일을 mcFiles에서 숨길 수 있습니다. 항목 메뉴의 더 보기에서 mcFiles에서 숨기기를 누르세요. 숨긴 목록은 설정의 보기에 있고, 비밀번호와 힌트를 정할 수 있습니다. 숨긴 것은 안의 폴더와 파일까지 검색, 갤러리, 태그, 지도에서 모두 빠집니다.",
+    "pub_date":  "2026-12-24T16:11:16Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.87/mcFiles-phone_0.2.87_arm64_v8a.apk",
+    "sha256":  "ee0e2c07e0f6f7f09b6f6335779e4d1f1d99cd98c7f944a348e05ac819759280",
+    "size":  36400989
 }
