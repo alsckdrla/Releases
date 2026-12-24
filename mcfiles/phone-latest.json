@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.78",
-    "notes":  "- 여러 개에 한 번에 태그를 붙이고 뗍니다: 파일·갤러리에서 여러 개를 고르고 아래 ⋮ → \"태그 붙이기·떼기…\".\r\n- 태그 탭에서 태그를 고르고 \"파일 넣기…\"를 누르면 파일과 폴더를 골라 그 태그를 붙입니다. 꾹 누르면 여러 개를 골라 태그를 뗍니다(정보는 고른 뒤 아래 \"정보\").\r\n- \"태그 관리\": 태그와 그룹을 새로 만들고, 편집하고, 그룹으로 옮기고, 합치고, 삭제합니다. 삭제한 태그는 휴지통에서 되살립니다.\r\n- 태그와 그룹을 바꾼 것은 다음 동기화 때 PC에도 반영됩니다. PC의 mcFiles도 0.2.78 이상이어야 합니다.",
-    "pub_date":  "2026-12-24T06:30:11Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.78/mcFiles-phone_0.2.78_arm64_v8a.apk",
-    "sha256":  "5cd82adbebffa2175a20c90f11f43e5cc2f713cef5f1aba12b4a1169e9e53e6b",
-    "size":  36442458
+    "version":  "0.2.79",
+    "notes":  "- 파일 오른쪽 위의 주황색 점을 없앴습니다(PC와 동기화를 기다린다는 표시였습니다).\r\n- 태그가 붙은 파일과 폴더에 연한 # 표시를 켤 수 있습니다(보기 또는 설정 → 보기의 \"태그 표시 (#)\", 처음에는 꺼짐).\r\n- 파일의 ⋮ 메뉴에서 마지막에 실행한 명령만 회색으로 보입니다. 손이 닿았던 줄은 더 이상 회색으로 남지 않습니다.",
+    "pub_date":  "2026-12-24T06:51:46Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.79/mcFiles-phone_0.2.79_arm64_v8a.apk",
+    "sha256":  "d4ffa4811032438a0082f53848ea3cbc32eef97c005c7dcf8b4946301044c3ee",
+    "size":  36446554
 }
