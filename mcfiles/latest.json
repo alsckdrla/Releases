@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.75",
-    "notes":  "- 디자인·3D 파일이 미리 보기로 보입니다: 포토샵(PSD·PSB), 클립스튜디오(CLIP), SVG, 일러스트레이터(AI), Krita, Procreate, 스케치업(SKP), 오토캐드(DWG), 3ds Max, 블렌더, 그리고 OBJ·STL·GLB·FBX·PLY·3DS·3MF 같은 3D 파일.\r\n- mcSketch 파일(.mcsketch)도 레이어를 합친 그림으로 보입니다.\r\n- \"문서 미리 보기\" 설정이 \"문서와 그 밖의 파일 미리 보기 표시\"가 되었습니다(기본 꺼짐). 이제 bat·cmd·코드·텍스트와 모르는 형식도 이 설정을 따릅니다. 사진·동영상·프레젠테이션·디자인·3D 파일·글꼴·표지는 늘 보입니다.",
-    "pub_date":  "2026-12-24T02:38:01Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.75/mcFiles_0.2.75_x64-setup.exe",
-    "sha256":  "1b16b9a2005eb8cb9b8a4f98e282e7af0e7d224695594afbb539f67c6684e58c",
-    "size":  16177243
+    "version":  "0.2.78",
+    "notes":  "- 휴대폰에서 태그와 그룹을 만들고, 이름을 바꾸고, 옮기고, 합치고, 삭제한 것을 동기화 때 PC에도 똑같이 반영합니다(휴대폰 0.2.78 이상).",
+    "pub_date":  "2026-12-24T06:27:31Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.78/mcFiles_0.2.78_x64-setup.exe",
+    "sha256":  "0f05597ede68689cb3ada86b119ae4514ea4845a6909faebc375e685818dd235",
+    "size":  16186840
 }
