@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.85",
-    "notes":  "- 설정의 \"Windows\" 쪽에 있는 두 목록(확장자마다 열 프로그램, 사진·문서를 편집할 프로그램)에 거르기 칸이 생겼습니다. 확장자, 종류, 프로그램 이름으로 찾습니다.\r\n- 거른 채로 묶음을 골라 바꾸면 보이는 확장자만 바뀝니다.\r\n- 다크 테마에서 문서·PDF 창의 종이 둘레 배경을 조금 더 밝게 했습니다.",
-    "pub_date":  "2026-12-24T11:54:51Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.85/mcFiles_0.2.85_x64-setup.exe",
-    "sha256":  "ef5946b988cd00107f8a695d80316c3626ca52f28a39585dfe05df98480b62fc",
-    "size":  16391592
+    "version":  "0.2.86",
+    "notes":  "폴더·파일 숨기기: 숨긴 것은 하위까지 mcFiles의 목록·검색·색인·태그·즐겨찾기·모아보기·갤러리에서 빠집니다. 오른쪽 클릭 \"mcFiles에서 숨기기\"나, 설정 → 찾기·색인 → \"파일·폴더 숨기기…\"의 창에 끌어 놓으면 됩니다. 비밀번호와 힌트를 정할 수 있고(없어도 됩니다), 비밀번호가 있으면 입력하기 전에는 목록이 보이지 않습니다. 탐색기와 다른 프로그램에서는 그대로 보이며, 파일을 잠그지는 않습니다.",
+    "pub_date":  "2026-12-24T15:37:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.86/mcFiles_0.2.86_x64-setup.exe",
+    "sha256":  "a51f42cf44063858cd4b51e2d70d0e0a4023b22fb57aa16686a74d5c8d11a429",
+    "size":  16478989
 }
