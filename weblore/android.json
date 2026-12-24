@@ -1,8 +1,8 @@
 {
-  "version": "0.5.74",
-  "notes": "태그 목록이 폴더처럼 트리로 보이고 삼각형으로 접고 펼쳐요 (왼쪽 목록 · 태그 찾기 창 · 모든 태그 창). 태그 아래에 그룹도 넣을 수 있어요. 태그를 끌 때 목록이 저절로 굴러가요.",
-  "pub_date": "2026-12-24T08:03:11.608Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.74/Weblore_0.5.74_android.apk",
-  "sha256": "a68a135b9a3c071f9df99bf7bf088a918b8614e591a62b240b46db2380818c0e",
-  "size": 27566596
+  "version": "0.5.75",
+  "notes": "태그와 그룹을 끌어서 순서를 바꿀 수 있어요 (줄 사이에 놓기). 직접 정한 순서 · 이름 · 카드 많은 · 최근 쓴 · 만든 순을 고르고 역순으로도 볼 수 있어요. 휴대폰은 길게 누르기 메뉴의 순서 위로 · 아래로.",
+  "pub_date": "2026-12-24T08:29:43.809Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.75/Weblore_0.5.75_android.apk",
+  "sha256": "d39fb4018eb0f565baf85bf618cd6c93559971cf920b7e8271f892ce32d357af",
+  "size": 27570692
 }
