@@ -1,11 +1,11 @@
 {
-  "version": "0.5.71",
-  "notes": "최근 작품을 오른쪽 클릭(휴대폰은 꾹 누르기)하면 메뉴: 열기 · 바로가기 만들기 · 목록에서 빼기 · 작품 지우기",
-  "pub_date": "2026-12-17T15:52:35.112Z",
+  "version": "0.5.72",
+  "notes": "설정 창 · 라이트 테마, 문서 열기와 파일 첨부, 왼쪽 패널 높이 조절, 카드 중요도(별 5개), 모든 태그 창과 하위 태그, 태그 · 그룹 들어가기와 모아보기(정렬 · 움직임)",
+  "pub_date": "2026-12-24T06:54:08.356Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmNsK3h1aEk2N0Q0MmtMaERvOGxmcVBoam5ZbjdOZXlsV0FmN1hWUWVDcjhjTUp6Z1RCWUFxVjdSR2t6YkY2cEtDM2ZDbjR1OGdxU2U5TEp3dUVxSFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyNzM4CWZpbGU6V2VibG9yZV8wLjUuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MQplMDYvWS91cVIxLzUwbzJMNFRqWkZFVjNJT05zT2RmbzR1RzJNaHpmeHI4NVNTTUxjcVp6Q1lLbHpXZDdGY1FrczdpYTBmS3NwaGFDZ2FxQkVNL3hDUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.71/Weblore_0.5.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmI0VlYraUJ0VVFZb0RqcXROay96Ky9tNHQ3WXRza0l2dHkrY2IwQ0hjWi9BQWRvRXBrQ21qa09xZUNKeE5aUjk0NERhdzEramkvbi9mOHAwWFdZK0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk1MjAzCWZpbGU6V2VibG9yZV8wLjUuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MgpzOUtlbm9PdlhJeFkydDVBWFZHdzYvREhrM29GRloxZ213MUFHc0VVSFVqcVEvekx3YjNFMDcxMFhzRURKUG1ZcUlySGsyUDJ5TWhqcm1qZElJQlNCdz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.72/Weblore_0.5.72_x64-setup.exe"
     }
   }
 }

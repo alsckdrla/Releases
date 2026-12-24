@@ -1,8 +1,8 @@
 {
-  "version": "0.5.71",
-  "notes": "최근 작품을 오른쪽 클릭(휴대폰은 꾹 누르기)하면 메뉴: 열기 · 바로가기 만들기 · 목록에서 빼기 · 작품 지우기",
-  "pub_date": "2026-12-17T15:52:35.112Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.71/Weblore_0.5.71_android.apk",
-  "sha256": "262ee08b5d044257d7b6bc91b5db8790cbd9452cb788db3e79a7568d7880c332",
-  "size": 25221636
+  "version": "0.5.72",
+  "notes": "설정 창 · 라이트 테마, 문서 열기와 파일 첨부, 왼쪽 패널 높이 조절, 카드 중요도(별 5개), 모든 태그 창과 하위 태그, 태그 · 그룹 들어가기와 모아보기(정렬 · 움직임)",
+  "pub_date": "2026-12-24T06:54:08.356Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.72/Weblore_0.5.72_android.apk",
+  "sha256": "5b59e8d2575c6f747c2d0790d7209e2735bb104ad3313063882d2459ebaf4b04",
+  "size": 27562496
 }
