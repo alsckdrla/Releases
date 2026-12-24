@@ -1,8 +1,8 @@
 {
-  "version": "0.5.76",
-  "notes": "제목을 고치는 중 Ctrl+휠로 제목 글자 크기(1%씩, Ctrl+Shift+휠 10%씩) · 카드 네 변을 끌어 가로만/세로만 조절, 글을 고치는 중에도 크기 조절 · 카드 자리와 크기가 10px 칸에 맞춰짐(있던 카드도 한 번 맞춤, 되돌리기 가능)",
-  "pub_date": "2026-12-24T10:47:29.307Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.76/Weblore_0.5.76_android.apk",
-  "sha256": "36d58ba467e76d297e05227f2e1fc2cf91f3a433d93729273ff994b2475a09b2",
+  "version": "0.5.77",
+  "notes": "글자 크기 %를 하나로 합침(제목만의 %는 없앰) · 카드의 제목, 태그, 본문을 고치는 중 Ctrl+휠로 글자 크기 1%씩, Ctrl+Shift+휠로 10%씩 · 편집 패널의 글자 % 숫자도 함께 바뀜",
+  "pub_date": "2026-12-24T11:44:20.777Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.77/Weblore_0.5.77_android.apk",
+  "sha256": "cad2e17ced4c72ea5dfd1562e65258c20644bbc5339d040da9173c1f7445e9f7",
   "size": 27570696
 }
