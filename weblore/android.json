@@ -1,8 +1,8 @@
 {
-  "version": "0.5.75",
-  "notes": "태그와 그룹을 끌어서 순서를 바꿀 수 있어요 (줄 사이에 놓기). 직접 정한 순서 · 이름 · 카드 많은 · 최근 쓴 · 만든 순을 고르고 역순으로도 볼 수 있어요. 휴대폰은 길게 누르기 메뉴의 순서 위로 · 아래로.",
-  "pub_date": "2026-12-24T08:29:43.809Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.75/Weblore_0.5.75_android.apk",
-  "sha256": "d39fb4018eb0f565baf85bf618cd6c93559971cf920b7e8271f892ce32d357af",
-  "size": 27570692
+  "version": "0.5.76",
+  "notes": "제목을 고치는 중 Ctrl+휠로 제목 글자 크기(1%씩, Ctrl+Shift+휠 10%씩) · 카드 네 변을 끌어 가로만/세로만 조절, 글을 고치는 중에도 크기 조절 · 카드 자리와 크기가 10px 칸에 맞춰짐(있던 카드도 한 번 맞춤, 되돌리기 가능)",
+  "pub_date": "2026-12-24T10:47:29.307Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.76/Weblore_0.5.76_android.apk",
+  "sha256": "36d58ba467e76d297e05227f2e1fc2cf91f3a433d93729273ff994b2475a09b2",
+  "size": 27570696
 }
