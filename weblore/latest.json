@@ -1,11 +1,11 @@
 {
-  "version": "0.5.77",
-  "notes": "글자 크기 %를 하나로 합침(제목만의 %는 없앰) · 카드의 제목, 태그, 본문을 고치는 중 Ctrl+휠로 글자 크기 1%씩, Ctrl+Shift+휠로 10%씩 · 편집 패널의 글자 % 숫자도 함께 바뀜",
-  "pub_date": "2026-12-24T11:44:20.777Z",
+  "version": "0.5.78",
+  "notes": "태그 · 그룹에서 나가면 들어가기 전에 보던 화면(자리 · 확대 크기)으로 돌아가요",
+  "pub_date": "2026-12-24T15:28:13.974Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmZ2Q1RMUUUyODc3K3pBWHJSSlV6RnR0MnhPUWcyQjI3d2gzODcwejQvTWZoNnN5RWZ6cS9PVkFraWZvclpTeVpxSThyUUVvbmVVVmNoY0hDSkV4clE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEyNjI4CWZpbGU6V2VibG9yZV8wLjUuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43Nwo3aG4rb3dlbzdoNC81WVMyTk4yL3BObzlzYUdEYzdCbGlpQ1RaYk1lcnV2dFFWdDJVR2kxc2RUZEdab2N3Zy91blBlZ241eFVCTFZaamY2RkNQcXlCQT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.77/Weblore_0.5.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmFoV3puVG5BcUVrRTR3cHltYTdxakRRQk1nRE5GNTh2T2lNN1I3dldVdEFpTnd4emZhRDRLNk9JZlpueFBrNGpRak1JZU12aUdCREdnL0VoMnV3WVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI2MDYzCWZpbGU6V2VibG9yZV8wLjUuNzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43OAoxakZmNit1THZ3S3AvSVRqa2hsaENxRnhtbzhLa1o3K0hCK3BMK1Q4VkJ4ZndDRm52ZklkdFN6NXVwQWhsZzNUSGtQNjYvYVZEeC9GQjJJdUYxQXRDdz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.78/Weblore_0.5.78_x64-setup.exe"
     }
   }
 }
