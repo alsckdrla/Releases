@@ -1,8 +1,8 @@
 {
-  "version": "0.5.73",
-  "notes": "그룹 이름표 · 경계선 오른쪽 클릭 메뉴(그룹 삭제), 왼쪽 목록의 나가기 단추와 오른쪽 클릭 강조, 왼쪽 패널에서 태그를 끌어 다른 태그 아래로 넣기, 하위 카드에 상위 태그 모두 달기 · 떼기",
-  "pub_date": "2026-12-24T07:26:33.371Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.73/Weblore_0.5.73_android.apk",
-  "sha256": "41eeb4fc9be1218cea6831cf0b24d14962a63724f869c6cc505c24302e74bb90",
+  "version": "0.5.74",
+  "notes": "태그 목록이 폴더처럼 트리로 보이고 삼각형으로 접고 펼쳐요 (왼쪽 목록 · 태그 찾기 창 · 모든 태그 창). 태그 아래에 그룹도 넣을 수 있어요. 태그를 끌 때 목록이 저절로 굴러가요.",
+  "pub_date": "2026-12-24T08:03:11.608Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.74/Weblore_0.5.74_android.apk",
+  "sha256": "a68a135b9a3c071f9df99bf7bf088a918b8614e591a62b240b46db2380818c0e",
   "size": 27566596
 }
