@@ -1,9 +1,9 @@
 {
-    "version":  "0.11.0",
-    "code":  11000,
-    "notes":  "3D 파일(glTF, OBJ, STL)을 레이어로 열어 보는 각도와 원근 바꾸기, 한 장면에 개체 여러 개를 놓고 하나씩 돌리기·옮기기, 3D 레이어 합치기와 떼어 내기, 보이는 방식(색 그대로·회색 명암·윤곽선만)과 텍스처, 소실점이 있는 투시 보조선 켜기/끄기와 같은 원근의 투시자 만들기. 3D를 넣은 그림은 예전 버전에서 열리지 않으니 다른 기기도 함께 업데이트하세요",
-    "pub_date":  "2026-12-23T12:40:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.11.0/mcSketch_0.11.0.apk",
-    "sha256":  "b3625fd0c4ab89c90e013e5e56be55e9e89b1c260190200e5659884eeb701098",
-    "size":  8642657
+    "version":  "0.12.0",
+    "code":  12000,
+    "notes":  "윈도우: 저장을 누르지 않아도 바로바로 저장, 켤 때 마지막 그림 열기. 퀵셰이프 멈추는 시간 정하기(처음 값 0.35초). R 화면 돌리기, Space 옮기기, Ctrl+Space 확대, Ctrl+Shift+Space 축소, 오른쪽 버튼과 펜 옆 버튼은 지우개. 자석 올가미, 빠른 선택, 지정한 색 투명화, 히스토리 창, 스마트 오브젝트, 레이어 여러 개 고르기와 잠금, 이미지 회전·반전, 현재 화면 복사와 공유.",
+    "pub_date":  "2026-12-24T04:52:59Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.12.0/mcSketch_0.12.0.apk",
+    "sha256":  "0c8d6674c7c806f7a10c75e6ee2bc52261c3b7635a240b377dcd472a6c5ea2cc",
+    "size":  9019541
 }
