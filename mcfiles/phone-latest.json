@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.77",
-    "notes":  "- 스크롤할 때 스크롤바 옆에 뜨는 글자와 날짜, 누르는 영역이 전의 2/3 크기로 작아졌습니다. 크기는 설정 → 보기 \"글자와 날짜의 크기 (%)\"에서 바꿀 수 있습니다(100이 전의 크기).\r\n- 스크롤: 손가락 속도가 2000px/s(전 2500)를 넘으면 빠르게 넘긴 것으로 보고 멀리 갑니다. 직접 바꾼 값은 그대로입니다.",
-    "pub_date":  "2026-12-24T04:15:55Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.77/mcFiles-phone_0.2.77_arm64_v8a.apk",
-    "sha256":  "cd11e19a65ae667a1920c21c30199df4c17ea7e497b023a6e628245dbc7e893f",
-    "size":  36258138
+    "version":  "0.2.78",
+    "notes":  "- 여러 개에 한 번에 태그를 붙이고 뗍니다: 파일·갤러리에서 여러 개를 고르고 아래 ⋮ → \"태그 붙이기·떼기…\".\r\n- 태그 탭에서 태그를 고르고 \"파일 넣기…\"를 누르면 파일과 폴더를 골라 그 태그를 붙입니다. 꾹 누르면 여러 개를 골라 태그를 뗍니다(정보는 고른 뒤 아래 \"정보\").\r\n- \"태그 관리\": 태그와 그룹을 새로 만들고, 편집하고, 그룹으로 옮기고, 합치고, 삭제합니다. 삭제한 태그는 휴지통에서 되살립니다.\r\n- 태그와 그룹을 바꾼 것은 다음 동기화 때 PC에도 반영됩니다. PC의 mcFiles도 0.2.78 이상이어야 합니다.",
+    "pub_date":  "2026-12-24T06:30:11Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.78/mcFiles-phone_0.2.78_arm64_v8a.apk",
+    "sha256":  "5cd82adbebffa2175a20c90f11f43e5cc2f713cef5f1aba12b4a1169e9e53e6b",
+    "size":  36442458
 }
