@@ -1,9 +1,9 @@
 {
-    "version":  "0.12.0",
-    "code":  12000,
-    "notes":  "윈도우: 저장을 누르지 않아도 바로바로 저장, 켤 때 마지막 그림 열기. 퀵셰이프 멈추는 시간 정하기(처음 값 0.35초). R 화면 돌리기, Space 옮기기, Ctrl+Space 확대, Ctrl+Shift+Space 축소, 오른쪽 버튼과 펜 옆 버튼은 지우개. 자석 올가미, 빠른 선택, 지정한 색 투명화, 히스토리 창, 스마트 오브젝트, 레이어 여러 개 고르기와 잠금, 이미지 회전·반전, 현재 화면 복사와 공유.",
-    "pub_date":  "2026-12-24T04:52:59Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.12.0/mcSketch_0.12.0.apk",
-    "sha256":  "0c8d6674c7c806f7a10c75e6ee2bc52261c3b7635a240b377dcd472a6c5ea2cc",
-    "size":  9019541
+    "version":  "0.13.0",
+    "code":  13000,
+    "notes":  "레이어 효과 열 가지(획, 그림자, 광선, 경사와 엠보스, 새틴, 색·그라데이션·패턴 입히기)와 칠, 포토샵의 효과로 내보내고 열기. 애니메이션과 라이트박스, GIF로 내보내기. 아트보드와 한꺼번에 내보내기. 픽셀 유동화. 데코레이션 도구. 격자·구형·입체로 변형하기. 네비게이터 창, 창 크기 조절. 퀵 마스크, 도형과 선택의 외곽선 흐리기. 레이어 버튼을 아이콘으로.",
+    "pub_date":  "2026-12-24T12:52:09Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.13.0/mcSketch_0.13.0.apk",
+    "sha256":  "c1a250e4f72c6c0fdab1bc7ec5c7d7004b9568da7664e784f0efad097b94128e",
+    "size":  10231957
 }
