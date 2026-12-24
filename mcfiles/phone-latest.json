@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.75",
-    "notes":  "- 디자인·3D 파일이 미리 보기로 보입니다: 포토샵(PSD·PSB), 클립스튜디오(CLIP), SVG, 일러스트레이터(AI), Krita, Procreate, 스케치업(SKP), 오토캐드(DWG), 3ds Max, 블렌더, 그리고 OBJ·STL·GLB·FBX·PLY·3DS·3MF 같은 3D 파일.\r\n- mcSketch 파일(.mcsketch)도 레이어를 합친 그림으로 보입니다.\r\n- \"문서 미리 보기\" 설정이 \"문서와 그 밖의 파일 미리 보기\"가 되었습니다(기본 꺼짐). 텍스트·코드와 모르는 형식도 이 설정을 따르고, 사진·동영상·프레젠테이션·디자인·3D 파일은 늘 보입니다.\r\n- PSD·3D 파일이 목록에 안 보이면 종류 단추에서 \"기타\"를 켜세요.",
-    "pub_date":  "2026-12-24T02:38:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.75/mcFiles-phone_0.2.75_arm64_v8a.apk",
-    "sha256":  "cfba15efe0fd9d0c6e54306386d635b3bf09ce960eada827b735954333aad0cd",
-    "size":  36254042
+    "version":  "0.2.76",
+    "notes":  "- 스크롤: 보통으로 넘기면 한 페이지쯤 가서 바로 멈추고, 빠르게 넘기면 지금처럼 멀리 갑니다. 사이는 부드럽게 이어집니다.\r\n- \"스크롤 속도\" 창에서 두 감속과 그 경계가 되는 손가락 속도를 따로 정할 수 있고, 방금 쓸어 넘긴 속도가 보입니다.\r\n- 스크롤 기본값이 바뀌었습니다: 속도 배수 2.2, 움직이기 시작하는 거리 2, 끝에서 튕기는 정도 20. 직접 바꾼 값은 그대로입니다.",
+    "pub_date":  "2026-12-24T03:37:16Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.76/mcFiles-phone_0.2.76_arm64_v8a.apk",
+    "sha256":  "43feed8644c36516b1e6a6c610ab8e07483810887e0d8c60ad70b3308ba9519c",
+    "size":  36258138
 }
