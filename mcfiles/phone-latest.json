@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.87",
-    "notes":  "폴더와 파일을 mcFiles에서 숨길 수 있습니다. 항목 메뉴의 더 보기에서 mcFiles에서 숨기기를 누르세요. 숨긴 목록은 설정의 보기에 있고, 비밀번호와 힌트를 정할 수 있습니다. 숨긴 것은 안의 폴더와 파일까지 검색, 갤러리, 태그, 지도에서 모두 빠집니다.",
-    "pub_date":  "2026-12-24T16:11:16Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.87/mcFiles-phone_0.2.87_arm64_v8a.apk",
-    "sha256":  "ee0e2c07e0f6f7f09b6f6335779e4d1f1d99cd98c7f944a348e05ac819759280",
-    "size":  36400989
+    "version":  "0.2.88",
+    "notes":  "- PC와 짝을 맺은 휴대폰에서 태그를 붙인 뒤 느려지던 문제를 고쳤습니다.\r\n- 복사·이동의 붙여넣기 줄이 화면 아래에 나옵니다.\r\n- 붙여넣기나 삭제를 하면 6초 동안 \u0027되돌리기\u0027 단추가 뜹니다. 완전 삭제도 이 동안은 되돌릴 수 있습니다(NAS 제외).\r\n- 갤러리에서 가린 항목에 \u0027폴더 추가…\u0027가 생겼습니다. 폴더 트리에서 골라 가리면 그 아래 폴더도 모두 가려집니다.\r\n- 빈 폴더가 지워지지 않던 것을 고쳤습니다.",
+    "pub_date":  "2026-12-25T02:46:58Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.88/mcFiles-phone_0.2.88_arm64_v8a.apk",
+    "sha256":  "1de8139cb567443fa0422ad4cf84b72f10d18c062d07e2694644340c79998bda",
+    "size":  36958554
 }
