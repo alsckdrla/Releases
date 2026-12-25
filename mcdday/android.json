@@ -1,9 +1,9 @@
 {
-  "code": 4,
-  "version": "1.4",
-  "notes": "위젯 버튼을 길게 눌러 위젯 삭제 (홈 화면에는 제거 안내 표시)",
-  "pub_date": "2026-12-25T03:18:39+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.4/mcDday_1.4.apk",
-  "sha256": "652a65bd691733087954b8de71cce1e0eee549760e1d26b9bceff78dbd3a3d95",
-  "size": 5717223
+  "code": 5,
+  "version": "1.5",
+  "notes": "체크해도 항목 높이가 그대로이도록 순서 화살표를 작게 변경",
+  "pub_date": "2026-12-25T03:32:33+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.5/mcDday_1.5.apk",
+  "sha256": "8aead837bf5fd4849bee7bb4101609095e5507ce02f97e65e2f5bc99596f12b6",
+  "size": 5717307
 }
