@@ -1,9 +1,9 @@
 {
-  "code": 3,
-  "version": "1.3",
-  "notes": "위젯을 만들 때 기존 항목 선택, 체크한 항목만 위젯에 표시, 위젯마다 따로 항목 선택",
-  "pub_date": "2026-12-25T03:06:45+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.3/mcDday_1.3.apk",
-  "sha256": "44a2fad3c55fb4cb902c5a348258421fca72347c2285dfa0c8f18e1492bdacfc",
-  "size": 5713215
+  "code": 4,
+  "version": "1.4",
+  "notes": "위젯 버튼을 길게 눌러 위젯 삭제 (홈 화면에는 제거 안내 표시)",
+  "pub_date": "2026-12-25T03:18:39+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.4/mcDday_1.4.apk",
+  "sha256": "652a65bd691733087954b8de71cce1e0eee549760e1d26b9bceff78dbd3a3d95",
+  "size": 5717223
 }
