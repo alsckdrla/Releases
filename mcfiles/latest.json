@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.88",
-    "notes":  "- 붙여넣기나 삭제를 하면 6초 동안 창 아래에 \u0027실행 취소\u0027 단추가 뜹니다. 완전 삭제도 이 동안은 되돌릴 수 있습니다.\r\n- 사진 창에서 지운 사진도 같은 단추로 되돌릴 수 있습니다.",
-    "pub_date":  "2026-12-25T02:44:20Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.88/mcFiles_0.2.88_x64-setup.exe",
-    "sha256":  "fecebd7be47d00b2ee0a3dc33b423e95bb7809f54b28c80558008035fe311fa8",
-    "size":  16434920
+    "version":  "0.2.90",
+    "notes":  "- 파일을 복사·이동·삭제하는 동안에도 메인 창을 그대로 쓸 수 있습니다. 진행 창은 따로 뜹니다.\r\n- 왼쪽 폴더 트리에서 폴더를 오른쪽 클릭하면 그 폴더로 들어가지 않고 메뉴만 뜹니다.",
+    "pub_date":  "2026-12-25T05:57:33Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.90/mcFiles_0.2.90_x64-setup.exe",
+    "sha256":  "37f919ed5f3feecd858371b56637f241eac0c6fced85ae2c8f7c1200f9bac420",
+    "size":  16448664
 }
