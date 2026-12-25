@@ -1,9 +1,9 @@
 {
-  "code": 5,
-  "version": "1.5",
-  "notes": "체크해도 항목 높이가 그대로이도록 순서 화살표를 작게 변경",
-  "pub_date": "2026-12-25T03:32:33+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.5/mcDday_1.5.apk",
-  "sha256": "8aead837bf5fd4849bee7bb4101609095e5507ce02f97e65e2f5bc99596f12b6",
-  "size": 5717307
+  "code": 6,
+  "version": "1.6",
+  "notes": "항목을 꾹 눌러 끌어서 순서 변경, 꾹 눌렀다 떼면 삭제 안내",
+  "pub_date": "2026-12-25T03:58:05+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.6/mcDday_1.6.apk",
+  "sha256": "c7ea8eae8c773c19a90cd226e7f28900d0643b5e2f9d66252380f25f35653d1b",
+  "size": 6914569
 }
