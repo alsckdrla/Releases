@@ -1,9 +1,9 @@
 {
-  "code": 5,
-  "version": "0.2.6",
-  "notes": "다운 완료 탭에 파일 이름 찾기 칸이 생겼습니다.",
-  "pub_date": "2026-12-22T09:32:28+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/streamdownloader-v0.2.6/StreamDownloader_0.2.6.apk",
-  "sha256": "8c9accc941430f7d41f9442ee3d8950a700831c2e74f4c4d36c4777daf2fd157",
-  "size": 2263978
+  "code": 6,
+  "version": "0.2.7",
+  "notes": "모든 입력칸에 한 번에 지우는 ✕ 버튼이 생겼습니다.",
+  "pub_date": "2026-12-25T02:59:41+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/streamdownloader-v0.2.7/StreamDownloader_0.2.7.apk",
+  "sha256": "8bd4a03edfd4d76bf34727db4fca3d672549dea96e83f8cdb312054f6f866ac6",
+  "size": 2265446
 }
