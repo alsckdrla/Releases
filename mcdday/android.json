@@ -1,9 +1,9 @@
 {
-  "code": 2,
-  "version": "1.2",
-  "notes": "이름을 mcDday로 변경, 0년 0개월 표시 추가, 화면 정리, 앱 자동 업데이트",
-  "pub_date": "2026-12-25T02:06:33+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.2/mcDday_1.2.apk",
-  "sha256": "f1151cb51e1029f4d29667d5f0bd4f2e9e111b280eae7f37f8a8501938956556",
-  "size": 5683010
+  "code": 3,
+  "version": "1.3",
+  "notes": "위젯을 만들 때 기존 항목 선택, 체크한 항목만 위젯에 표시, 위젯마다 따로 항목 선택",
+  "pub_date": "2026-12-25T03:06:45+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.3/mcDday_1.3.apk",
+  "sha256": "44a2fad3c55fb4cb902c5a348258421fca72347c2285dfa0c8f18e1492bdacfc",
+  "size": 5713215
 }
