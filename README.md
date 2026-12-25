@@ -75,3 +75,10 @@
 - 기본판 (전시 묶음 없음): [최신 기본판 .rbz](https://github.com/alsckdrla/Releases/releases/download/mconetool-latest/mcOneTool_latest_basic.rbz)
 - 설치한 뒤에는 SketchUp을 켤 때 새 판을 알려 주고 설치합니다 (`mconetool/basic.json` · `mconetool/exhibit.json`). 지금 1.8.0
 <!-- /mconetool -->
+
+<!-- mcdday -->
+## mcDday (디데이 위젯)
+
+- 안드로이드 휴대폰 처음 설치: [1.2 APK](https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.2/mcDday_1.2.apk) (휴대폰에서 받아 열기 → "이 출처 허용" → 설치)
+- 설치한 뒤에는 앱을 열 때 새 판을 알려 주고 스스로 업데이트합니다 (`mcdday/android.json`)
+<!-- /mcdday -->
