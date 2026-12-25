@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.90",
-    "notes":  "- 파일을 복사·이동·삭제하는 동안에도 메인 창을 그대로 쓸 수 있습니다. 진행 창은 따로 뜹니다.\r\n- 왼쪽 폴더 트리에서 폴더를 오른쪽 클릭하면 그 폴더로 들어가지 않고 메뉴만 뜹니다.",
-    "pub_date":  "2026-12-25T05:57:33Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.90/mcFiles_0.2.90_x64-setup.exe",
-    "sha256":  "37f919ed5f3feecd858371b56637f241eac0c6fced85ae2c8f7c1200f9bac420",
-    "size":  16448664
+    "version":  "0.2.91",
+    "notes":  "휴대폰의 태그 목록을 최신순으로 볼 수 있게, 동기화할 때 태그를 만든 순서도 함께 보냅니다. 휴대폰도 0.2.91로 올려 주세요. PC 화면은 바뀐 것이 없습니다.",
+    "pub_date":  "2026-12-25T15:55:42Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.91/mcFiles_0.2.91_x64-setup.exe",
+    "sha256":  "844655be6b4e6068005881a9ecb0fba4d311160bcd1c49722b3605ab9b6b4812",
+    "size":  16498009
 }
