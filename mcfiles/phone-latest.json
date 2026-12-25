@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.90",
-    "notes":  "- 앨범과 폴더에 들어가고 나올 때, 쓸어 넘길 때 화면이 멈추던 것을 크게 줄였습니다.\r\n- 태그·별점·메모를 고치면 그 파일만 바뀌고 목록을 다시 만들지 않습니다.\r\n- 스크롤이 손가락 속도로 출발해 부드럽게 멈춥니다. 움직이는 동안에는 휴대폰이 낼 수 있는 가장 높은 주사율로 그립니다.\r\n- 합친 앨범에서 돌아오면 앨범 목록이 아래로 밀려 있던 것을 고쳤습니다.\r\n- 삭제한 뒤에는 선택이 저절로 끝납니다.\r\n- 설정 → 기타에 \"걸린 시간 기록 복사\"가 생겼습니다.",
-    "pub_date":  "2026-12-25T06:00:40Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.90/mcFiles-phone_0.2.90_arm64_v8a.apk",
-    "sha256":  "a56305dff8f03a7c1d8f7644bbc90312a34e52cdf74718e74b163cd7dde0c860",
-    "size":  37040474
+    "version":  "0.2.91",
+    "notes":  "파일을 골라 태그를 달 때 태그 목록이 스크롤되지 않던 것을 고쳤습니다. 태그 목록을 그룹순, 가나다순, 최신순으로 볼 수 있습니다(최신순은 PC도 0.2.91로 올리고 한 번 동기화해야 맞게 나옵니다). 목록이 맨 위나 맨 아래에서 튕기는 동안에도 폴더와 사진을 누르면 바로 열립니다.",
+    "pub_date":  "2026-12-25T15:58:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.91/mcFiles-phone_0.2.91_arm64_v8a.apk",
+    "sha256":  "f257c336e571da77d8a7c03b4f0dce34fbcf7777aa82b17c233c1f19cb7cdaac",
+    "size":  36552541
 }
