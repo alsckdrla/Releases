@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.86",
-    "notes":  "폴더·파일 숨기기: 숨긴 것은 하위까지 mcFiles의 목록·검색·색인·태그·즐겨찾기·모아보기·갤러리에서 빠집니다. 오른쪽 클릭 \"mcFiles에서 숨기기\"나, 설정 → 찾기·색인 → \"파일·폴더 숨기기…\"의 창에 끌어 놓으면 됩니다. 비밀번호와 힌트를 정할 수 있고(없어도 됩니다), 비밀번호가 있으면 입력하기 전에는 목록이 보이지 않습니다. 탐색기와 다른 프로그램에서는 그대로 보이며, 파일을 잠그지는 않습니다.",
-    "pub_date":  "2026-12-24T15:37:18Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.86/mcFiles_0.2.86_x64-setup.exe",
-    "sha256":  "a51f42cf44063858cd4b51e2d70d0e0a4023b22fb57aa16686a74d5c8d11a429",
-    "size":  16478989
+    "version":  "0.2.88",
+    "notes":  "- 붙여넣기나 삭제를 하면 6초 동안 창 아래에 \u0027실행 취소\u0027 단추가 뜹니다. 완전 삭제도 이 동안은 되돌릴 수 있습니다.\r\n- 사진 창에서 지운 사진도 같은 단추로 되돌릴 수 있습니다.",
+    "pub_date":  "2026-12-25T02:44:20Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.88/mcFiles_0.2.88_x64-setup.exe",
+    "sha256":  "fecebd7be47d00b2ee0a3dc33b423e95bb7809f54b28c80558008035fe311fa8",
+    "size":  16434920
 }
