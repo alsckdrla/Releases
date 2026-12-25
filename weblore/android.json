@@ -1,8 +1,8 @@
 {
-  "version": "0.5.79",
-  "notes": "크기를 정한 카드에서 긴 글을 고칠 때 오른쪽에 스크롤바가 생김 · PC는 휠이나 스크롤바 끌기, 휴대폰은 손가락으로 밀거나 스크롤바를 끌어 위아래로 볼 수 있음",
-  "pub_date": "2026-12-25T01:32:56.620Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.79/Weblore_0.5.79_android.apk",
-  "sha256": "e645ff03e1edb3aa63971f35c2524d9cc51a852ac716227b94e7daa7e0331a01",
-  "size": 27570692
+  "version": "0.5.80",
+  "notes": "카드의 책 모양 단추(내용보기)를 누르면 내용을 큰 창에서 보고 고칠 수 있어요. 글꼴 · 크기 · 글자색 · 형광펜 · 정렬 도구와 그림 · 파일 · 태그 탭이 있고, 창을 여러 개 띄워 번갈아 볼 수 있어요. 글꼴 · 크기를 쓰려면 쓰는 기기를 모두 이 판으로 올려 주세요.",
+  "pub_date": "2026-12-25T03:40:46.122Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.80/Weblore_0.5.80_android.apk",
+  "sha256": "5bac8d9cd6cf20b86bc4c82fd6db3c86009efd484599fa6b4907988050c98546",
+  "size": 27578888
 }
