@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.89",
-    "notes":  "- 태그를 붙이거나 뗀 뒤 목록과 폴더 이동이 느려지던 문제를 고쳤습니다. 태그 저장과 PC 동기화는 화면과 따로 뒤에서 합니다.\r\n- 동기화한 뒤에는 바뀐 파일만 정리합니다. 전에는 사진 전체를 다시 비교했습니다.\r\n- 저절로 하는 동기화는 화면 아래에 안내 줄을 띄우지 않습니다.",
-    "pub_date":  "2026-12-25T04:11:26Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.89/mcFiles-phone_0.2.89_arm64_v8a.apk",
-    "sha256":  "e0f32be318fd772d8bd167daea52e4d7bd58dd5c189465c15c72369af44bb7a2",
-    "size":  37011802
+    "version":  "0.2.90",
+    "notes":  "- 앨범과 폴더에 들어가고 나올 때, 쓸어 넘길 때 화면이 멈추던 것을 크게 줄였습니다.\r\n- 태그·별점·메모를 고치면 그 파일만 바뀌고 목록을 다시 만들지 않습니다.\r\n- 스크롤이 손가락 속도로 출발해 부드럽게 멈춥니다. 움직이는 동안에는 휴대폰이 낼 수 있는 가장 높은 주사율로 그립니다.\r\n- 합친 앨범에서 돌아오면 앨범 목록이 아래로 밀려 있던 것을 고쳤습니다.\r\n- 삭제한 뒤에는 선택이 저절로 끝납니다.\r\n- 설정 → 기타에 \"걸린 시간 기록 복사\"가 생겼습니다.",
+    "pub_date":  "2026-12-25T06:00:40Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.90/mcFiles-phone_0.2.90_arm64_v8a.apk",
+    "sha256":  "a56305dff8f03a7c1d8f7644bbc90312a34e52cdf74718e74b163cd7dde0c860",
+    "size":  37040474
 }
