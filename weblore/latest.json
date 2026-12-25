@@ -1,11 +1,11 @@
 {
-  "version": "0.5.81",
-  "notes": "글쓰기 창이 생겼어요. 왼쪽 위 공책 단추로 열어, 카드를 문단으로 이어 글을 쓰고 위아래나 옆의 다른 글로 끌어 옮길 수 있어요. 문단마다 제목 · 내용 · 그림 · 태그 중 보일 것을 고를 수 있어요.",
-  "pub_date": "2026-12-25T16:44:27.499Z",
+  "version": "0.5.82",
+  "notes": "글쓰기 창에서 완성한 글을 한 번에 복사하거나 워드(.docx) · 글 파일(.txt)로 내보낼 수 있어요. 글 하나 또는 모든 글을 이어서, 제목 · 빈 줄 · 그림을 넣을지 고를 수 있어요. 휴대폰에서 파일 저장이 되도록 고쳤어요.",
+  "pub_date": "2026-12-25T17:20:31.304Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmJWOVE4RDQ4b0NBYUhjNHJzRWVocVpIZ3hHYzhRai80UmxLbnpYUURiV3pJN1ZzSDE5S2JaKzRhQ3RmakxIRHNldWNYNnp0UUZWcVU0azNkVlRyOEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3MDExCWZpbGU6V2VibG9yZV8wLjUuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MQpFTkJFRkRtNWViYVhrZ2xyU2pTeExDcElER1FtRmVxL2xlbDBrWUVTU0ZKYkkxTlZCWXZyMDQwUmMyS0U4NFU1bFA5VzFNTVZjaklvMWl3UVlEMHRCUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.81/Weblore_0.5.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdll1L3hGSGNGUDhieWhpUzUzZlhCSXRiSVhaSFhNeGI5OWU5MDdEMk5jL2ZITlJaMnpHVFdyWlZtZmtFN2VjUUNPZFJPclowVmF4UFJlaW1SRHVPM3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE5MjA1CWZpbGU6V2VibG9yZV8wLjUuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MgpYanJvbkpMeW4zVEpkSDNJVUxtdlEzM0JGMGxpc055MFA1S2Y0UVdyMmlFYzgrNnF2Z2Vsa0RWdGNRcHZTM0l4NEZRR0xTTUs5VmMzQ3Jpa3VycUlDZz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.82/Weblore_0.5.82_x64-setup.exe"
     }
   }
 }
