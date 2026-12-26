@@ -1,8 +1,8 @@
 {
-  "version": "0.5.82",
-  "notes": "글쓰기 창에서 완성한 글을 한 번에 복사하거나 워드(.docx) · 글 파일(.txt)로 내보낼 수 있어요. 글 하나 또는 모든 글을 이어서, 제목 · 빈 줄 · 그림을 넣을지 고를 수 있어요. 휴대폰에서 파일 저장이 되도록 고쳤어요.",
-  "pub_date": "2026-12-25T17:20:31.304Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.82/Weblore_0.5.82_android.apk",
-  "sha256": "94000d85d01ef18b06665389420c7a7c2b91e94044b3ef9f6ccac2db90045660",
-  "size": 27590916
+  "version": "0.5.83",
+  "notes": "카드를 오른쪽 클릭(휴대폰은 길게 누르기)하면 '태그 달기·떼기' 위에 달린 태그가 보여요. 여러 장을 고르면 일부에만 달린 태그는 점선과 장수로 보여요.",
+  "pub_date": "2026-12-26T21:18:32.745Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.83/Weblore_0.5.83_android.apk",
+  "sha256": "87c99a9956e6be44de81fa0c2f291c4a9f1c0509ead342c861e419212869a2f1",
+  "size": 27590920
 }
