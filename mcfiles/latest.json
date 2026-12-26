@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.98",
-    "notes":  "- 찾기 칸에 글자가 있을 때 뒤로(마우스 뒤로 버튼 포함)를 누르면 글자를 쓰기 전 화면으로 돌아가고, 앞으로를 누르면 다시 그 글자로 찾은 화면이 됩니다.\r\n- \"하위 폴더\" 단추도 뒤로·앞으로를 따라 저절로 켜지고 꺼집니다.\r\n- 찾기 칸에 글자가 있는데 X 단추가 안 보일 때가 있던 것을 고쳤습니다.\r\n- \"근처 장소\" 창에 공공데이터의 출처를 적었습니다.",
-    "pub_date":  "2026-12-26T12:40:02Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.98/mcFiles_0.2.98_x64-setup.exe",
-    "sha256":  "e6c679329a2dbb34fdf3cd0edac1c92e49241f73ef236ee69a1d637c25eaf339",
-    "size":  16553363
+    "version":  "0.2.99",
+    "notes":  "지도가 마지막에 보던 위치와 확대 정도로 다시 열립니다(처음 한 번은 모든 장소가 보이게 열립니다). 사진에서 지도를 열면 전처럼 그 사진이 있는 위치로 열립니다.",
+    "pub_date":  "2026-12-26T21:56:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.99/mcFiles_0.2.99_x64-setup.exe",
+    "sha256":  "b9fdb18adc2fa9738115c9956d03f92961dcd15a3c10957dae4c707c39c1ce3f",
+    "size":  16603599
 }
