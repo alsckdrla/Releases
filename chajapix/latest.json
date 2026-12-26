@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.92",
-    "notes":  "- Ctrl+Shift+A: 지금 고른 파일이 있는 분류만 전체 선택합니다. 편집 메뉴에도 있고, 키는 설정의 단축키에서 바꿀 수 있습니다.",
-    "pub_date":  "2026-12-26T01:37:46Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.92/mcFiles_0.2.92_x64-setup.exe",
-    "sha256":  "59e91de8d7360536f464a242c62fadc516e6fef1c7957f3fa949f4c810945d78",
-    "size":  16448666
+    "version":  "0.2.93",
+    "notes":  "- 파일이 아주 많을 때 훨씬 빨라졌습니다: 스크롤, 모두 선택, 찾기, 사진 전체 보기.\r\n- 특별한 글자가 든 파일 이름 때문에 처음 찾을 때 몇 초씩 멈추던 것을 고쳤습니다.\r\n- 시작할 때 쓰는 메모리를 줄였습니다.",
+    "pub_date":  "2026-12-26T04:53:08Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.93/mcFiles_0.2.93_x64-setup.exe",
+    "sha256":  "d19217965deb0a39b457cd71fcb9eb1766f1e8d5cf6621c10a41e7015eca1ec9",
+    "size":  16456763
 }
