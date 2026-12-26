@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.96",
-    "notes":  "- 파일이나 폴더를 끌다가 Esc를 누르면 취소됩니다. 마우스 단추를 뗄 때까지 다시 끌리지 않습니다.\r\n- 옆 파일 탐색기 칸을 끌다가 Esc를 눌러도 따로 창으로 떨어져 나가지 않습니다.",
-    "pub_date":  "2026-12-26T10:47:19Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.96/mcFiles_0.2.96_x64-setup.exe",
-    "sha256":  "5f93ee59f545682bd1994ad453c460ecff63fb6c8e223bba332a95f471074080",
-    "size":  16520941
+    "version":  "0.2.97",
+    "notes":  "- 저장 공간 창에 \"중복 파일\" 탭이 생겼습니다. 모든 드라이브, 고른 드라이브, 고른 폴더에서 내용이 똑같은 파일을 찾아 휴지통으로 보낼 수 있습니다. 같은 파일 가운데 하나는 늘 남습니다.\r\n- 저장 공간 창에서 Program Files, Windows, AppData 같은 폴더가 0바이트로 나오던 것을 고쳤습니다.\r\n- 폴더별 막대의 색 위에 마우스를 올리면 어떤 종류의 파일인지, 얼마나 되는지 보입니다.",
+    "pub_date":  "2026-12-26T11:38:14Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.97/mcFiles_0.2.97_x64-setup.exe",
+    "sha256":  "42b64a29893b63109844458af50e81076b77f07da4d5a0569eb93eb68ad2e75d",
+    "size":  16551739
 }
