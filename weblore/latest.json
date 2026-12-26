@@ -1,11 +1,11 @@
 {
-  "version": "0.5.83",
-  "notes": "카드를 오른쪽 클릭(휴대폰은 길게 누르기)하면 '태그 달기·떼기' 위에 달린 태그가 보여요. 여러 장을 고르면 일부에만 달린 태그는 점선과 장수로 보여요.",
-  "pub_date": "2026-12-26T21:18:32.745Z",
+  "version": "0.5.84",
+  "notes": "자유 표도 노드로(제목 · 태그 · 지도 · 여러 화면에 같은 표), 텍스트 블록도 노드로, 화면 안 글쓰기 블록, 완성본 창(예전 원고 · 회차) 단추 추가",
+  "pub_date": "2026-12-26T21:56:07.480Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlJTMWgyK21ESTNqTHpsckhJVUZWTVVSOW41VTF3ZjFURTIwcC9yVEJpQVQ2MDBRNmV4WmNFQlpacnkxbHBVenNtQUk2dkJ6Z1Ezb0wzaW5tbVgyclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5ODYyCWZpbGU6V2VibG9yZV8wLjUuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MwpoanVvTVpGd0M4emtXamErYk1nQmpIMGNyOGZ0aTc5bmNjOVlRZUlmc3NWdGUyeDJOUFVyOXhYVzltUXNrVy95dXBmY2xRR3VreVFVQ3k5dzdORG5BZz09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.83/Weblore_0.5.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlNGQkh1SEQycy9aR1dmaUZvTDFob1dhU0xUSUh4SmxPYVBjWkVhUzlRSXNCUFJkN21GZTdsM3Y4RjlvTHNyU1RhS2JXZ1h2R2hXMkc3a3A5WDE3NVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMTM1CWZpbGU6V2VibG9yZV8wLjUuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NApsclJ6NDA5bDhYSi9PZGFORFNiNkt1eDBBNVhXRitVTjVaSklyZlVlM1Nua3g4bE1yanVabi9HU2xrYjZIb3d3UjBQbER3cC9KaGJRc0J5ZVNHZmFDZz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.84/Weblore_0.5.84_x64-setup.exe"
     }
   }
 }

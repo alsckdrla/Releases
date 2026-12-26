@@ -1,8 +1,8 @@
 {
-  "version": "0.5.83",
-  "notes": "카드를 오른쪽 클릭(휴대폰은 길게 누르기)하면 '태그 달기·떼기' 위에 달린 태그가 보여요. 여러 장을 고르면 일부에만 달린 태그는 점선과 장수로 보여요.",
-  "pub_date": "2026-12-26T21:18:32.745Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.83/Weblore_0.5.83_android.apk",
-  "sha256": "87c99a9956e6be44de81fa0c2f291c4a9f1c0509ead342c861e419212869a2f1",
-  "size": 27590920
+  "version": "0.5.84",
+  "notes": "자유 표도 노드로(제목 · 태그 · 지도 · 여러 화면에 같은 표), 텍스트 블록도 노드로, 화면 안 글쓰기 블록, 완성본 창(예전 원고 · 회차) 단추 추가",
+  "pub_date": "2026-12-26T21:56:07.480Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.84/Weblore_0.5.84_android.apk",
+  "sha256": "a105627232dcc18a6d0e53396ed7c506d00aa7df7eeb07f1ead2079bab64f424",
+  "size": 27599104
 }
