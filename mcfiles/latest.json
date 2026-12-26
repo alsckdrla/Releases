@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.95",
-    "notes":  "- 필터링하면서 켠 \"하위 폴더\" 체크는 ×로 지우면 함께 풀립니다. 다른 탭에 갔다 와도 같습니다.\r\n- \"복사함\" 같은 안내 메시지가 더 빨리 사라집니다.\r\n- 아래쪽 메시지는 개수 정보의 오른쪽에 따로 나와 겹치지 않습니다.",
-    "pub_date":  "2026-12-26T10:22:50Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.95/mcFiles_0.2.95_x64-setup.exe",
-    "sha256":  "337d6038b9794ff7e9a270cc0ce8a936ecdb94ed8b3fbb980ad9d114bb85681e",
-    "size":  16520012
+    "version":  "0.2.96",
+    "notes":  "- 파일이나 폴더를 끌다가 Esc를 누르면 취소됩니다. 마우스 단추를 뗄 때까지 다시 끌리지 않습니다.\r\n- 옆 파일 탐색기 칸을 끌다가 Esc를 눌러도 따로 창으로 떨어져 나가지 않습니다.",
+    "pub_date":  "2026-12-26T10:47:19Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.96/mcFiles_0.2.96_x64-setup.exe",
+    "sha256":  "5f93ee59f545682bd1994ad453c460ecff63fb6c8e223bba332a95f471074080",
+    "size":  16520941
 }
