@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.92",
-    "notes":  "- 분류해서 볼 때 제목 왼쪽의 체크 상자로 그 분류의 파일을 한 번에 고르고 풀 수 있습니다.\r\n- 분류를 접으면 위의 \"n개 고름\" 숫자도 맞게 바뀝니다.",
-    "pub_date":  "2026-12-26T01:40:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.92/mcFiles-phone_0.2.92_arm64_v8a.apk",
-    "sha256":  "a760dcbda08e77414f8f84ec9f7f14800d690f5c4c73ea9460246d1070b87fe6",
-    "size":  37060954
+    "version":  "0.2.93",
+    "notes":  "- 태그 붙이기·떼기 창을 열면 바로 입력할 수 있고, 태그를 누르면 키보드가 내려갑니다.\r\n- 그 창에 \"태그 관리\" 버튼이 생겼습니다. 태그 관리에서 나오면 원래 창으로 돌아옵니다.\r\n- 태그 탭에서 뒤로 가면 마지막에 태그 선택이 풀리고, 그다음에 종료 안내가 나옵니다.\r\n- 사진·영상을 크게 볼 때 위치 옆에 태그가 보입니다.\r\n- 즐겨찾기 별의 외곽선이 갈색으로 바뀌었습니다.\r\n- 한 줄에 사진을 많이 놓았을 때 스크롤이 부드러워지고 메모리를 덜 씁니다.",
+    "pub_date":  "2026-12-26T04:55:58Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.93/mcFiles-phone_0.2.93_arm64_v8a.apk",
+    "sha256":  "e7979bec87039a3d5a8e9eda0baf1ebcc448de41fe296517b07ff3fbea4d5857",
+    "size":  37089626
 }
