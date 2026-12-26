@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.98",
-    "notes":  "- \"근처 장소\" 화면에 공공데이터의 출처를 적었습니다.",
-    "pub_date":  "2026-12-26T12:42:21Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.98/mcFiles-phone_0.2.98_arm64_v8a.apk",
-    "sha256":  "5da7690bad529d44025aad02e4b4ba5cd205dc0e0e7b1e408164f83f39b4dcf6",
-    "size":  37486938
+    "version":  "0.2.99",
+    "notes":  "지도가 마지막에 보던 위치와 확대 정도로 다시 열립니다. 사진에서 지도를 열면 그 사진이 있는 위치로 열립니다. 설정 화면의 스크롤 속도 같은 줄이 잘 눌리지 않던 것을 고쳤습니다(손가락이 조금 흔들려도 눌립니다). 스크롤 시작 거리의 기본값을 4로 바꿨습니다.",
+    "pub_date":  "2026-12-26T21:58:53Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.99/mcFiles-phone_0.2.99_arm64_v8a.apk",
+    "sha256":  "a990939fce3c98355cbd06fadb3858378be806321c391de57a232ae569c77250",
+    "size":  36990813
 }
