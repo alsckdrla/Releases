@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.91",
-    "notes":  "휴대폰의 태그 목록을 최신순으로 볼 수 있게, 동기화할 때 태그를 만든 순서도 함께 보냅니다. 휴대폰도 0.2.91로 올려 주세요. PC 화면은 바뀐 것이 없습니다.",
-    "pub_date":  "2026-12-25T15:55:42Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.91/mcFiles_0.2.91_x64-setup.exe",
-    "sha256":  "844655be6b4e6068005881a9ecb0fba4d311160bcd1c49722b3605ab9b6b4812",
-    "size":  16498009
+    "version":  "0.2.92",
+    "notes":  "- Ctrl+Shift+A: 지금 고른 파일이 있는 분류만 전체 선택합니다. 편집 메뉴에도 있고, 키는 설정의 단축키에서 바꿀 수 있습니다.",
+    "pub_date":  "2026-12-26T01:37:46Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.2.92/mcFiles_0.2.92_x64-setup.exe",
+    "sha256":  "59e91de8d7360536f464a242c62fadc516e6fef1c7957f3fa949f4c810945d78",
+    "size":  16448666
 }
