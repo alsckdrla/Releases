@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.91",
-    "notes":  "파일을 골라 태그를 달 때 태그 목록이 스크롤되지 않던 것을 고쳤습니다. 태그 목록을 그룹순, 가나다순, 최신순으로 볼 수 있습니다(최신순은 PC도 0.2.91로 올리고 한 번 동기화해야 맞게 나옵니다). 목록이 맨 위나 맨 아래에서 튕기는 동안에도 폴더와 사진을 누르면 바로 열립니다.",
-    "pub_date":  "2026-12-25T15:58:39Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.91/mcFiles-phone_0.2.91_arm64_v8a.apk",
-    "sha256":  "f257c336e571da77d8a7c03b4f0dce34fbcf7777aa82b17c233c1f19cb7cdaac",
-    "size":  36552541
+    "version":  "0.2.92",
+    "notes":  "- 분류해서 볼 때 제목 왼쪽의 체크 상자로 그 분류의 파일을 한 번에 고르고 풀 수 있습니다.\r\n- 분류를 접으면 위의 \"n개 고름\" 숫자도 맞게 바뀝니다.",
+    "pub_date":  "2026-12-26T01:40:35Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.2.92/mcFiles-phone_0.2.92_arm64_v8a.apk",
+    "sha256":  "a760dcbda08e77414f8f84ec9f7f14800d690f5c4c73ea9460246d1070b87fe6",
+    "size":  37060954
 }
