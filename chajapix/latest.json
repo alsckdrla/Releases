@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.2",
-    "notes":  "- 처음 화면(그룹·모아보기, 즐겨찾기)에서 \"모든 파일\"을 누르면 새 탭을 열지 않고 그 탭이 모든 파일로 바뀝니다. 뒤로 가면 처음 화면으로 돌아옵니다.\r\n- 왼쪽 폴더 창에서 폴더를 많이 펼쳐도 드라이브는 위아래 끝에 늘 보입니다.\r\n- NAS 연결을 끊으면 왼쪽 폴더 창에서 드라이브가 바로 사라집니다.",
-    "pub_date":  "2026-12-27T05:06:37Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.2/mcFiles_0.3.2_x64-setup.exe",
-    "sha256":  "cd888f14af91c7776525d068960761963b2a542a3c56d097ac0fa6cf240043cb",
-    "size":  16687087
+    "version":  "0.3.3",
+    "notes":  "- 다른 프로그램의 열기·저장 창에서 mcFiles 단추를 누르면 나오는 목록에 거르기 칸이 생겼습니다. 바로 글자를 쳐서 폴더 이름·경로·초성으로 찾고, Enter로 그 폴더로 갑니다.",
+    "pub_date":  "2026-12-27T05:36:51Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.3/mcFiles_0.3.3_x64-setup.exe",
+    "sha256":  "d69fcc081a5383b6b00416cdeb395d033d62d09efc92f463d09099bfbd8c0129",
+    "size":  16689081
 }
