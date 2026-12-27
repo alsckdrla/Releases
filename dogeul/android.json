@@ -1,9 +1,9 @@
 {
-  "code": 105,
-  "version": "0.1.105",
-  "notes": "산책 마을: 집·가게·정류장 어디를 눌러도 그리로 가고 이름과 노란 외곽선이 나와요. 집과 가게에서 어른이 나와 인사해요. 물고기 떼, 부드러운 어깨, 확인 버튼, 서로 비켜 가는 도글이들",
-  "pub_date": "2026-12-27T09:55:31+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.105/DogleDogle_0.1.105_test.apk",
-  "sha256": "b23d60d19bd84463ba7031bd3573927bea3128e671e08dad744238b881e46c4e",
-  "size": 211517861
+  "code": 106,
+  "version": "0.1.106",
+  "notes": "산책에서 찾은 물건을 손에 들고 다니고, 모자는 머리에 써요. 할머니 댁 대신 유치원에 가요. 호수를 누르면 풍덩 빠지고, 119 단추를 누르면 소방차가 와서 구해 줘요",
+  "pub_date": "2026-12-27T10:09:02+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.106/DogleDogle_0.1.106_test.apk",
+  "sha256": "b7de64ffe6ced7211ed944654788d40bb0ecd832c02f6942d4e541b5aa1f47c4",
+  "size": 211466884
 }
