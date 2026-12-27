@@ -1,9 +1,9 @@
 {
-  "code": 102,
-  "version": "0.1.102",
-  "notes": "산책 새 마을(시험)에서 내 캐릭터를 골라요: 남자아이·여자아이를 고르고 머리·옷·바지(치마) 색을 바꿔요. 색을 누르면 도글이가 색 이름을 말해요. 오른쪽 위 내 얼굴 단추로 언제든 다시 고를 수 있어요",
-  "pub_date": "2026-12-27T05:25:06+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.102/DogleDogle_0.1.102_test.apk",
-  "sha256": "9ccc022e8a53067d08bc08879b24ac8038f116c142e01577220352821a090126",
-  "size": 208924963
+  "code": 103,
+  "version": "0.1.103",
+  "notes": "산책 새 마을(시험)에 호수 낚시가 생겼어요: 물속 그림자가 누구인지, 글자를 단 물고기를 이름 차례대로 낚아서 알아맞혀요. 만난 친구는 호수에 살아요. 심부름과 소풍 날 연못에서, 또는 호숫가 낚싯대를 누르면 언제든 할 수 있어요",
+  "pub_date": "2026-12-27T05:46:30+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.103/DogleDogle_0.1.103_test.apk",
+  "sha256": "6aa46ba50728f2bd499d9b493936fb6ca735760521f53268b3c5fdfea1f1c07a",
+  "size": 209024575
 }
