@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.1",
-    "notes":  "- NAS 연결이 끊겨 있으면 폴더 위에 까닭과 \"연결\" 단추가 나옵니다. 복사·붙여넣기·지우기를 할 때도 먼저 연결합니다. 권한이 없는 폴더, Windows가 못 여는 이름도 무엇이 문제인지 알려 줍니다.\r\n- WebDAV로 연결한 NAS에서 50MB가 넘는 파일을 열 수 있게 Windows의 제한을 올리는 단추가 생겼습니다(설정 → Windows, 되돌리기 가능).\r\n- 다른 프로그램의 열기·저장 창에서 mcFiles 단추를 누르면 즐겨찾기가 탭별로 나뉘어 나옵니다.\r\n- 태그 추천(AI, 시험판): 태그가 붙은 사진과 비슷한 사진을 찾아 추천합니다. 확인한 것만 태그가 붙습니다. 처음에는 꺼져 있고 설정에서 켭니다. 처음 쓸 때 그림 모델 약 330MB를 한 번 받으며, 분석은 이 PC 안에서만 합니다.",
-    "pub_date":  "2026-12-27T04:22:49Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.1/mcFiles_0.3.1_x64-setup.exe",
-    "sha256":  "8ab7c1c135f686f5adf005b7aa882fb84a6c7801501a4488416e21aace3cb0ec",
-    "size":  16678995
+    "version":  "0.3.2",
+    "notes":  "- 처음 화면(그룹·모아보기, 즐겨찾기)에서 \"모든 파일\"을 누르면 새 탭을 열지 않고 그 탭이 모든 파일로 바뀝니다. 뒤로 가면 처음 화면으로 돌아옵니다.\r\n- 왼쪽 폴더 창에서 폴더를 많이 펼쳐도 드라이브는 위아래 끝에 늘 보입니다.\r\n- NAS 연결을 끊으면 왼쪽 폴더 창에서 드라이브가 바로 사라집니다.",
+    "pub_date":  "2026-12-27T05:06:37Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.2/mcFiles_0.3.2_x64-setup.exe",
+    "sha256":  "cd888f14af91c7776525d068960761963b2a542a3c56d097ac0fa6cf240043cb",
+    "size":  16687087
 }
