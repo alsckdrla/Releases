@@ -1,9 +1,9 @@
 {
-  "code": 99,
-  "version": "0.1.99",
-  "notes": "산책 \"비 오는 날\": 우산을 고쳐 줬을 때 도글이가 하는 말 2개도 이제 도글이 목소리로 나와요",
-  "pub_date": "2026-12-20T05:37:01+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.99/DogleDogle_0.1.99_test.apk",
-  "sha256": "233dd4e0866dbc3d2ae444d4eae3228a4a8b68854352febe5a5ad6d413eea60d",
-  "size": 207964003
+  "code": 100,
+  "version": "0.1.100",
+  "notes": "산책에 \"새 마을 구경하기 (시험)\": 내 캐릭터로 3D 마을을 걸어 다녀요. 누른 곳으로 걸어가고 냇물은 뛰어넘어요. 나무·덤불·꽃·버섯·풍선·편지함·집을 만지면 반응하고 도글이가 이름을 말해요. 별이 뜬 곳에 차례로 가 보세요. 두 손가락을 벌리면 크게 보여요",
+  "pub_date": "2026-12-27T03:28:07+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.100/DogleDogle_0.1.100_test.apk",
+  "sha256": "70e1fe3944b40e63233d372c9f03f1c8e511ea54021ff7f39c2055237ad6030d",
+  "size": 208730391
 }
