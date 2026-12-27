@@ -1,9 +1,9 @@
 {
-  "code": 106,
-  "version": "0.1.106",
-  "notes": "산책에서 찾은 물건을 손에 들고 다니고, 모자는 머리에 써요. 할머니 댁 대신 유치원에 가요. 호수를 누르면 풍덩 빠지고, 119 단추를 누르면 소방차가 와서 구해 줘요",
-  "pub_date": "2026-12-27T10:09:02+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.106/DogleDogle_0.1.106_test.apk",
-  "sha256": "b7de64ffe6ced7211ed944654788d40bb0ecd832c02f6942d4e541b5aa1f47c4",
-  "size": 211466884
+  "code": 107,
+  "version": "0.1.107",
+  "notes": "산책하기를 누르면 바로 3D 마을로 가요. 공룡파크: 마을 아래쪽 돌문으로 들어가 좋아하는 공룡의 이름을 쓰면 크아앙! 더 크게 울고 이겨요. 호수의 물고기들이 겹치지 않아요",
+  "pub_date": "2026-12-27T10:35:30+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.107/DogleDogle_0.1.107_test.apk",
+  "sha256": "2ba50c037893cbc73052b2635396df330688a839c9fcf08639a76f304bb8c948",
+  "size": 211555888
 }
