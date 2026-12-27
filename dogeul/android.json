@@ -1,9 +1,9 @@
 {
-  "code": 108,
-  "version": "0.1.108",
-  "notes": "부모 메뉴 > 소리 > 음악 스타일에서 재즈를 고를 수 있어요. 자유 놀이, 배움, 놀이, 축하에 새 재즈 곡 5개가 나와요 (시작 화면은 기본 곡, 산책은 산책 음악 그대로)",
-  "pub_date": "2026-12-27T11:13:43+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.108/DogleDogle_0.1.108_test.apk",
-  "sha256": "667bd7a7bbe044e9bccb6442cf775d3c25b5d603f3bb5022db2b73b07ddbfed3",
-  "size": 213780072
+  "code": 109,
+  "version": "0.1.109",
+  "notes": "새 음악 8곡: 기본 스타일에 시작, 자유 놀이, 배움, 놀이, 축하 곡이 늘었어요. 우주 판에서 자유 놀이를 하면 우주 음악이 나와요",
+  "pub_date": "2026-12-27T12:01:04+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.109/DogleDogle_0.1.109_test.apk",
+  "sha256": "725fec280772f9bce8279b17a791c2bb59be407d4689daed3ad447fe83119dde",
+  "size": 216728544
 }
