@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.3",
-    "notes":  "- 다른 프로그램의 열기·저장 창에서 mcFiles 단추를 누르면 나오는 목록에 거르기 칸이 생겼습니다. 바로 글자를 쳐서 폴더 이름·경로·초성으로 찾고, Enter로 그 폴더로 갑니다.",
-    "pub_date":  "2026-12-27T05:36:51Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.3/mcFiles_0.3.3_x64-setup.exe",
-    "sha256":  "d69fcc081a5383b6b00416cdeb395d033d62d09efc92f463d09099bfbd8c0129",
-    "size":  16689081
+    "version":  "0.3.4",
+    "notes":  "NAS(https 주소로 연결한 것)에서 50MB가 넘는 파일을 복사할 때 Windows 오류 창이 뜨기 전에, 제한을 4GB까지 올릴지 먼저 묻습니다. 예를 누르고 관리자 확인을 한 번 하면 복사가 그대로 이어집니다.",
+    "pub_date":  "2026-12-27T09:01:46Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.3.4/mcFiles_0.3.4_x64-setup.exe",
+    "sha256":  "7de34d69d35eafccc8deb7c7761f9603d5b1ee608ca8ea2ecffc17187d68dc93",
+    "size":  16742313
 }
