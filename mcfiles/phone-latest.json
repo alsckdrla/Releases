@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.1",
-    "notes":  "- 권한이 없는 폴더 하나 때문에 NAS 전체가 \"연결 안 됨\"으로 보이거나, 폴더째 복사·다시 읽기가 통째로 실패하던 것을 고쳤습니다. 그 폴더만 빼고 이어서 합니다.\r\n- NAS 폴더를 읽지 못하면 까닭(권한·비밀번호·인증서 등)을 알려 줍니다.\r\n- 파일이 많은 NAS 폴더를 더 오래 기다립니다.",
-    "pub_date":  "2026-12-27T04:25:41Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.1/mcFiles-phone_0.3.1_arm64_v8a.apk",
-    "sha256":  "86138903c05492c46b1223d5490d44376c3accd425b00401b5f7005f219fda0a",
-    "size":  37601626
+    "version":  "0.3.2",
+    "notes":  "- 갤러리에서 NAS를 볼 때 \"폴더\" 보기가 생겼습니다. 색인하지 않아도 폴더를 하나씩 열어 하위 폴더와 사진을 볼 수 있습니다.\r\n- NAS 폴더를 읽지 못하면 빈 폴더로 보이지 않고 까닭이 화면에 나옵니다.\r\n- 앱을 켠 뒤 파일 탭에서 드라이브를 바꾸고 갤러리를 열면 전에 보던 드라이브가 나오던 것을 고쳤습니다.",
+    "pub_date":  "2026-12-27T05:10:11Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.2/mcFiles-phone_0.3.2_arm64_v8a.apk",
+    "sha256":  "eacd0b6ccdf05339141d3eb4980a2d954a58de7b0416955749a1a5333edbc242",
+    "size":  37605722
 }
