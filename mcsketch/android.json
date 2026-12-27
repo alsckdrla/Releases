@@ -1,9 +1,9 @@
 {
-    "version":  "0.19.0",
-    "code":  19000,
-    "notes":  "연필과 콘테가 실제 종이에 그은 것처럼 묻기(종이에 붙어 있는 결, 가루, 펜을 눕히면 넓게 칠하기), 이미지 추적(그림을 벡터로 바꾸기: 선, 흑백 모양, 색 모양), 닷지·번·스펀지, 특정 색 바꾸기(캔버스에서 색 찍기), 브러시 세부설정 넓히기(수채 경계, 점 간격, 랜덤, 겹칠수록 진하게, 밑의 색과 섞기, 끝 각도가 선이나 펜 기울기를 따라가기). 저장한 브러시와 예전 그림은 그대로입니다. 새 기능을 쓴 그림은 예전 버전에서 열리지 않을 수 있으니 다른 기기도 함께 업데이트하세요",
-    "pub_date":  "2026-12-27T12:11:52Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.19.0/mcSketch_0.19.0.apk",
-    "sha256":  "9484d28aec669d705a1c053172f593d2b45e66221d031072e471bab2fa86a554",
-    "size":  13312201
+    "version":  "0.20.0",
+    "code":  20000,
+    "notes":  "혼합 팔레트(팔레트 창에서 물감처럼 색 섞기)와 올가미로 둘러 칠하기를 더했습니다.",
+    "pub_date":  "2026-12-27T12:56:36Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.20.0/mcSketch_0.20.0.apk",
+    "sha256":  "f311896c37b8d296a399f9768f1b4ac285928fdf53a4e2f67ec3f1a3b1e6d944",
+    "size":  13394117
 }
