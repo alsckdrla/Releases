@@ -1,9 +1,9 @@
 {
-  "code": 100,
-  "version": "0.1.100",
-  "notes": "산책에 \"새 마을 구경하기 (시험)\": 내 캐릭터로 3D 마을을 걸어 다녀요. 누른 곳으로 걸어가고 냇물은 뛰어넘어요. 나무·덤불·꽃·버섯·풍선·편지함·집을 만지면 반응하고 도글이가 이름을 말해요. 별이 뜬 곳에 차례로 가 보세요. 두 손가락을 벌리면 크게 보여요",
-  "pub_date": "2026-12-27T03:28:07+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.100/DogleDogle_0.1.100_test.apk",
-  "sha256": "70e1fe3944b40e63233d372c9f03f1c8e511ea54021ff7f39c2055237ad6030d",
-  "size": 208730391
+  "code": 101,
+  "version": "0.1.101",
+  "notes": "산책: 새 마을에서 놀이까지 할 수 있어요(시험) — 별을 따라가면 그곳 놀이가 열리고, 마치면 그 자리에 꽃이 피어요. 놀이터·버스 정류장·문방구·생일상이 생겼고, 산책에서 만든 낱말 친구들도 마을에 살아요. 놀이의 ✕는 마을로 돌아가요",
+  "pub_date": "2026-12-27T04:39:37+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.101/DogleDogle_0.1.101_test.apk",
+  "sha256": "da0a075fd0e671ec8150764818d6a3a224db694cf21666cea9628dcfb5324815",
+  "size": 208867663
 }
