@@ -1,9 +1,9 @@
 {
-    "version":  "0.22.0",
-    "code":  22000,
-    "notes":  "큰 그림이 빨라졌습니다. 저장과 PSD 저장, 열기, 레이어 합치기, 현재 화면 복사가 2~4배 빠르고, 큰 그림을 연 채 앱을 켜는 것도 빨라졌습니다. 노드 창에서는 노드를 잇는 선을 눌러 짧은 글을 붙일 수 있습니다.",
-    "pub_date":  "2026-12-28T10:42:22Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.22.0/mcSketch_0.22.0.apk",
-    "sha256":  "166d9ad4a96e908cbd7d85f28bd130c17f4e3758f43d9f42eac8f60b4a0e8685",
-    "size":  14442697
+    "version":  "0.23.0",
+    "code":  23000,
+    "notes":  "정렬과 배열이 생겼습니다. 레이어, 벡터 도형, 3D 개체를 나란히 맞추거나 간격을 같게 하고, 줄·격자·원형으로 복사할 수 있습니다. 복사해서 옮긴 다음 Ctrl+D를 누르면 같은 간격으로 이어서 복사합니다. 벡터 도형과 3D 개체도 Ctrl+C, Ctrl+V가 됩니다. 선택 해제의 단축키는 Ctrl+Shift+D로 바뀌었습니다.",
+    "pub_date":  "2026-12-28T11:56:29Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.23.0/mcSketch_0.23.0.apk",
+    "sha256":  "8d336b2882b9f07f64c4dd372327e0f9dae4881a49b74d9a1ba891b0a82b7bb0",
+    "size":  14590157
 }
