@@ -1,8 +1,8 @@
 {
-  "version": "0.5.97",
-  "notes": "흐름을 읽고 글로 옮기기: 이어진 카드를 차례대로 읽는 창 · 읽던 차례 그대로 글쓰기로 보내기 · 점검 창의 빈틈 탭(원인 없는 사건 · 결과 없는 사건 · 빙빙 도는 인과)",
-  "pub_date": "2026-12-28T12:10:51.170Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.97/Weblore_0.5.97_android.apk",
-  "sha256": "5bd5aabd4a27169925fd3b10096864e8c71b8f7f1fdf4f33a687e2dcc110a467",
-  "size": 27636228
+  "version": "0.5.98",
+  "notes": "두 카드 사이 길 찾기, 이어진 카드를 흐름대로 줄 세우기(놓아 보고 제자리로 · 이대로 두기), 인물 관계도(누가 누구와 이어졌는지 그림으로, JPG 저장). 화면이 버벅일 때 모은 자리가 저장되지 않던 것을 고쳤어요.",
+  "pub_date": "2026-12-28T13:39:23.632Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.98/Weblore_0.5.98_android.apk",
+  "sha256": "c07c9507ded70721b0b0c784057bc2f52797badb9661e86b784746988811ab69",
+  "size": 27644424
 }
