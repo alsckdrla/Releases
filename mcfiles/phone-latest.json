@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.5",
-    "notes":  "즐겨찾기 화면에 \"카드\"가 생겼습니다. 폴더, 즐겨찾기 탭, 태그, 모아보기, 메모를 카드로 놓고 옆으로 밀어 봅니다. 제목을 누르면 크게 열리고, 꾹 누르면 순서를 바꿉니다. 쓸 기능(태그·메모, 모아보기, 지도, 갤러리, PC 동기화·기기, 문서 보기)을 설정의 \"기타\"에서 켜고 끌 수 있고, 꺼도 만든 것은 지워지지 않습니다.",
-    "pub_date":  "2026-12-27T12:06:12Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.5/mcFiles-phone_0.3.5_arm64_v8a.apk",
-    "sha256":  "a17bbe5f4241cece01559a7e3af3dbab753b69d8c555f1638fd9005fa2de2e8d",
-    "size":  37232477
+    "version":  "0.3.6",
+    "notes":  "- \"모아보기\"의 이름을 \"작업판\"으로 바꿨습니다. PC에서 정한 순서대로 보이고, 그룹에 든 작업판은 옆에 그룹 이름이 나옵니다.\r\n- 그룹 없이 만든 PC의 작업판도 보입니다. PC도 0.3.6으로 올려 주세요.",
+    "pub_date":  "2026-12-28T02:43:48Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.6/mcFiles-phone_0.3.6_arm64_v8a.apk",
+    "sha256":  "339eaad8a97e2568260c1673cc4e4f4035b6ff84b369cb15bcc62c3004bb8e64",
+    "size":  37736794
 }
