@@ -1,9 +1,9 @@
 {
-  "code": 116,
-  "version": "0.1.116",
-  "notes": "배우기 화면의 스티커 단추를 누르면 도글이가 \"스티커\" 하고 말해요",
-  "pub_date": "2026-12-28T11:59:16+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.116/DogleDogle_0.1.116_test.apk",
-  "sha256": "dcc485d68d9a29dc651a716c920569ae7596942aff84284b1c8367b525af1624",
-  "size": 223383158
+  "code": 117,
+  "version": "0.1.117",
+  "notes": "산책 마을에서 색 고르기·확인·얼굴·119 단추가 한 번에 잘 눌려요. 큰 나무나 집 옆의 덤불·팻말·바구니도 눌려요. 얼마나 멀리 갈지 고르는 화면에서도 캐릭터를 바꿀 수 있어요. 동물 집을 \"토끼집\", \"여우집\"처럼 불러요",
+  "pub_date": "2026-12-28T15:16:51+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.117/DogleDogle_0.1.117_test.apk",
+  "sha256": "74f9d5c4a3e68ef18ee8bc7839fe4bd5dc6f392ec927389247103b32ef3818e4",
+  "size": 223407566
 }
