@@ -1,11 +1,11 @@
 {
-  "version": "0.5.88",
-  "notes": "접힌 그룹 상자들을 '상자 모으기' 한 번으로 보던 곳 가까이에 모으고, 같은 단추로 다시 제자리로 돌릴 수 있어요. '이대로 두기'를 누르면 모은 자리를 기억해요 (안의 카드 자리는 그대로). 접힌 상자가 미니맵과 멀리서 본 지도에도 나와요.",
-  "pub_date": "2026-12-28T04:38:26.719Z",
+  "version": "0.5.89",
+  "notes": "왼쪽 위 작품 메뉴를 기능별로 묶어 정리했어요 (최근 작품 · 작품 열기 · 문서와 카드 가져오기 · 저장과 백업 · 설정과 도움말 · 이 작품). 화면이 낮으면 메뉴 안에서 굴러가요. 휴대폰에서 왼쪽 메뉴를 연 채 가로로 돌리면 화면이 깨지던 것을 고쳤어요.",
+  "pub_date": "2026-12-28T05:05:17.182Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlZZaHNjZGJQYkVudmtLVlJLNVg2eTBDaCtMSjMxWTF4NkhMZGF2MjNpYXE3YzdWR1RocHZNZFJJSitMUThueEJBdjRIUUVyK1J4czFBcnhPUDZFUGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyNjYwCWZpbGU6V2VibG9yZV8wLjUuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OApjREY4WWhMNTE3Sk51ZWlRdk9tcUVCcEY3T2ZlbWloa09WMklTOTVrb21IR3pWR1Q2aWt3YzhIK2pURmllRGdxUGlxcjlKZ3I4VVJ3YnIweFZFTURBQT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.88/Weblore_0.5.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlpLL3QyUEE5ZHd0aEx4S05rZWdQWDV3ZFV5eVR2TjRFYzhiMHFVcDl3ZDRHazdjbVZ3NWFiT2dBbVJLTmk2eDhxMGJKQzRDWXlKcnlML2N2MVcxUEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0MjgyCWZpbGU6V2VibG9yZV8wLjUuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OQptSEhhVUV4U1dablZUaldwZkNJYjF6SFlsbWtEV2h1Y1d4RUpZbkpkMkRabzdXVm5lZHJUT3FRK2xtVHg5SFo1Q2RYejNaNDRXQnB6RXBqWENNQXNBdz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.89/Weblore_0.5.89_x64-setup.exe"
     }
   }
 }
