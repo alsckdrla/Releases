@@ -1,9 +1,9 @@
 {
-  "code": 110,
-  "version": "0.1.110",
-  "notes": "공룡파크, 유치원, 마을에서 도글이가 말해요: 새 녹음 41개를 넣었고, 발음이 어색하던 글자 50개(턍, 졀, 묠 등)를 다시 녹음한 것으로 바꿨어요",
-  "pub_date": "2026-12-28T03:34:54+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.110/DogleDogle_0.1.110_test.apk",
-  "sha256": "9316088468cf811847aa34800e4b8c277e1bb56044d1b7b5c8c3cbb8f18ad5ce",
-  "size": 217213632
+  "code": 111,
+  "version": "0.1.111",
+  "notes": "과수원이 생겼어요: 나무에서 자음과 모음을 따서 과일 이름을 만들어요. 평소에 119를 부르면 구조대원이 잔소리하고 가고, 호수 낚시의 물방울도 보여요",
+  "pub_date": "2026-12-28T04:35:01+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.111/DogleDogle_0.1.111_test.apk",
+  "sha256": "6533123ca6c5eae652e605968f8d70be55156323a60ee538143387e74fb5041e",
+  "size": 217409068
 }
