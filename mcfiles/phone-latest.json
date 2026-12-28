@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.3",
-    "notes":  "- 사진이나 폴더를 고르면 안으로 작아지고 둘레에 색 테가 생겨, 고른 것이 한눈에 보입니다. 체크 표시도 커졌습니다.\r\n- 폴더나 파일을 누르면 다음 화면으로 가기 전에 누른 칸이 짧게 반응합니다.",
-    "pub_date":  "2026-12-28T15:20:54Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.3/mcFiles-phone_0.4.3_arm64_v8a.apk",
-    "sha256":  "c27e0351870172ad3125adbe3b86d5dbfe17d5a38359303e703fc57be441e543",
-    "size":  38043994
+    "version":  "0.4.4",
+    "notes":  "- 사진이나 폴더를 누르면 아이콘이 연하게 반짝하고, 화면 크기로 커지면서 다음 화면으로 자연스럽게 넘어갑니다. 누를 때 생기던 테두리는 없앴습니다.\r\n- 커지는 속도는 설정의 \"아이콘이 움직이는 속도\"를 따르고, 끄면 바로 열립니다.",
+    "pub_date":  "2026-12-28T15:41:02Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.4/mcFiles-phone_0.4.4_arm64_v8a.apk",
+    "sha256":  "8bd3545e04f0e733cf9d112b3883ab7b91227067068fdadb3bb0ed3716e6ccb9",
+    "size":  38060378
 }
