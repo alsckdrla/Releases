@@ -1,8 +1,8 @@
 {
-  "version": "0.5.103",
-  "notes": "이야기 빈틈 찾기에 '관계'가 생겼어요: 까닭 없이 바뀐 관계, 중간이 비어 있는 사이, 함께 나오지만 관계를 안 쓴 사이를 찾아 바로 채워요.",
-  "pub_date": "2026-12-28T15:30:24.913Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.103/Weblore_0.5.103_android.apk",
-  "sha256": "e3753a8a8f9e7e221edc0d03bed85c962bef08b4bae0e9e0b9bf7636ed6990a4",
+  "version": "0.5.104",
+  "notes": "인물 관계도에 '이야기' 보기가 생겼어요: 한 인물의 사이가 시점마다 어떻게 달라졌는지 까닭이 된 사건과 함께 차례로 읽어요.",
+  "pub_date": "2026-12-28T15:51:13.487Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.104/Weblore_0.5.104_android.apk",
+  "sha256": "f1938a0f6094dac0681e9cc45b553c63e10b190e34166e4db1849df961df8183",
   "size": 27656712
 }

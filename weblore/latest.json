@@ -1,11 +1,11 @@
 {
-  "version": "0.5.103",
-  "notes": "이야기 빈틈 찾기에 '관계'가 생겼어요: 까닭 없이 바뀐 관계, 중간이 비어 있는 사이, 함께 나오지만 관계를 안 쓴 사이를 찾아 바로 채워요.",
-  "pub_date": "2026-12-28T15:30:24.913Z",
+  "version": "0.5.104",
+  "notes": "인물 관계도에 '이야기' 보기가 생겼어요: 한 인물의 사이가 시점마다 어떻게 달라졌는지 까닭이 된 사건과 함께 차례로 읽어요.",
+  "pub_date": "2026-12-28T15:51:13.487Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmRUZHpTUHE5b2lvbDNEam1zSUtwT3NPaCsvWkt2TUdzRmU1VVU0ekhiVnUrM2VnQkxPdkE1a1RVV20zTTlyZXp6ejlIbzIyT29lRGtHb3JremIvMEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcxNzc0CWZpbGU6V2VibG9yZV8wLjUuMTAzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTAzClpNd012d3d1OEg4UFVDSEhaK1BVc0RZTDFWMUFyZGp3cEdiQzVtaG9LdUxFaWc1M3AzUlNURHVMNXUyK0tUQ25MK0tOQWwyelhCTEwzaWRHMVNBU0J3PT0K",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.103/Weblore_0.5.103_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmU3cm9UZ0N3M2FkQTNJcll0NzRZdEVEVEU2dkdpZWQ4OCtmSDlZdlJkYnVOUzNqT3BQWU83WUhvUjAyTkY3cmJkaVo1K0kwTGZwV3N6STFMVEI2S2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDczMDIyCWZpbGU6V2VibG9yZV8wLjUuMTA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTA0Cjk0WTFXKzk2Y0thUjFGVWhUN1pidGNTd0xmazdyS2dubGV1MmxHckhCekZVOURsemRieksyRGhEMk1HWUUwdnJMalhxR0RGeVh3WVd2ckJjTUJ3TkN3PT0K",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.104/Weblore_0.5.104_x64-setup.exe"
     }
   }
 }
