@@ -1,8 +1,8 @@
 {
-    "version":  "0.21.0",
-    "notes":  "메뉴와 단축키, 도구 창을 파트별(그리기, 보정, 벡터, 만화, 애니메이션, 3D)로 정리하고 누른 자리에 뜨는 쿼드·원형·키보드 메뉴를 더했습니다. 윈도우에서는 우클릭과 펜 옆 버튼(그냥, Shift, Ctrl, Alt) 메뉴에 들어갈 기능과 크기를 직접 정하고, 모든 설정을 내보내고 불러올 수 있습니다. 그 밖에: 장면을 동영상(MP4)으로 저장, 3D 데생 인형, 3D 개체의 면을 밀고 당기거나 그려서 파기, 만화용 여러 페이지와 인쇄용 PDF, 노드 그룹과 되풀이하기, 지금 레이어를 따라 바뀌는 비트맵/벡터.",
-    "pub_date":  "2026-12-28T09:14:19Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.21.0/mcSketch_0.21.0_x64-setup.exe",
-    "sha256":  "40700f90c670776289f54bb52fbd9803d8a9918ab9574a002acf0409a9e0670f",
-    "size":  4749108
+    "version":  "0.22.0",
+    "notes":  "큰 그림이 빨라졌습니다. 저장과 PSD 저장, 열기, 레이어 합치기, 현재 화면 복사가 2~4배 빠르고, 큰 그림을 연 채 앱을 켜는 것도 빨라졌습니다. 노드 창에서는 노드를 잇는 선을 눌러 짧은 글을 붙일 수 있습니다.",
+    "pub_date":  "2026-12-28T10:42:22Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.22.0/mcSketch_0.22.0_x64-setup.exe",
+    "sha256":  "9141bfc21850cf762418070f838b81605f6bd76a1349ba7e931e4534d43530e3",
+    "size":  4759574
 }
