@@ -1,8 +1,8 @@
 {
-  "version": "0.5.102",
-  "notes": "관계가 바뀐 까닭: 관계마다 까닭이 된 사건 카드를 달고, 까닭 없이 바뀐 관계를 찾아요. 사건 카드에는 '이 사건으로 바뀐 관계'가 나와요.",
-  "pub_date": "2026-12-28T15:16:11.668Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.102/Weblore_0.5.102_android.apk",
-  "sha256": "3a86453b69b8bfbc98b0b4a0ab256b838b1ee8e510c2cf91c2cdbcebe3015060",
-  "size": 27652612
+  "version": "0.5.103",
+  "notes": "이야기 빈틈 찾기에 '관계'가 생겼어요: 까닭 없이 바뀐 관계, 중간이 비어 있는 사이, 함께 나오지만 관계를 안 쓴 사이를 찾아 바로 채워요.",
+  "pub_date": "2026-12-28T15:30:24.913Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.103/Weblore_0.5.103_android.apk",
+  "sha256": "e3753a8a8f9e7e221edc0d03bed85c962bef08b4bae0e9e0b9bf7636ed6990a4",
+  "size": 27656712
 }

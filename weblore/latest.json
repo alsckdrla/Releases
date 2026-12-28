@@ -1,11 +1,11 @@
 {
-  "version": "0.5.102",
-  "notes": "관계가 바뀐 까닭: 관계마다 까닭이 된 사건 카드를 달고, 까닭 없이 바뀐 관계를 찾아요. 사건 카드에는 '이 사건으로 바뀐 관계'가 나와요.",
-  "pub_date": "2026-12-28T15:16:11.668Z",
+  "version": "0.5.103",
+  "notes": "이야기 빈틈 찾기에 '관계'가 생겼어요: 까닭 없이 바뀐 관계, 중간이 비어 있는 사이, 함께 나오지만 관계를 안 쓴 사이를 찾아 바로 채워요.",
+  "pub_date": "2026-12-28T15:30:24.913Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlh5SCt1eDdVUVJzYis5RE0weUtZeUIvRWlJVXc1RFplSmFjN3MyMzdlUHMzUStFdXpnd1JlMlpTS25PdUZSWlNBaGhGK01jc0dpNGluYW1kdW1yeFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwOTE0CWZpbGU6V2VibG9yZV8wLjUuMTAyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTAyClJuN0liZUtEMjh5Tkp0VVovcy9Edm9HVUsxWmd1Qk9jNllDVzBiZWF3dm1CaytvSEtaVUF2cy9PVlVrSitiOEUrUy9BSk5RYlRxb1VNN2J2cFMySkRRPT0K",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.102/Weblore_0.5.102_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmRUZHpTUHE5b2lvbDNEam1zSUtwT3NPaCsvWkt2TUdzRmU1VVU0ekhiVnUrM2VnQkxPdkE1a1RVV20zTTlyZXp6ejlIbzIyT29lRGtHb3JremIvMEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcxNzc0CWZpbGU6V2VibG9yZV8wLjUuMTAzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTAzClpNd012d3d1OEg4UFVDSEhaK1BVc0RZTDFWMUFyZGp3cEdiQzVtaG9LdUxFaWc1M3AzUlNURHVMNXUyK0tUQ25MK0tOQWwyelhCTEwzaWRHMVNBU0J3PT0K",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.103/Weblore_0.5.103_x64-setup.exe"
     }
   }
 }
