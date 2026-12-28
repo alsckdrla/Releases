@@ -1,11 +1,11 @@
 {
-  "version": "0.5.94",
-  "notes": "지도의 선 위에 쓴 글도 찾기(F3 · Ctrl+K)에 나와요. 고르면 그 선이 있는 지도로 가서 보여 줘요. 접힌 그룹 안의 선이면 그룹을 펼쳐요.",
-  "pub_date": "2026-12-28T10:31:03.994Z",
+  "version": "0.5.95",
+  "notes": "선 모아보기: 지도의 선을 한 표로 모아 봐요 (지도 왼쪽 위 도구 → 선 모아보기). 종류로 거르고, 정렬하고, 글과 종류를 바로 고치고, 지도의 그 선으로 갈 수 있어요.",
+  "pub_date": "2026-12-28T11:17:23.402Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdldWMkExRkU3aXcxM3JESTZkaXJPWmMxb1NsTUZwakdvSHJhYWZROHZlanFzbmpRcGhZTnF3TnhOR0dPRXJ6RG9aNVlrcWEwU1lVaFpRMHBuOTJFR3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUzODQ0CWZpbGU6V2VibG9yZV8wLjUuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NApwL05HcUovN0d3bWJsemllaEFMdU12b0dtbWdTdW1lSm9TcG9xNHB0N1pBWElreUVPRk5KQnJvUG5DYmduVzNXVXh0NjJMblZKQ2NkTEI1MjNiMWdCQT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.94/Weblore_0.5.94_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlUwdytvMjBBa3AxY2czeHcvNjFjY2FGSmRhcU52Mkk3WHNUd1E4bjc3NVdmZzJDS1RMTmdHMk9iRFpqajJFSHRoSWxUaWtVOFFqbDJqYU1ncHl1MFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2NjA4CWZpbGU6V2VibG9yZV8wLjUuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NQo4RWVpa3RJZkJTZ1JteFNKc2Rad2JRbmtBOU5UMVFtL05GS1pZSS9uQkd3Y2xZQmNPRlcrSzIrV3M5OGhFVUV5VnIwaEtvT2NDTE1CVEoyc2pJY01CUT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.95/Weblore_0.5.95_x64-setup.exe"
     }
   }
 }
