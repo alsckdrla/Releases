@@ -1,11 +1,11 @@
 {
-  "version": "0.5.87",
-  "notes": "지도 왼쪽 위 '카드 넣기' 옆에 '모든 그룹 접기 · 펼치기' 단추가 생겼어요. 그룹 안의 그룹은 바깥 상자 하나에 함께 접히고, 바깥부터 차례로 펼쳐 볼 수 있어요. 창이 좁을 때 도구 막대의 단추가 잘려 보이지 않던 것도 고쳤어요.",
-  "pub_date": "2026-12-28T04:20:34.294Z",
+  "version": "0.5.88",
+  "notes": "접힌 그룹 상자들을 '상자 모으기' 한 번으로 보던 곳 가까이에 모으고, 같은 단추로 다시 제자리로 돌릴 수 있어요. '이대로 두기'를 누르면 모은 자리를 기억해요 (안의 카드 자리는 그대로). 접힌 상자가 미니맵과 멀리서 본 지도에도 나와요.",
+  "pub_date": "2026-12-28T04:38:26.719Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlliMlFYbUkzSm1ZYlA1cmxUazBmTWl1cHQrVFE5aXlucUNFak0yZXJZNVRTbWpiWUFDcVdQd2w5QTgzdWd1b2MwaVg0WGZqcWMrWm41TU1pMVdpMVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMxNTg2CWZpbGU6V2VibG9yZV8wLjUuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NwpFTjBtTm9OTmpJeUV4NGM5eUsyL2NIeTVRUm1GUFpIbnFlTDdNTE9QZ3lOdk15anBsdHlhVUkvTlh3OE1PU0lkeE9nNnZCZVVUV3ZqT0gxcjk1S3NEdz09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.87/Weblore_0.5.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlZZaHNjZGJQYkVudmtLVlJLNVg2eTBDaCtMSjMxWTF4NkhMZGF2MjNpYXE3YzdWR1RocHZNZFJJSitMUThueEJBdjRIUUVyK1J4czFBcnhPUDZFUGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyNjYwCWZpbGU6V2VibG9yZV8wLjUuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OApjREY4WWhMNTE3Sk51ZWlRdk9tcUVCcEY3T2ZlbWloa09WMklTOTVrb21IR3pWR1Q2aWt3YzhIK2pURmllRGdxUGlxcjlKZ3I4VVJ3YnIweFZFTURBQT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.88/Weblore_0.5.88_x64-setup.exe"
     }
   }
 }

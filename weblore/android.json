@@ -1,8 +1,8 @@
 {
-  "version": "0.5.87",
-  "notes": "지도 왼쪽 위 '카드 넣기' 옆에 '모든 그룹 접기 · 펼치기' 단추가 생겼어요. 그룹 안의 그룹은 바깥 상자 하나에 함께 접히고, 바깥부터 차례로 펼쳐 볼 수 있어요. 창이 좁을 때 도구 막대의 단추가 잘려 보이지 않던 것도 고쳤어요.",
-  "pub_date": "2026-12-28T04:20:34.294Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.87/Weblore_0.5.87_android.apk",
-  "sha256": "b89a4b79d1c6b2613764d4c43b139bbf5d48446ecf2760a6769d063369a43e4b",
-  "size": 27603460
+  "version": "0.5.88",
+  "notes": "접힌 그룹 상자들을 '상자 모으기' 한 번으로 보던 곳 가까이에 모으고, 같은 단추로 다시 제자리로 돌릴 수 있어요. '이대로 두기'를 누르면 모은 자리를 기억해요 (안의 카드 자리는 그대로). 접힌 상자가 미니맵과 멀리서 본 지도에도 나와요.",
+  "pub_date": "2026-12-28T04:38:26.719Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.88/Weblore_0.5.88_android.apk",
+  "sha256": "0790134af5b6f50032c0f32c7e8b4106e4126e004e22dea4d07a3c5c702d4c0a",
+  "size": 27603456
 }
