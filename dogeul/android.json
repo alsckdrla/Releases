@@ -1,9 +1,9 @@
 {
-  "code": 114,
-  "version": "0.1.114",
-  "notes": "소풍 가는 날에 바다 낚시도 가요: 별을 따라 호수의 배를 타고 나가 게, 문어, 오징어, 고래, 상어의 이름을 찾아요",
-  "pub_date": "2026-12-28T08:41:31+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.114/DogleDogle_0.1.114_test.apk",
-  "sha256": "8668832eae8986a5bcbd538345528e6f79c38762392231fd93b152e5e05e6da2",
-  "size": 218082076
+  "code": 115,
+  "version": "0.1.115",
+  "notes": "보석 대신 스티커 북이 생겼어요: 미션으로 받은 스티커를 고른 자리에 붙이면 도글이가 낱말을 읽어요. 동물·바다·우주·생일잔치 12장씩이에요. 달력은 달마다 배경이 달라요(그림은 모두 임시). 소풍 날 \"다음은 바다로 가자!\"도 도글이 목소리로 말해요",
+  "pub_date": "2026-12-28T09:18:31+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.115/DogleDogle_0.1.115_test.apk",
+  "sha256": "c6c85980420b4fbf4cf3294dc99257f87e157a1421088d3583a95e9b18b24def",
+  "size": 223379498
 }
