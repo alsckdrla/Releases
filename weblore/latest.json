@@ -1,11 +1,11 @@
 {
-  "version": "0.5.96",
-  "notes": "선으로 이야기 살피기: 선 없는 카드 보기 · 이어진 흐름 보기(앞뒤로 이어진 카드만 또렷하게) · 편집 패널의 이어진 선 칸 · 선 모아보기에서 여러 선 한꺼번에 고치기와 엑셀 저장",
-  "pub_date": "2026-12-28T11:38:37.605Z",
+  "version": "0.5.97",
+  "notes": "흐름을 읽고 글로 옮기기: 이어진 카드를 차례대로 읽는 창 · 읽던 차례 그대로 글쓰기로 보내기 · 점검 창의 빈틈 탭(원인 없는 사건 · 결과 없는 사건 · 빙빙 도는 인과)",
+  "pub_date": "2026-12-28T12:10:51.170Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlRJbjA2TVhPQmFxTTNNQ1YrQVVwR1RiNHRLSkNRK3dyVVVUWFVlb3lBY1lyT0h0TndRZzdCcmltVDZudlBsVjM0V2FJWjR5YkZOTjhkOFE0cHF0ekFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU3ODgxCWZpbGU6V2VibG9yZV8wLjUuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NgpZelgxQk9YQzhVbjNLM1VrU1NnbVBoK0gxSlNKZUlzdVEwcytZOENCZHh1czYzeHJtQTBKZTloeEJCazVEMEVIL3Z2OHdhOGpaRmFvU3BGSzZMeU9DUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.96/Weblore_0.5.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlMxckxvcWJqRExkMnFtVVFxWXYyMzBTajNnZzNKd0t2eTFnbDRDako4RzE5QWNWU1NPdXRvbU9udHBKdkkzM1piSTBZTmc5eXdGbEZQYzhQVTFNbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU5ODI1CWZpbGU6V2VibG9yZV8wLjUuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NwpnekY4OVR6UjZJSTM1Y0Jud0N3NVlsVzdTTFgvdlJUUWUvdkNqaXRiQlZDc2pLS3FhaFQzTW9sL25rZWsyVVlTTFozWjY2aFk5ay9aa1pBQ243bTlEdz09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.97/Weblore_0.5.97_x64-setup.exe"
     }
   }
 }

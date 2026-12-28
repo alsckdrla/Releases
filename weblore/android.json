@@ -1,8 +1,8 @@
 {
-  "version": "0.5.96",
-  "notes": "선으로 이야기 살피기: 선 없는 카드 보기 · 이어진 흐름 보기(앞뒤로 이어진 카드만 또렷하게) · 편집 패널의 이어진 선 칸 · 선 모아보기에서 여러 선 한꺼번에 고치기와 엑셀 저장",
-  "pub_date": "2026-12-28T11:38:37.605Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.96/Weblore_0.5.96_android.apk",
-  "sha256": "03b148aa077f0e049ba6d1ccbbcbafd6f328082fb6b1bd1511d151d57d32276a",
-  "size": 27628036
+  "version": "0.5.97",
+  "notes": "흐름을 읽고 글로 옮기기: 이어진 카드를 차례대로 읽는 창 · 읽던 차례 그대로 글쓰기로 보내기 · 점검 창의 빈틈 탭(원인 없는 사건 · 결과 없는 사건 · 빙빙 도는 인과)",
+  "pub_date": "2026-12-28T12:10:51.170Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.97/Weblore_0.5.97_android.apk",
+  "sha256": "5bd5aabd4a27169925fd3b10096864e8c71b8f7f1fdf4f33a687e2dcc110a467",
+  "size": 27636228
 }
