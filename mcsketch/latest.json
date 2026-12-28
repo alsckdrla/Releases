@@ -1,8 +1,8 @@
 {
-    "version":  "0.23.0",
-    "notes":  "정렬과 배열이 생겼습니다. 레이어, 벡터 도형, 3D 개체를 나란히 맞추거나 간격을 같게 하고, 줄·격자·원형으로 복사할 수 있습니다. 복사해서 옮긴 다음 Ctrl+D를 누르면 같은 간격으로 이어서 복사합니다. 벡터 도형과 3D 개체도 Ctrl+C, Ctrl+V가 됩니다. 선택 해제의 단축키는 Ctrl+Shift+D로 바뀌었습니다.",
-    "pub_date":  "2026-12-28T11:56:29Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.23.0/mcSketch_0.23.0_x64-setup.exe",
-    "sha256":  "18588217c7518e3ace6e4a0aa8df4644078a68637251268bbce35f86100d15cd",
-    "size":  4791692
+    "version":  "0.24.0",
+    "notes":  "테마 고르기(설정 \u003e 테마: 밝게, 어둡게, 시스템 따라가기), 쿼드·원형 메뉴를 밝게, 도구 창을 더 좁게, 레이어 창의 칸 그림을 가는 선으로",
+    "pub_date":  "2026-12-28T14:10:18Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.24.0/mcSketch_0.24.0_x64-setup.exe",
+    "sha256":  "3a2b517610fc8f5969bd871dd04030b0c7831e344a07eb8fdc61bc7be4ac6baa",
+    "size":  4802218
 }
