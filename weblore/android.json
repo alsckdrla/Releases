@@ -1,8 +1,8 @@
 {
-  "version": "0.5.90",
-  "notes": "카드를 고르고 L 을 누르면 선이 마우스를 따라다니고, 누른 카드에 이어져요 (L 을 한 번 더 = 왼쪽 점에서 나와 상대 카드 오른쪽으로, Esc = 취소). 그룹 편집 중 모두 고르기(Ctrl + A)가 그룹 바깥 카드까지 골라 함께 지워질 수 있던 것을 고쳤어요.",
-  "pub_date": "2026-12-28T06:40:42.510Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.90/Weblore_0.5.90_android.apk",
-  "sha256": "4c2d59e4e8959b6db0a33c404f5335a3f823cb9cae699795731cbb27217cf31d",
-  "size": 27603460
+  "version": "0.5.91",
+  "notes": "PC: 카드 지도 오른쪽 클릭 메뉴가 누른 자리 둘레 네 칸(보기 · 모양 · 정리 · 고치기)으로 바뀌었어요. Q 를 누르면 자주 쓰는 여덟 가지가 둥글게 떠요. 메뉴를 화살표와 Enter 로도 골라요. 예전 모양은 설정 → 화면 · 테마 → 한 줄 목록. 휴대폰: 길게 누르면 메뉴가 아래에서 올라오고, 마우스 · 키보드가 있어야 하는 것은 뺐어요.",
+  "pub_date": "2026-12-28T07:06:00.656Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.91/Weblore_0.5.91_android.apk",
+  "sha256": "6e54b22091fbc76f8c1d3e2f34ff8b7b9d0a81d643441e5a80f0db57f1847160",
+  "size": 27611652
 }
