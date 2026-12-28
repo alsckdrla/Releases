@@ -1,8 +1,8 @@
 {
-  "version": "0.5.85",
-  "notes": "노드 지도뿐 아니라 할 일 · 보드 · 달력 · 타임라인 · 표 · 글쓰기 · 왼쪽 목록 · 찾기에서도 책 모양 단추(내용보기)로 내용을 큰 창에서 볼 수 있어요. 달력 칸 · 타임라인 · 왼쪽 목록은 마우스를 올리면 나오고, 휴대폰의 좁은 칸은 길게 누르면 메뉴에 있어요.",
-  "pub_date": "2026-12-27T02:51:14.287Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.85/Weblore_0.5.85_android.apk",
-  "sha256": "4a75eedde724832d34eab405f61417eb82ab4e31526b467369226ff31c966b29",
+  "version": "0.5.86",
+  "notes": "접힌 그룹을 누르면 저절로 펼쳐지지 않고 고르기만 해요. 펼치기는 상자 오른쪽의 펼치기 단추(﹀)로, 접기는 그룹 제목표 오른쪽의 접기 단추(︿)로 해요. 두 번 누르기(펼치고 그룹 편집)와 끌기(그룹째 옮기기)는 그대로예요.",
+  "pub_date": "2026-12-28T03:22:10.594Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.86/Weblore_0.5.86_android.apk",
+  "sha256": "3c8f3ba07500588b9a889234f7fcc822c61675e63e5f28cf4891fa3827087224",
   "size": 27599364
 }
