@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.7",
-    "notes":  "- 워드·한글 문서를 열고 30초 넘게 그대로 두었다가 글자를 길게 누르면 앱이 꺼지던 것을 고쳤습니다.",
-    "pub_date":  "2026-12-28T03:00:52Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.7/mcFiles-phone_0.3.7_arm64_v8a.apk",
-    "sha256":  "11cf1d78cba4dbe918b800123d42a7e1e570dc86183f3d8420ba4487b68ae19e",
-    "size":  37740890
+    "version":  "0.3.9",
+    "notes":  "- 새로 들어온 사진과 영상, 파일에 N이 표시됩니다. 갤러리에서는 앨범에도 보이고, 열어 보거나 하루가 지나면 사라집니다. 설정에서 끌 수 있습니다.\r\n- 파일의 ⋮ 메뉴가 아래에서 올라오는 짧은 메뉴가 되었습니다.\r\n- 즐겨찾기도 꾹 눌러 여러 개를 고르고, 한 번에 다른 탭으로 옮기거나 뺍니다.\r\n- 태그 화면에서 고른 파일도 복사, 이동, 공유, 삭제할 수 있습니다.\r\n- 작업판을 PC에서 보던 모습대로 볼 수 있습니다(폴더, 그룹 색, 연결선, 글과 그림, 배경). PC도 0.3.9로 업데이트해야 합니다.\r\n- 설정 → 기타에 \"손가락으로 하는 일\"을 넣었습니다.",
+    "pub_date":  "2026-12-28T09:09:10Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.9/mcFiles-phone_0.3.9_arm64_v8a.apk",
+    "sha256":  "f4de03d2ede60af9c452c9ee47473fd56c3e2d469ae7e4e4eca7c9d68614e0bd",
+    "size":  37863770
 }
