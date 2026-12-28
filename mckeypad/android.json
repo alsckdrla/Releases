@@ -1,9 +1,9 @@
 {
-  "code": 72,
-  "version": "0.1.72",
-  "notes": "클립보드 목록 아래에 ? . 지우기 띄어쓰기 입력키 한 줄. 밀기와 꾹 누르기도 키판과 같음. 목록에서 건드린 줄의 글자가 왼쪽에 붙던 문제 고침.",
-  "pub_date": "2026-12-25T02:57:16+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.72/mcKeypad_0.1.72.apk",
-  "sha256": "9a2b8059c3b73721a6e6c7ba81b781616a6bb20c5969f4f6c2911e565710a85d",
-  "size": 2056562
+  "code": 73,
+  "version": "0.1.73",
+  "notes": "자음 키를 왼쪽이나 오른쪽으로 밀면 앞 글자의 받침이 되지 않고 다음 글자로 시작 (곡 다음 ㄱ을 밀면 곡ㄱ). 미는 길이는 앱 화면 입력 탭에서 조절.",
+  "pub_date": "2026-12-28T06:52:06+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mckeypad-v0.1.73/mcKeypad_0.1.73.apk",
+  "sha256": "9427674a4dcef03359d95f5fe2342345cd184d0db793fe6eff99e1bca15a6a86",
+  "size": 2061438
 }
