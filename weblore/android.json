@@ -1,8 +1,8 @@
 {
-  "version": "0.5.101",
-  "notes": "관계 변화표: 두 사람 사이가 1부 · 2부 · 3부마다 어떻게 바뀌는지 한눈에. 빈 칸에 바로 쓰기, 빠뜨린 관계 찾기, 엑셀로 저장.",
-  "pub_date": "2026-12-28T14:41:56.030Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.101/Weblore_0.5.101_android.apk",
-  "sha256": "b2a0b0606d8ad7cdc5dd52cf3ebd5cd1de3e0df5ba73e47b9eeee885320636e2",
+  "version": "0.5.102",
+  "notes": "관계가 바뀐 까닭: 관계마다 까닭이 된 사건 카드를 달고, 까닭 없이 바뀐 관계를 찾아요. 사건 카드에는 '이 사건으로 바뀐 관계'가 나와요.",
+  "pub_date": "2026-12-28T15:16:11.668Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.102/Weblore_0.5.102_android.apk",
+  "sha256": "3a86453b69b8bfbc98b0b4a0ab256b838b1ee8e510c2cf91c2cdbcebe3015060",
   "size": 27652612
 }
