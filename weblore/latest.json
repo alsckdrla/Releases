@@ -1,11 +1,11 @@
 {
-  "version": "0.5.99",
-  "notes": "인물 관계도에서 바로 관계를 잇고 고칠 수 있어요: 인물 옆 ＋ 를 끌어 다른 인물에 놓거나 '관계 잇기'(L)를 누르고 상대를 누르기, 선의 글을 눌러 글 · 종류 · 방향 고치기와 지우기. 선이 없는 인물도 편집 패널에서 관계도를 열 수 있어요.",
-  "pub_date": "2026-12-28T14:10:19.482Z",
+  "version": "0.5.100",
+  "notes": "인물 관계도에서 이야기 시점(1부 · 2부 · 3부)마다 달라지는 관계를 볼 수 있어요. 시점 나누기, 관계마다 언제부터 · 언제까지, '3부부터 달라져요'로 바뀌는 관계 쓰기.",
+  "pub_date": "2026-12-28T14:24:11.830Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlRQekRuSjBRbG9nUDE1cThHZ2YxR3NFb3JrUWNjc3N1UlJacnc0K056L1gyYlI0NGdMWjl3NHVKSHdKMUcvKytlRFZRM2xZUEhqcVdDYStzeDJGQmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY2OTU3CWZpbGU6V2VibG9yZV8wLjUuOTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45OQpDZjFYUHlsOXBSeVU0dlovNEFtVXZFeVBKak4vU1ZVRjJ4WGViVnh5OFY2QXNSM1AzZm9tcG1DcmxBVTdQdHdHWVFTUG8wWUFPdDhOb2xFUm04dlNBUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.99/Weblore_0.5.99_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmYxMlZnaVBpK2RHS25EL0FYdDVDTEdYRmcyb0dzR25UaDZuVGZRTk52NnppREhubjRSKzBmN0JMSVArZjNkNXdYdzRMUEJmR3pYSEduRkdJUnk2SmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3ODEzCWZpbGU6V2VibG9yZV8wLjUuMTAwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTAwCkNzUC84MWdKSTVRTlhkUzZjR2E1dGNmWExwSzUrSUsveVFUSUUxdm9aazA4OGtwU0orYWpUaTNYUjZOSzJEelJ4MFhKd0dVbzBUcWs4ZmMxZTNqNkN3PT0K",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.100/Weblore_0.5.100_x64-setup.exe"
     }
   }
 }

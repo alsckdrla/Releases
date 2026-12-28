@@ -1,8 +1,8 @@
 {
-  "version": "0.5.99",
-  "notes": "인물 관계도에서 바로 관계를 잇고 고칠 수 있어요: 인물 옆 ＋ 를 끌어 다른 인물에 놓거나 '관계 잇기'(L)를 누르고 상대를 누르기, 선의 글을 눌러 글 · 종류 · 방향 고치기와 지우기. 선이 없는 인물도 편집 패널에서 관계도를 열 수 있어요.",
-  "pub_date": "2026-12-28T14:10:19.482Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.99/Weblore_0.5.99_android.apk",
-  "sha256": "ae5be689befede4a91a9f2d3cc3d8846e8ce8beb6f9f429a6a11c0cc52872143",
+  "version": "0.5.100",
+  "notes": "인물 관계도에서 이야기 시점(1부 · 2부 · 3부)마다 달라지는 관계를 볼 수 있어요. 시점 나누기, 관계마다 언제부터 · 언제까지, '3부부터 달라져요'로 바뀌는 관계 쓰기.",
+  "pub_date": "2026-12-28T14:24:11.830Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.100/Weblore_0.5.100_android.apk",
+  "sha256": "847d3ba0f761766f061a69ce648fa21075493d908e7fde9b78ecb21b920318f1",
   "size": 27648516
 }
