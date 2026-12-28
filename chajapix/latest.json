@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.2",
-    "notes":  "- 원격 접속이나 클립보드 관리 프로그램과 함께 쓸 때 복사·잘라내기가 되지 않거나 창이 몇 초 멈출 수 있던 문제를 고쳤습니다.\r\n- 복사하지 못했으면 \"복사했습니다\"가 아니라 복사하지 못했다고 알립니다.",
-    "pub_date":  "2026-12-28T14:46:50Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.4.2/mcFiles_0.4.2_x64-setup.exe",
-    "sha256":  "f1d97bb693f9d310beda54498a1e47d97725be05c1b55da26dbddc4fcc694251",
-    "size":  17067987
+    "version":  "0.4.3",
+    "notes":  "- 작업판 배경에 \"투명: Windows 배경화면\"이 생겼습니다. 바탕 화면의 아이콘과 다른 창은 빼고 배경화면만 비치며, Wallpaper Engine처럼 움직이는 배경화면도 보입니다.\r\n- 탭을 끌면 크롬처럼 창째 커서를 따라옵니다. 다른 mcFiles 창의 탭 줄에 가져가면 바로 그 창의 탭이 되고, Esc를 누르면 처음대로 돌아갑니다.\r\n- 탭이 하나뿐인 창은 탭을 끌면 창이 움직입니다.\r\n- 작업판 목록과 즐겨찾기의 카드가 어느 크기부터 커지지 않고 그림이 잘리던 것을 고쳤습니다.\r\n- 그룹 안에서 새 작업판을 만들 때 그룹 나누기의 기본값이 \"자유 배치\"입니다.",
+    "pub_date":  "2026-12-28T16:47:49Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.4.3/mcFiles_0.4.3_x64-setup.exe",
+    "sha256":  "c708fdc229d464fea0da775723645ed4643264024b6dc73db9cc8845a856ece2",
+    "size":  17079217
 }
