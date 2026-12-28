@@ -1,8 +1,8 @@
 {
-  "version": "0.5.89",
-  "notes": "왼쪽 위 작품 메뉴를 기능별로 묶어 정리했어요 (최근 작품 · 작품 열기 · 문서와 카드 가져오기 · 저장과 백업 · 설정과 도움말 · 이 작품). 화면이 낮으면 메뉴 안에서 굴러가요. 휴대폰에서 왼쪽 메뉴를 연 채 가로로 돌리면 화면이 깨지던 것을 고쳤어요.",
-  "pub_date": "2026-12-28T05:05:17.182Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.89/Weblore_0.5.89_android.apk",
-  "sha256": "84f6f250ea162be4a3193241a882306529a64a2e15d68313be03eb958e555867",
-  "size": 27603468
+  "version": "0.5.90",
+  "notes": "카드를 고르고 L 을 누르면 선이 마우스를 따라다니고, 누른 카드에 이어져요 (L 을 한 번 더 = 왼쪽 점에서 나와 상대 카드 오른쪽으로, Esc = 취소). 그룹 편집 중 모두 고르기(Ctrl + A)가 그룹 바깥 카드까지 골라 함께 지워질 수 있던 것을 고쳤어요.",
+  "pub_date": "2026-12-28T06:40:42.510Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.90/Weblore_0.5.90_android.apk",
+  "sha256": "4c2d59e4e8959b6db0a33c404f5335a3f823cb9cae699795731cbb27217cf31d",
+  "size": 27603460
 }
