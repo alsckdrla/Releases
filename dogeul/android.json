@@ -1,9 +1,9 @@
 {
-  "code": 109,
-  "version": "0.1.109",
-  "notes": "새 음악 8곡: 기본 스타일에 시작, 자유 놀이, 배움, 놀이, 축하 곡이 늘었어요. 우주 판에서 자유 놀이를 하면 우주 음악이 나와요",
-  "pub_date": "2026-12-27T12:01:04+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.109/DogleDogle_0.1.109_test.apk",
-  "sha256": "725fec280772f9bce8279b17a791c2bb59be407d4689daed3ad447fe83119dde",
-  "size": 216728544
+  "code": 110,
+  "version": "0.1.110",
+  "notes": "공룡파크, 유치원, 마을에서 도글이가 말해요: 새 녹음 41개를 넣었고, 발음이 어색하던 글자 50개(턍, 졀, 묠 등)를 다시 녹음한 것으로 바꿨어요",
+  "pub_date": "2026-12-28T03:34:54+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.110/DogleDogle_0.1.110_test.apk",
+  "sha256": "9316088468cf811847aa34800e4b8c277e1bb56044d1b7b5c8c3cbb8f18ad5ce",
+  "size": 217213632
 }
