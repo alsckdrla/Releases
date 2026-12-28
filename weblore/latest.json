@@ -1,11 +1,11 @@
 {
-  "version": "0.5.95",
-  "notes": "선 모아보기: 지도의 선을 한 표로 모아 봐요 (지도 왼쪽 위 도구 → 선 모아보기). 종류로 거르고, 정렬하고, 글과 종류를 바로 고치고, 지도의 그 선으로 갈 수 있어요.",
-  "pub_date": "2026-12-28T11:17:23.402Z",
+  "version": "0.5.96",
+  "notes": "선으로 이야기 살피기: 선 없는 카드 보기 · 이어진 흐름 보기(앞뒤로 이어진 카드만 또렷하게) · 편집 패널의 이어진 선 칸 · 선 모아보기에서 여러 선 한꺼번에 고치기와 엑셀 저장",
+  "pub_date": "2026-12-28T11:38:37.605Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlUwdytvMjBBa3AxY2czeHcvNjFjY2FGSmRhcU52Mkk3WHNUd1E4bjc3NVdmZzJDS1RMTmdHMk9iRFpqajJFSHRoSWxUaWtVOFFqbDJqYU1ncHl1MFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2NjA4CWZpbGU6V2VibG9yZV8wLjUuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NQo4RWVpa3RJZkJTZ1JteFNKc2Rad2JRbmtBOU5UMVFtL05GS1pZSS9uQkd3Y2xZQmNPRlcrSzIrV3M5OGhFVUV5VnIwaEtvT2NDTE1CVEoyc2pJY01CUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.95/Weblore_0.5.95_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlRJbjA2TVhPQmFxTTNNQ1YrQVVwR1RiNHRLSkNRK3dyVVVUWFVlb3lBY1lyT0h0TndRZzdCcmltVDZudlBsVjM0V2FJWjR5YkZOTjhkOFE0cHF0ekFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU3ODgxCWZpbGU6V2VibG9yZV8wLjUuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NgpZelgxQk9YQzhVbjNLM1VrU1NnbVBoK0gxSlNKZUlzdVEwcytZOENCZHh1czYzeHJtQTBKZTloeEJCazVEMEVIL3Z2OHdhOGpaRmFvU3BGSzZMeU9DUT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.96/Weblore_0.5.96_x64-setup.exe"
     }
   }
 }
