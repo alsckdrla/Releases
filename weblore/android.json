@@ -1,8 +1,8 @@
 {
-  "version": "0.5.92",
-  "notes": "PC: 오른쪽 클릭 메뉴를 직접 꾸밀 수 있어요. 설정 → 오른쪽 클릭 메뉴에서 그냥 · Shift · Ctrl · Alt + 오른쪽 클릭마다 네 칸에 원하는 기능을 넣고 끌어서 옮겨요. 기능은 묶음별로 나오는 창에서 이름이나 초성으로 찾아요. 설정 → 내보내기 · 불러오기에서 메뉴 · 단축키 · 테마 · 내가 만든 틀을 파일 하나로 저장해 다른 컴퓨터로 옮길 수 있어요.",
-  "pub_date": "2026-12-28T08:25:39.311Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.92/Weblore_0.5.92_android.apk",
-  "sha256": "cabcc85a7c8c568172be21c065354e03a233fb9987d029c145a52cff772493b7",
-  "size": 27619844
+  "version": "0.5.93",
+  "notes": "카드가 많은 작품에서 지도 확대와 보드가 훨씬 빨라졌어요. 선 위에 글을 쓰거나 붙여넣을 수 있어요 (선 더블클릭 · 두 번 누르기, 선을 고르고 Ctrl+V). PC: Q 둥근 메뉴의 여덟 자리를 설정에서 직접 정할 수 있어요.",
+  "pub_date": "2026-12-28T10:07:25.320Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.93/Weblore_0.5.93_android.apk",
+  "sha256": "12f0d076ec0a0faeefbe2630e637c3f3530113078ee67c14901df54959808be0",
+  "size": 27623944
 }

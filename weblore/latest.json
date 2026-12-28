@@ -1,11 +1,11 @@
 {
-  "version": "0.5.92",
-  "notes": "PC: 오른쪽 클릭 메뉴를 직접 꾸밀 수 있어요. 설정 → 오른쪽 클릭 메뉴에서 그냥 · Shift · Ctrl · Alt + 오른쪽 클릭마다 네 칸에 원하는 기능을 넣고 끌어서 옮겨요. 기능은 묶음별로 나오는 창에서 이름이나 초성으로 찾아요. 설정 → 내보내기 · 불러오기에서 메뉴 · 단축키 · 테마 · 내가 만든 틀을 파일 하나로 저장해 다른 컴퓨터로 옮길 수 있어요.",
-  "pub_date": "2026-12-28T08:25:39.311Z",
+  "version": "0.5.93",
+  "notes": "카드가 많은 작품에서 지도 확대와 보드가 훨씬 빨라졌어요. 선 위에 글을 쓰거나 붙여넣을 수 있어요 (선 더블클릭 · 두 번 누르기, 선을 고르고 Ctrl+V). PC: Q 둥근 메뉴의 여덟 자리를 설정에서 직접 정할 수 있어요.",
+  "pub_date": "2026-12-28T10:07:25.320Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdllTSklQVGwraXJVQjUwRS9RYi92YVAvRmxQSU5Ua3NYR2hlZWdLdUlqWjYrbTZIdGZYK1JraVJxdmJpSGlSY01xQ3NrL2NneWF2U0J5OGpEK3Vjd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ2MzAxCWZpbGU6V2VibG9yZV8wLjUuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MgpUU0ZIdVEwOElSNHNuWC80UDFRU29pSFZlVjFhdzJ6SWNmSmlSTHNrM3YzTzl5V2pTRnpON0JsSWdScXduT1lDc29CWVNpcGVrOFBpbjlHQ2tFK3RCQT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.92/Weblore_0.5.92_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmRmODlZc2VaWGpFWE94d0kyODg3Q1h0a2xnVHVCWm9rZ2NQcjBwR0diT2JqSEViek5lc01FSmJ0SFNXUTFCUHU2SXF2clhBUm54YWRYRjlKdXNEeUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyMzkwCWZpbGU6V2VibG9yZV8wLjUuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MwoyR2pLUm5DK0ZKaWlGU05rRHUzU0pGMlE3aWhZVDN3Qy8rMXI3STJFNzUzV2VSY2tHb0RteS9KY3hSMWZucnlQS1JIUkNZOGtDVTNFM2EzUDlnSU1CUT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.93/Weblore_0.5.93_x64-setup.exe"
     }
   }
 }
