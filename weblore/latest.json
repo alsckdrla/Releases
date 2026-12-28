@@ -1,11 +1,11 @@
 {
-  "version": "0.5.91",
-  "notes": "PC: 카드 지도 오른쪽 클릭 메뉴가 누른 자리 둘레 네 칸(보기 · 모양 · 정리 · 고치기)으로 바뀌었어요. Q 를 누르면 자주 쓰는 여덟 가지가 둥글게 떠요. 메뉴를 화살표와 Enter 로도 골라요. 예전 모양은 설정 → 화면 · 테마 → 한 줄 목록. 휴대폰: 길게 누르면 메뉴가 아래에서 올라오고, 마우스 · 키보드가 있어야 하는 것은 뺐어요.",
-  "pub_date": "2026-12-28T07:06:00.656Z",
+  "version": "0.5.92",
+  "notes": "PC: 오른쪽 클릭 메뉴를 직접 꾸밀 수 있어요. 설정 → 오른쪽 클릭 메뉴에서 그냥 · Shift · Ctrl · Alt + 오른쪽 클릭마다 네 칸에 원하는 기능을 넣고 끌어서 옮겨요. 기능은 묶음별로 나오는 창에서 이름이나 초성으로 찾아요. 설정 → 내보내기 · 불러오기에서 메뉴 · 단축키 · 테마 · 내가 만든 틀을 파일 하나로 저장해 다른 컴퓨터로 옮길 수 있어요.",
+  "pub_date": "2026-12-28T08:25:39.311Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdlI3U3o1ZDBhOTRiNXl5bHVUZVZON1FXRzNWR2xDcmhhU1dZdWZtNE9iS0R6UTBaYkdlb05HaVNxZUh1T2FWYitubkZVNDVRSHJSZGJ3WW5yUDlvREFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQxNTI4CWZpbGU6V2VibG9yZV8wLjUuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MQpXdjNkbzJDMW5lUzFGdE5UN0x0ZFVBM0hndzU3eTN1RitYVmtWZXpJay9qcXpNOWNsa25hOWU4dFUyb29DcmxOSEZkeStHTHdTYWd2TGRqaGMvUHFCUT09Cg==",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.91/Weblore_0.5.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdllTSklQVGwraXJVQjUwRS9RYi92YVAvRmxQSU5Ua3NYR2hlZWdLdUlqWjYrbTZIdGZYK1JraVJxdmJpSGlSY01xQ3NrL2NneWF2U0J5OGpEK3Vjd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ2MzAxCWZpbGU6V2VibG9yZV8wLjUuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MgpUU0ZIdVEwOElSNHNuWC80UDFRU29pSFZlVjFhdzJ6SWNmSmlSTHNrM3YzTzl5V2pTRnpON0JsSWdScXduT1lDc29CWVNpcGVrOFBpbjlHQ2tFK3RCQT09Cg==",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.92/Weblore_0.5.92_x64-setup.exe"
     }
   }
 }
