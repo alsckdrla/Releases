@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.6",
-    "notes":  "- \"모아보기\"의 이름을 \"작업판\"으로 바꿨습니다. PC에서 정한 순서대로 보이고, 그룹에 든 작업판은 옆에 그룹 이름이 나옵니다.\r\n- 그룹 없이 만든 PC의 작업판도 보입니다. PC도 0.3.6으로 올려 주세요.",
-    "pub_date":  "2026-12-28T02:43:48Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.6/mcFiles-phone_0.3.6_arm64_v8a.apk",
-    "sha256":  "339eaad8a97e2568260c1673cc4e4f4035b6ff84b369cb15bcc62c3004bb8e64",
-    "size":  37736794
+    "version":  "0.3.7",
+    "notes":  "- 워드·한글 문서를 열고 30초 넘게 그대로 두었다가 글자를 길게 누르면 앱이 꺼지던 것을 고쳤습니다.",
+    "pub_date":  "2026-12-28T03:00:52Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.3.7/mcFiles-phone_0.3.7_arm64_v8a.apk",
+    "sha256":  "11cf1d78cba4dbe918b800123d42a7e1e570dc86183f3d8420ba4487b68ae19e",
+    "size":  37740890
 }
