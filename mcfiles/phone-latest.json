@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.4",
-    "notes":  "- 사진이나 폴더를 누르면 아이콘이 연하게 반짝하고, 화면 크기로 커지면서 다음 화면으로 자연스럽게 넘어갑니다. 누를 때 생기던 테두리는 없앴습니다.\r\n- 커지는 속도는 설정의 \"아이콘이 움직이는 속도\"를 따르고, 끄면 바로 열립니다.",
-    "pub_date":  "2026-12-28T15:41:02Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.4/mcFiles-phone_0.4.4_arm64_v8a.apk",
-    "sha256":  "8bd3545e04f0e733cf9d112b3883ab7b91227067068fdadb3bb0ed3716e6ccb9",
-    "size":  38060378
+    "version":  "0.4.5",
+    "notes":  "- 폴더와 앨범, 문서 등을 누르면 그 자리에서 살짝만 커졌다가 다음 화면으로 넘어갑니다. 사진과 영상은 전처럼 화면 크기로 커지며 열립니다.",
+    "pub_date":  "2026-12-28T15:51:51Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.5/mcFiles-phone_0.4.5_arm64_v8a.apk",
+    "sha256":  "39942b6c476b38e1c7f8298491abd70dfb13545aeca093b61e572dfa27e02636",
+    "size":  38056282
 }
