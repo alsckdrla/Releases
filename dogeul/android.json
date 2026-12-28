@@ -1,9 +1,9 @@
 {
-  "code": 112,
-  "version": "0.1.112",
-  "notes": "바다 낚시, 동물 친구들의 집, 돌부리, 달리기 길이 생겼어요. 마을 간판의 떨어진 글자를 찾아 붙이고, 나뭇잎 더미에 뛰어들고, 물수제비도 떠요. 가만히 두면 도글이가 낮잠을 자고, 부모 메뉴 기록에 오늘 카드가 생겼어요",
-  "pub_date": "2026-12-28T07:47:39+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.112/DogleDogle_0.1.112_test.apk",
-  "sha256": "bb5f065e1efee73d2ffe79922ae68d4889dedc307443b3589d291ce183546669",
-  "size": 217811108
+  "code": 113,
+  "version": "0.1.113",
+  "notes": "산책 마을의 새 목소리 17개를 넣었어요: 구조대원과 물에 빠진 아이가 이제 제 목소리로 말해요. 과수원, 바다, 달리기 길, 간판, 낮잠에서 도글이도 말해요",
+  "pub_date": "2026-12-28T08:06:01+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.113/DogleDogle_0.1.113_test.apk",
+  "sha256": "b4fa56239df992a8cfb6e5e721d517aa8360fb82fa96de66107ebf7b297c1814",
+  "size": 218076856
 }
