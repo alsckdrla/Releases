@@ -1,9 +1,9 @@
 {
-  "code": 120,
-  "version": "0.1.120",
-  "notes": "효과음 38가지가 진짜 소리로 바뀌었어요(크기도 고르게 맞췄어요). 도글이가 자기 목소리로 히히, 오, 하암, 야호 해요. 소방차 사이렌, 빗소리, 공룡 울음도 새로 나요. 산책 마을에서 도글이들이 좁은 곳에서 서로 밀치며 떨지 않아요",
-  "pub_date": "2026-12-29T10:55:54+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.120/DogleDogle_0.1.120_test.apk",
-  "sha256": "6a70575cf1265045d65bb0fdd8b6ed065c68f35904caf0f1e986bbb0447b57be",
-  "size": 225327910
+  "code": 121,
+  "version": "0.1.121",
+  "notes": "배경 음악이 화면이 바뀌어도 한 곡을 끝까지 들려주고, 1초 쉬었다가 다음 곡이 나와요. 유치원 가는 길에서 맞는 길을 찾으면 도글이가 그 길로 달려가요. 산책 마을 시소를 도글이와 함께 타고, 도글이들이 번갈아 타기도 해요",
+  "pub_date": "2026-12-29T13:02:40+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.121/DogleDogle_0.1.121_test.apk",
+  "sha256": "42878fb6760abc7befc202aaa3bd2a4bef35997e7bbf884976132fb05ee1c71c",
+  "size": 225347366
 }
