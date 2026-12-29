@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.6",
-    "notes":  "- 폴더·앨범·문서를 누르면 아이콘이 살짝 커졌다가 돌아오는 동안 다음 화면을 뒤에서 준비하고, 다 되면 한 번에 바뀝니다. 화면이 조금씩 채워지는 모습이 보이지 않습니다.",
-    "pub_date":  "2026-12-28T16:50:14Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.6/mcFiles-phone_0.4.6_arm64_v8a.apk",
-    "sha256":  "bb9b95f4d83d66208f336214aefd1e26efbba0feb724cf9820cbe428a047cd96",
-    "size":  38064474
+    "version":  "0.4.7",
+    "notes":  "- 작업판 페이지: 작업판 위쪽 가운데의 점을 누르면 저장해 둔 위치들의 미리보기 줄이 나옵니다. 누르면 그 위치로 가고, +로 지금 보는 곳을 추가하고, 꾹 눌러 끌면 순서가 바뀝니다. PC와 동기화됩니다(PC 0.4.4부터).",
+    "pub_date":  "2026-12-29T03:18:01Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.7/mcFiles-phone_0.4.7_arm64_v8a.apk",
+    "sha256":  "739bedbb2cd432127ae2e36138377f2527f7b5e3c74e89923bb7df56b63877b1",
+    "size":  38113626
 }
