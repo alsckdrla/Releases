@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.8",
-    "notes":  "- 문서, 음악처럼 미리보기가 없는 파일의 아이콘 옆에 그 파일을 여는 프로그램의 아이콘이 작게 보입니다. mcFiles가 직접 여는 파일(사진 등)과 연결된 프로그램이 없는 파일에는 붙지 않습니다.\r\n- \"보기\" 단추의 \"연결 프로그램 표시\"로 끄고 켤 수 있습니다.",
-    "pub_date":  "2026-12-29T08:57:32Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.4.8/mcFiles_0.4.8_x64-setup.exe",
-    "sha256":  "9c18ce7f2c3bb744f6b5b6de0fd3ab07c5a955e406e64f67a05e6e25773aea70",
-    "size":  17239599
+    "version":  "0.4.9",
+    "notes":  "- 파일 아이콘의 연결 프로그램 표시가 가장 작은 칸 크기에서도 보입니다.\r\n- 작업판을 배경화면으로 쓸 때, \"항상 아래로\"를 켠 창이 작업판 뒤로 숨지 않고 작업판 바로 위에 놓입니다.",
+    "pub_date":  "2026-12-29T09:58:34Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.4.9/mcFiles_0.4.9_x64-setup.exe",
+    "sha256":  "3658facb6a4d8cfa8602858b278e2df4f03cefec292e0ae4830109cdb6e6473e",
+    "size":  17241308
 }
