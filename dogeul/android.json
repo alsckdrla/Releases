@@ -1,9 +1,9 @@
 {
-  "code": 118,
-  "version": "0.1.118",
-  "notes": "산책 마을 공원에 \"벤치 낙엽 쓸기\" 놀이가 생겼어요. 손가락으로 낙엽을 쓸면 이름이 나오고, 그 동물을 벤치에 앉혀요(심부름 날에는 별로도 가요). 산책 마을이 더 빨리 열려요. 화면을 껐다 켜면 게임이 아니라 잠금화면이 나와요",
-  "pub_date": "2026-12-29T03:27:05+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.118/DogleDogle_0.1.118_test.apk",
-  "sha256": "f8f8d05cf427720a305487eed4fc52c924939a87c991fa68d5105058591dc5c1",
-  "size": 223515194
+  "code": 119,
+  "version": "0.1.119",
+  "notes": "도글이가 \"토끼집!\", \"여우집!\"처럼 동물 집 이름을 제대로 불러요. 벤치 낙엽 쓸기에서 \"에취!\" 재채기 소리가 나요. 돌부리에 걸려 앉아 있는 도글이가 아이와 겹쳐 서지 않아요",
+  "pub_date": "2026-12-29T04:28:33+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.119/DogleDogle_0.1.119_test.apk",
+  "sha256": "1c4f77d572044e3d46b90aa068c9ec4a07d4cf0cebab3efc299019e8d0345ec0",
+  "size": 223555658
 }
