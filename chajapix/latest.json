@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.0",
-    "notes":  "- 폴더와 작업판의 빈 곳을 오른쪽 클릭하면 나오는 네 칸 메뉴에 \"이 창을 항상 위로\"와 \"이 창을 항상 아래로\"가 들어갔습니다.\r\n- 작업판에 배경 영상을 쓸 때 드물게 앱이 멈추던 문제를 고쳤습니다.",
-    "pub_date":  "2026-12-29T10:41:53Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.0/mcFiles_0.5.0_x64-setup.exe",
-    "sha256":  "c6ee89783bc450c0a2b1352e7a2591d70dc564da99fd3cc26e2a2f2501d95424",
-    "size":  17240877
+    "version":  "0.5.1",
+    "notes":  "- 사진을 보는 화면에서 F2를 누르면 바로 이름을 바꿀 수 있습니다. 확장자를 뺀 이름이 모두 선택된 채로 열립니다.\r\n- 이름을 바꿔도 사진 창을 닫을 때까지는 순서가 그대로라, 다음 사진으로 넘기며 이어서 바꿀 수 있습니다.",
+    "pub_date":  "2026-12-29T11:34:38Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.1/mcFiles_0.5.1_x64-setup.exe",
+    "sha256":  "1e1aa68c08657ade77aabaafa08b5423632249df3148c2e8951b4d1897bf875a",
+    "size":  17248650
 }
