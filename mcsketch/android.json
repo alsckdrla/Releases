@@ -1,9 +1,9 @@
 {
-    "version":  "0.25.0",
-    "code":  25000,
-    "notes":  "메뉴 가운데에 되돌리기, 마지막 기능, 다시 실행 버튼. 레이어를 켜고 끄는 눈 모양. 윈도우 앱이 닫을 때의 창 크기와 자리를 기억합니다.",
-    "pub_date":  "2026-12-29T02:50:35Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.25.0/mcSketch_0.25.0.apk",
-    "sha256":  "454a4787dc7c02d4fe8479da821afe444c0631bd274abfa14e3e3da3005d8930",
-    "size":  14626477
+    "version":  "0.26.0",
+    "code":  26000,
+    "notes":  "그림을 탭으로 여러 개 열고 화면을 나눠 볼 수 있습니다(안드로이드는 태블릿에서 두 칸). 윈도우는 파일을 다시 열면 마지막에 보던 자리 그대로 열립니다. 안드로이드는 두 손가락으로 두드리면 되돌리기, 세 손가락은 다시 실행입니다.",
+    "pub_date":  "2026-12-29T05:33:26Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.26.0/mcSketch_0.26.0.apk",
+    "sha256":  "152d9b82ca05f383e6f47bd96285b313c24d9139f943b8b6bfae1acc81178e5b",
+    "size":  14757549
 }
