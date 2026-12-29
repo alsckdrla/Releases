@@ -1,8 +1,8 @@
 {
-    "version":  "0.24.1",
-    "notes":  "안드로이드: 위쪽 버튼을 아이콘으로 바꿨습니다. 안내 문구가 캔버스 아래에 반투명하게 나오고 더 빨리 사라집니다. 버튼을 누르면 파랗게 바뀌고 살짝 작아져서 누른 것이 바로 보입니다.",
-    "pub_date":  "2026-12-28T15:46:29Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.24.1/mcSketch_0.24.1_x64-setup.exe",
-    "sha256":  "5f0bf3ee521c1bd132d1fde3a9afdd17f7db2458cc650cc390427183c0581604",
-    "size":  4802659
+    "version":  "0.25.0",
+    "notes":  "메뉴 가운데에 되돌리기, 마지막 기능, 다시 실행 버튼. 레이어를 켜고 끄는 눈 모양. 윈도우 앱이 닫을 때의 창 크기와 자리를 기억합니다.",
+    "pub_date":  "2026-12-29T02:50:35Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.25.0/mcSketch_0.25.0_x64-setup.exe",
+    "sha256":  "291416af4aefc2f3bd70a5d9d4b729a3632bc52cf178387a54bc0bce035542b3",
+    "size":  4806971
 }
