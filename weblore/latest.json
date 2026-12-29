@@ -1,11 +1,11 @@
 {
-  "version": "0.5.105",
-  "notes": "인물 관계도에 '사건' 보기가 생겼어요: 사건 카드를 1부 · 2부 · 3부 칸에 나눠 담아요. 시점 이름을 바꿔도 담은 사건이 그대로 이어져요.",
-  "pub_date": "2026-12-28T16:19:20.673Z",
+  "version": "0.5.106",
+  "notes": "관계의 빈틈에서 사건과 때가 어긋난 관계를 찾아 줘요: 관계가 바뀌는 시점과 까닭이 된 사건의 시점이 안 맞으면 그 자리에서 맞춰요.",
+  "pub_date": "2026-12-29T01:44:35.753Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmI1T1pPYTVvL1YzNGNpRU5oV2YvdXhYZmlDUWRrUFhLbi9sTUlsL1R3WElid2M4dzR4NkhEeTB1Y2J4Qlk4RGJ4VitpK2NzaDJWb3dZbGcxY2VEVlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc0NzI2CWZpbGU6V2VibG9yZV8wLjUuMTA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTA1Cmd2VDVzKzFNQlNDZG1TSjU0RVh4cXp1QlEwWUVGdjZUeENQRTlCRnRod1M5Ukd6WXM4S2MrQ3ptTSt1cTdtY3RYa25BR0luUFhFanhzM3NwTU16OUJ3PT0K",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.105/Weblore_0.5.105_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmJKYkNEQndXTEsyS2xrUnJock8rNzViMlowMmtBT2dqeUVuOFZYWE02Q1NrMndiYyttVDhmd1RmQkVSRjFsT3JtU044YjZRZ1lwN2RkSVNQZmFaMHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4NjIzCWZpbGU6V2VibG9yZV8wLjUuMTA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTA2Ckx4R3h5bUZMUkdGUURuekgwR1c0cVpSa2NtVHlLOUlXZmhad1NkRlg3NUNpR3JZWFdwYTAxK1pGMTMzVFBuWjludEtPcEVVMldWVnhYVmxvWTZhaEFnPT0K",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.106/Weblore_0.5.106_x64-setup.exe"
     }
   }
 }
