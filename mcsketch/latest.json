@@ -1,8 +1,8 @@
 {
-    "version":  "0.26.0",
-    "notes":  "그림을 탭으로 여러 개 열고 화면을 나눠 볼 수 있습니다(안드로이드는 태블릿에서 두 칸). 윈도우는 파일을 다시 열면 마지막에 보던 자리 그대로 열립니다. 안드로이드는 두 손가락으로 두드리면 되돌리기, 세 손가락은 다시 실행입니다.",
-    "pub_date":  "2026-12-29T05:33:26Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.26.0/mcSketch_0.26.0_x64-setup.exe",
-    "sha256":  "947956260b802a5a3adc64831731b830f9f2b1d5206f8e3d6c214c0cf887e4ad",
-    "size":  4851299
+    "version":  "0.27.0",
+    "notes":  "안드로이드 컴팩트 화면: 휴대폰에서는 버튼 열 개만 보이고 나머지는 누르면 펼쳐지는 묶음 안에 있습니다(펜, 색, 굵기, 도구, 메뉴). 묶음 위쪽의 막대를 끌면 화면에 계속 띄워 둘 수 있고 X로 없앱니다. 설정 \u003e 화면 구성에서 일반과 컴팩트를 고를 수 있고, 처음에는 휴대폰은 컴팩트, 태블릿은 일반입니다. 윈도우는 달라진 기능이 없습니다.",
+    "pub_date":  "2026-12-29T11:02:40Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.27.0/mcSketch_0.27.0_x64-setup.exe",
+    "sha256":  "e3ac8149794e76a2d9c02795b0bece776e6010b677784def13d3232355777443",
+    "size":  4851513
 }
