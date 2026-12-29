@@ -1,9 +1,9 @@
 {
-  "code": 119,
-  "version": "0.1.119",
-  "notes": "도글이가 \"토끼집!\", \"여우집!\"처럼 동물 집 이름을 제대로 불러요. 벤치 낙엽 쓸기에서 \"에취!\" 재채기 소리가 나요. 돌부리에 걸려 앉아 있는 도글이가 아이와 겹쳐 서지 않아요",
-  "pub_date": "2026-12-29T04:28:33+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.119/DogleDogle_0.1.119_test.apk",
-  "sha256": "1c4f77d572044e3d46b90aa068c9ec4a07d4cf0cebab3efc299019e8d0345ec0",
-  "size": 223555658
+  "code": 120,
+  "version": "0.1.120",
+  "notes": "효과음 38가지가 진짜 소리로 바뀌었어요(크기도 고르게 맞췄어요). 도글이가 자기 목소리로 히히, 오, 하암, 야호 해요. 소방차 사이렌, 빗소리, 공룡 울음도 새로 나요. 산책 마을에서 도글이들이 좁은 곳에서 서로 밀치며 떨지 않아요",
+  "pub_date": "2026-12-29T10:55:54+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.120/DogleDogle_0.1.120_test.apk",
+  "sha256": "6a70575cf1265045d65bb0fdd8b6ed065c68f35904caf0f1e986bbb0447b57be",
+  "size": 225327910
 }
