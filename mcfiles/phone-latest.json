@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.7",
-    "notes":  "- 작업판 페이지: 작업판 위쪽 가운데의 점을 누르면 저장해 둔 위치들의 미리보기 줄이 나옵니다. 누르면 그 위치로 가고, +로 지금 보는 곳을 추가하고, 꾹 눌러 끌면 순서가 바뀝니다. PC와 동기화됩니다(PC 0.4.4부터).",
-    "pub_date":  "2026-12-29T03:18:01Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.7/mcFiles-phone_0.4.7_arm64_v8a.apk",
-    "sha256":  "739bedbb2cd432127ae2e36138377f2527f7b5e3c74e89923bb7df56b63877b1",
-    "size":  38113626
+    "version":  "0.4.8",
+    "notes":  "- 작업판을 홈 화면에 아이콘으로 놓을 수 있습니다. 작업판 ⋮ → \"홈 화면에 추가…\"를 누르고, 그 아이콘을 누르면 작업판이 전체 화면으로 열립니다.\r\n- 작업판 ⋮ → \"전체 화면\"으로 작업판만 볼 수 있습니다. 빈 곳을 누르면 위 줄이 나타나고 다시 누르면 사라집니다.",
+    "pub_date":  "2026-12-29T07:01:10Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.4.8/mcFiles-phone_0.4.8_arm64_v8a.apk",
+    "sha256":  "be3bb8732926fd7653e3957ca9dc71f2eed7b8c5967b043248dac063fe3f95b4",
+    "size":  38138202
 }
