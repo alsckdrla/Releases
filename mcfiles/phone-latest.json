@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.3",
-    "notes":  "- 파일 전송이 끝나면 \"12개 중 10개 성공, 2개 실패\"처럼 결과를 알리고, 전송 화면이 닫혀 보던 폴더나 갤러리로 돌아갑니다. 전송을 멈췄거나 하나도 보내지 못했을 때는 전송 화면이 남아 다시 시도할 수 있습니다.\r\n- 보내려던 파일이 없어졌을 때 전송이 99%에서 끝나지 않던 것을 고쳤습니다.\r\n- 다른 기기의 파일을 받을 때 화면이 잠시 멈추던 것을 고쳤습니다.\r\n- 설정 → 보기에서 PDF 첫 페이지 미리 보기를 따로 켤 수 있습니다(처음에는 꺼져 있습니다).",
-    "pub_date":  "2026-12-29T13:32:30Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.3/mcFiles-phone_0.5.3_arm64_v8a.apk",
-    "sha256":  "3b052ad9e573fdc90c4e20dbe818a53580014fe5166bd47dbf9d1429927cb0a9",
-    "size":  38142298
+    "version":  "0.5.4",
+    "notes":  "- 색인하지 않는 NAS의 갤러리는 \"폴더\"만 보입니다. 탐색기처럼 들어가는 대로 바로 보이고, \"사진\"·\"앨범\"은 색인을 켠 NAS에만 있습니다.\n- 갤러리에서 NAS 폴더를 볼 때 찾기 칸 옆의 \"하위 폴더\"를 켜면 아래 폴더를 그때그때 읽으며 찾습니다.",
+    "pub_date":  "2026-12-29T15:22:17Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.4/mcFiles-phone_0.5.4_arm64_v8a.apk",
+    "sha256":  "dca3934145bb887c5f866f34651d8202d8945dd34f50ff97e97b0b5dd9db412f",
+    "size":  38146394
 }
