@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.1",
-    "notes":  "- 사진을 보는 화면에서 F2를 누르면 바로 이름을 바꿀 수 있습니다. 확장자를 뺀 이름이 모두 선택된 채로 열립니다.\r\n- 이름을 바꿔도 사진 창을 닫을 때까지는 순서가 그대로라, 다음 사진으로 넘기며 이어서 바꿀 수 있습니다.",
-    "pub_date":  "2026-12-29T11:34:38Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.1/mcFiles_0.5.1_x64-setup.exe",
-    "sha256":  "1e1aa68c08657ade77aabaafa08b5423632249df3148c2e8951b4d1897bf875a",
-    "size":  17248650
+    "version":  "0.5.2",
+    "notes":  "- 사진을 보는 화면에서 F2로 여는 이름 변경 창이 화면 아래쪽이 아니라 가운데에 열립니다.",
+    "pub_date":  "2026-12-29T12:37:30Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.2/mcFiles_0.5.2_x64-setup.exe",
+    "sha256":  "362d6e6d20a538492d766043a1a24ad666f5c3cbad12c11b5dbef73ac95df096",
+    "size":  17248315
 }
