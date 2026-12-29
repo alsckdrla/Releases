@@ -1,11 +1,11 @@
 {
-  "version": "0.5.106",
-  "notes": "관계의 빈틈에서 사건과 때가 어긋난 관계를 찾아 줘요: 관계가 바뀌는 시점과 까닭이 된 사건의 시점이 안 맞으면 그 자리에서 맞춰요.",
-  "pub_date": "2026-12-29T01:44:35.753Z",
+  "version": "0.5.107",
+  "notes": "관계 기능이 작품에 맞는 이름을 써요 (수업 = 학생 관계도, 플래너 = 사람 관계도, 아이디어 = 주제 관계도). 관계도에 넣을 카드 종류를 고를 수 있어요. 큰 작품에서 관계도와 글 쓰기가 더 가벼워졌어요.",
+  "pub_date": "2026-12-29T03:01:49.975Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmJKYkNEQndXTEsyS2xrUnJock8rNzViMlowMmtBT2dqeUVuOFZYWE02Q1NrMndiYyttVDhmd1RmQkVSRjFsT3JtU044YjZRZ1lwN2RkSVNQZmFaMHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4NjIzCWZpbGU6V2VibG9yZV8wLjUuMTA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTA2Ckx4R3h5bUZMUkdGUURuekgwR1c0cVpSa2NtVHlLOUlXZmhad1NkRlg3NUNpR3JZWFdwYTAxK1pGMTMzVFBuWjludEtPcEVVMldWVnhYVmxvWTZhaEFnPT0K",
-      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.106/Weblore_0.5.106_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTIrR0pGZjRBdmUvYWpsWjJXZzNCSGtTVU9rS2l1aVVZcnFFOGViWDd4K3U0RythNjFNQ0ZaYmtvQis4ZkdVT0FpQktpOEoxTVdhbEpvak1GeDNPd0gwWHQvQURNOUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzMjQwCWZpbGU6V2VibG9yZV8wLjUuMTA3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTA3Cm5rV0xwcjQ5VEZqZnYrSDU2T0hFMkZ3Z1p2NVRiNENCYXorSTRwMUtieE9ZNTJiOXUxOTRBeGJraVJHN1FDNjRudDFXMmZmMXZoYjFFbldWdy9tRUFBPT0K",
+      "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.107/Weblore_0.5.107_x64-setup.exe"
     }
   }
 }

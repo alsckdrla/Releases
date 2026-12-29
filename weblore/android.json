@@ -1,8 +1,8 @@
 {
-  "version": "0.5.106",
-  "notes": "관계의 빈틈에서 사건과 때가 어긋난 관계를 찾아 줘요: 관계가 바뀌는 시점과 까닭이 된 사건의 시점이 안 맞으면 그 자리에서 맞춰요.",
-  "pub_date": "2026-12-29T01:44:35.753Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.106/Weblore_0.5.106_android.apk",
-  "sha256": "8a34f49bfcef684381e94006c92de5c50eb1324f830af917a346b97f51f9ba9c",
-  "size": 27660808
+  "version": "0.5.107",
+  "notes": "관계 기능이 작품에 맞는 이름을 써요 (수업 = 학생 관계도, 플래너 = 사람 관계도, 아이디어 = 주제 관계도). 관계도에 넣을 카드 종류를 고를 수 있어요. 큰 작품에서 관계도와 글 쓰기가 더 가벼워졌어요.",
+  "pub_date": "2026-12-29T03:01:49.975Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/weblore-v0.5.107/Weblore_0.5.107_android.apk",
+  "sha256": "0fbd90b3dc4e4b31f4635d81feabf07eddc616cde0ad404951adc9d8d02ffaf9",
+  "size": 27664900
 }
