@@ -1,8 +1,8 @@
 {
-  "version": "2.1.16",
-  "notes": "점검 취소를 누르면 즉시 멈춤 (못 한 프로젝트는 \"점검 안 함\"으로 표시)",
-  "pub_date": "2026-12-22T14:28:15Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.16/GitSyncCheck_2.1.16.exe",
-  "sha256": "1a00b8ca2ea3e79860bfb916eddd9de0d8cd1868bed263cbfe3064c100d3acd1",
-  "size": 175104
+    "version":  "2.1.17",
+    "notes":  "고른 폴더 점검 버튼 — 프로젝트 폴더 목록에서 고른 폴더만 점검",
+    "pub_date":  "2026-12-29T10:17:49Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/gitsynccheck-v2.1.17/GitSyncCheck_2.1.17.exe",
+    "sha256":  "78e5e29e762c040b088beab9a0ce8a149e5c6d245c9832ba39ee5a6fa2f6a6d8",
+    "size":  175616
 }
