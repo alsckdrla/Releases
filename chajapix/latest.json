@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.2",
-    "notes":  "- 사진을 보는 화면에서 F2로 여는 이름 변경 창이 화면 아래쪽이 아니라 가운데에 열립니다.",
-    "pub_date":  "2026-12-29T12:37:30Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.2/mcFiles_0.5.2_x64-setup.exe",
-    "sha256":  "362d6e6d20a538492d766043a1a24ad666f5c3cbad12c11b5dbef73ac95df096",
-    "size":  17248315
+    "version":  "0.5.3",
+    "notes":  "- 파일 전송이 끝나면 \"12개 중 10개 성공, 2개 실패\"처럼 결과를 알리고, 전송 화면이 닫혀 보던 폴더나 갤러리로 돌아갑니다. 전송을 멈췄거나 하나도 보내지 못했을 때는 전송 화면이 남아 다시 시도할 수 있습니다.\r\n- 찾기 칸에 글자를 넣고 Tab을 누르면 \"하위 폴더\"가 켜지고, 한 번 더 누르면 꺼집니다.\r\n- 찾은 파일의 쿼드 메뉴에 \"파일이 있는 폴더로 이동\"이 생겼습니다. 뒤로 가면 찾던 상태로 돌아옵니다.\r\n- PDF 파일에 첫 페이지가 미리 보입니다. 설정 → 보기의 \"PDF 첫 페이지 미리 보기 표시\"에서 끌 수 있습니다.",
+    "pub_date":  "2026-12-29T13:28:54Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.5.3/mcFiles_0.5.3_x64-setup.exe",
+    "sha256":  "bff57254098dfcc5787939a4c766a9a43b81698a67a3be70f034506c07fb6adc",
+    "size":  17256498
 }
