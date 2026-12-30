@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.6",
-    "notes":  "- 파일 탭과 갤러리 탭에 목록 보기가 생겼습니다. \"보기\"에서 썸네일과 목록을 고르며, 탭마다 따로 기억합니다. 목록에는 이름과 함께 날짜와 크기가 보입니다.",
-    "pub_date":  "2026-12-30T03:15:38Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.6/mcFiles-phone_0.5.6_arm64_v8a.apk",
-    "sha256":  "8d77de5ec036d715c4f4f9445c5845fd6210774c2e6630288713401b6d96aaf2",
-    "size":  38154586
+    "version":  "0.5.7",
+    "notes":  "- 이름을 바꿀 때 확장자는 따로 보이고 고쳐지지 않습니다. \"확장자 수정\"을 체크하면 고칠 수 있습니다.\n- 찾기 칸에 입력하면 하위 폴더까지 찾는 것이 기본이 됐습니다. 옆의 \"하위 폴더\" 단추로 끌 수 있고, 글자를 지우면 전의 상태로 돌아갑니다. 태그 화면에도 단추가 생겼습니다.\n- 사진과 영상의 큰 화면에서 아래 막대가 나올 때 왼쪽 위에 파일 이름이 보입니다.\n- 삭제한 뒤 잠시 뜨는 \"되돌리기\" 아래에 \"완전 삭제\" 단추가 생겼습니다. 누르면 휴지통에 남기지 않고 지웁니다.",
+    "pub_date":  "2026-12-30T04:40:19Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.7/mcFiles-phone_0.5.7_arm64_v8a.apk",
+    "sha256":  "3ebf54165a0989320fc4d0ca2554209440eace59199d9aaba3823c08bf24d640",
+    "size":  38170970
 }
