@@ -1,9 +1,9 @@
 {
-  "code": 124,
-  "version": "0.1.124",
-  "notes": "산책 마을과 놀이가 더 빨리 열리고 걸을 때 덜 멈칫해요. 도글이들이 같은 모양을 한 번만 만들어 같이 쓰고, 흩날리는 잎과 별이 매 장면 버리던 메모리를 없앴어요",
-  "pub_date": "2026-12-30T03:22:10+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.124/DogleDogle_0.1.124_test.apk",
-  "sha256": "aedb210273d90b88499009f7a9ab4ddf192f915c580c44147c4efbbe7e631313",
-  "size": 232340205
+  "code": 125,
+  "version": "0.1.125",
+  "notes": "새 놀이마다 도글이 목소리가 나와요. 구조대원 목소리가 더 또렷해지고, 털실·돌·꿀단지·달걀·그네·시소에서 진짜 소리가 나요. 산책하기 단추의 나무와 잔디가 초록색이 됐어요",
+  "pub_date": "2026-12-30T07:08:58+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.125/DogleDogle_0.1.125_test.apk",
+  "sha256": "9fff28b15281486ed35e57f77106974f201115c9d93fd6c4c1821d4c6eade8b5",
+  "size": 232955393
 }
