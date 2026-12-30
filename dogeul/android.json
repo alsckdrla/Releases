@@ -1,9 +1,9 @@
 {
-  "code": 122,
-  "version": "0.1.122",
-  "notes": "놀이터 놀이가 갈 때마다 바뀌어요: 미끄럼틀에서 글자가 쿵 만나 합쳐지고, 시소로 낱말의 글자 수를 재고, 모래 속 보물을 찾아 손가락으로 이름을 써요. 미끄럼틀을 도글이와 함께 타고, 끝낸 곳 별은 파란색, 작은 별이 다음 갈 길을 알려 줘요. 배우기·놀기·낙서하기에도 산책하기 버튼이 생겼고, 배경 음악 32곡이 끝까지 나와요",
-  "pub_date": "2026-12-29T16:02:25+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.122/DogleDogle_0.1.122_test.apk",
-  "sha256": "1a74e54278c019a789f08f91690e516ec01a9f411d815d9a1fa2bdd57adbddbb",
-  "size": 232001281
+  "code": 123,
+  "version": "0.1.123",
+  "notes": "여섯 동물 집에 모두 놀이가 생겼어요: 토끼집 당근 뽑기, 여우집 변신한 여우 찾기, 고양이집 털실 굴리기, 강아지집 땅파기, 곰집 꿀단지 정리, 병아리집 달걀 짝 맞추기. 놀이터에서는 때를 맞춰 눌러 낙엽을 잡고, 그네를 밀고, 시소를 타요. 놀이를 마치면 그 집 앞에 기념품이 하나씩 늘어요",
+  "pub_date": "2026-12-30T02:43:16+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.123/DogleDogle_0.1.123_test.apk",
+  "sha256": "6122842176eda3f2c485807728c7f97a1426c770d02ab68e5deac854e1e038b7",
+  "size": 232336321
 }
