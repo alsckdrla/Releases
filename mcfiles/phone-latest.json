@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.4",
-    "notes":  "- 색인하지 않는 NAS의 갤러리는 \"폴더\"만 보입니다. 탐색기처럼 들어가는 대로 바로 보이고, \"사진\"·\"앨범\"은 색인을 켠 NAS에만 있습니다.\n- 갤러리에서 NAS 폴더를 볼 때 찾기 칸 옆의 \"하위 폴더\"를 켜면 아래 폴더를 그때그때 읽으며 찾습니다.",
-    "pub_date":  "2026-12-29T15:22:17Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.4/mcFiles-phone_0.5.4_arm64_v8a.apk",
-    "sha256":  "dca3934145bb887c5f866f34651d8202d8945dd34f50ff97e97b0b5dd9db412f",
-    "size":  38146394
+    "version":  "0.5.6",
+    "notes":  "- 파일 탭과 갤러리 탭에 목록 보기가 생겼습니다. \"보기\"에서 썸네일과 목록을 고르며, 탭마다 따로 기억합니다. 목록에는 이름과 함께 날짜와 크기가 보입니다.",
+    "pub_date":  "2026-12-30T03:15:38Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.6/mcFiles-phone_0.5.6_arm64_v8a.apk",
+    "sha256":  "8d77de5ec036d715c4f4f9445c5845fd6210774c2e6630288713401b6d96aaf2",
+    "size":  38154586
 }
