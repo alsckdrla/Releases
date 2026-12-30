@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.7",
-    "notes":  "- 이름을 바꿀 때 확장자는 따로 보이고 고쳐지지 않습니다. \"확장자 수정\"을 체크하면 고칠 수 있습니다.\n- 찾기 칸에 입력하면 하위 폴더까지 찾는 것이 기본이 됐습니다. 옆의 \"하위 폴더\" 단추로 끌 수 있고, 글자를 지우면 전의 상태로 돌아갑니다. 태그 화면에도 단추가 생겼습니다.\n- 사진과 영상의 큰 화면에서 아래 막대가 나올 때 왼쪽 위에 파일 이름이 보입니다.\n- 삭제한 뒤 잠시 뜨는 \"되돌리기\" 아래에 \"완전 삭제\" 단추가 생겼습니다. 누르면 휴지통에 남기지 않고 지웁니다.",
-    "pub_date":  "2026-12-30T04:40:19Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.7/mcFiles-phone_0.5.7_arm64_v8a.apk",
-    "sha256":  "3ebf54165a0989320fc4d0ca2554209440eace59199d9aaba3823c08bf24d640",
-    "size":  38170970
+    "version":  "0.5.8",
+    "notes":  "- 복사한 파일을 붙여넣으면 붙여넣기 줄과 선택이 바로 사라집니다.\r\n- 휴지통에서 모두 선택하고 풀 수 있습니다.\r\n- 휴지통이 지운 날짜별로 묶여 보이고, 날짜를 누르면 그날 지운 것을 모두 고릅니다.\r\n- 휴지통에 사진과 영상의 미리 보기가 나오고, 썸네일과 목록 가운데 고를 수 있습니다.",
+    "pub_date":  "2026-12-30T06:20:45Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.8/mcFiles-phone_0.5.8_arm64_v8a.apk",
+    "sha256":  "fa91aeba99cd9d393b2a1f7a88dbdbe2cd1d2ed15261415e4540fa1e371f3bdb",
+    "size":  38199642
 }
