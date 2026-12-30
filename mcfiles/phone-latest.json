@@ -1,8 +1,8 @@
 {
-    "version":  "0.5.8",
-    "notes":  "- 복사한 파일을 붙여넣으면 붙여넣기 줄과 선택이 바로 사라집니다.\r\n- 휴지통에서 모두 선택하고 풀 수 있습니다.\r\n- 휴지통이 지운 날짜별로 묶여 보이고, 날짜를 누르면 그날 지운 것을 모두 고릅니다.\r\n- 휴지통에 사진과 영상의 미리 보기가 나오고, 썸네일과 목록 가운데 고를 수 있습니다.",
-    "pub_date":  "2026-12-30T06:20:45Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.8/mcFiles-phone_0.5.8_arm64_v8a.apk",
-    "sha256":  "fa91aeba99cd9d393b2a1f7a88dbdbe2cd1d2ed15261415e4540fa1e371f3bdb",
-    "size":  38199642
+    "version":  "0.5.9",
+    "notes":  "- 휴대폰에서 작업판을 만들 수 있습니다. 사진과 파일, 메모를 넣고, 동기화하면 PC에도 같은 작업판이 생깁니다(PC도 0.5.9로 업데이트하세요).\n- 작업판의 아이콘을 꾹 누르면 크기 조절 손잡이가 나옵니다. 여러 개를 함께 골라 크기와 자리를 바꾸고 \"완료\"를 누르면 됩니다.\n- 하단 단추의 순서가 파일, 갤러리, 즐겨찾기, 태그, 지도, 더보기로 바뀌었습니다.\n- 하단 단추를 꾹 누르면 끌어서 자리를 바꾸거나, 위로 끌어 빼고 다시 넣을 수 있습니다. 뺀 단추는 더보기 맨 아래에 있습니다.",
+    "pub_date":  "2026-12-30T07:37:15Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.5.9/mcFiles-phone_0.5.9_arm64_v8a.apk",
+    "sha256":  "f0149e0b93cc76f7dc0f72af26e1fa13e46da6787f6358af6d1327c0f3729d32",
+    "size":  38318426
 }
