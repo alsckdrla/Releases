@@ -1,9 +1,9 @@
 {
-  "code": 123,
-  "version": "0.1.123",
-  "notes": "여섯 동물 집에 모두 놀이가 생겼어요: 토끼집 당근 뽑기, 여우집 변신한 여우 찾기, 고양이집 털실 굴리기, 강아지집 땅파기, 곰집 꿀단지 정리, 병아리집 달걀 짝 맞추기. 놀이터에서는 때를 맞춰 눌러 낙엽을 잡고, 그네를 밀고, 시소를 타요. 놀이를 마치면 그 집 앞에 기념품이 하나씩 늘어요",
-  "pub_date": "2026-12-30T02:43:16+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.123/DogleDogle_0.1.123_test.apk",
-  "sha256": "6122842176eda3f2c485807728c7f97a1426c770d02ab68e5deac854e1e038b7",
-  "size": 232336321
+  "code": 124,
+  "version": "0.1.124",
+  "notes": "산책 마을과 놀이가 더 빨리 열리고 걸을 때 덜 멈칫해요. 도글이들이 같은 모양을 한 번만 만들어 같이 쓰고, 흩날리는 잎과 별이 매 장면 버리던 메모리를 없앴어요",
+  "pub_date": "2026-12-30T03:22:10+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.124/DogleDogle_0.1.124_test.apk",
+  "sha256": "aedb210273d90b88499009f7a9ab4ddf192f915c580c44147c4efbbe7e631313",
+  "size": 232340205
 }
