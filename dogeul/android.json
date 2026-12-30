@@ -1,9 +1,9 @@
 {
-  "code": 125,
-  "version": "0.1.125",
-  "notes": "새 놀이마다 도글이 목소리가 나와요. 구조대원 목소리가 더 또렷해지고, 털실·돌·꿀단지·달걀·그네·시소에서 진짜 소리가 나요. 산책하기 단추의 나무와 잔디가 초록색이 됐어요",
-  "pub_date": "2026-12-30T07:08:58+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.125/DogleDogle_0.1.125_test.apk",
-  "sha256": "9fff28b15281486ed35e57f77106974f201115c9d93fd6c4c1821d4c6eade8b5",
-  "size": 232955393
+  "code": 126,
+  "version": "0.1.126",
+  "notes": "배우기·놀기·낙서하기 화면의 왼쪽 버튼이 둥근 가로줄로 나뉘어, 놀이 고르기와 낱말 도감·갤러리가 한눈에 구분돼요",
+  "pub_date": "2026-12-30T07:43:00+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.126/DogleDogle_0.1.126_test.apk",
+  "sha256": "3fc63b17b7801c826af9780a1893fdbdaa90a3a5f5a4409357781c290c9123bf",
+  "size": 232951593
 }
