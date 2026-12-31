@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "notes": "얼굴을 찾아서 작은 창으로 띄웁니다. 여러 명이면 골라서 얼굴마다 창을 띄울 수 있고, 크기는 얼굴, 흉상, 반신상, 전신 중에서 고릅니다. 창을 고를 때 제목 대신 창의 화면을 작게 보여 줍니다.",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mccrop-v0.4.0/mcCrop_0.4.0.exe",
-  "sha256": "83320a33e82c634885886d5e402a554ca1406c9783e32c61dc0ad593721462de",
-  "size": 73082502,
-  "signature": "RUr1BKLMqqrRUaBM4rsYyg7VucNGyv1/RAbji8aXMyMTJPXfoo/vbYnsDmX401nXI9Pjsb9LQ5h4ytJedzJRBw=="
+  "version": "0.5.0",
+  "notes": "옆모습, 숙인 얼굴, 작은 캠의 얼굴도 훨씬 잘 찾습니다. 띄울 부분을 끌어서 고칠 수 있고, Shift를 누르면 비율이 유지됩니다. 작은 창을 두 번 누르면 끌기와 휠로 화면을 옮기고 확대합니다. 방송 프로그램에서 작은 창이 검게 나올 때 쓰는 메뉴를 넣었습니다.",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mccrop-v0.5.0/mcCrop_0.5.0.exe",
+  "sha256": "2dc5fbb19daf8a4484044632e423a6ae9819c83f7d485fa2e7c318284ab1fcc7",
+  "size": 86158858,
+  "signature": "Axd2HrGdMPYvXXBn+qzeIa7z1Rs7OF+cSICklasSpWog8IiWqdetBtPQdOODuU9lXRHXk8BqYEEhUDKpk8aY2w=="
 }
