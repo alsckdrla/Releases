@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.0",
-    "notes":  "txt, md, srt, docx를 AI로 번역하는 첫 버전",
-    "pub_date":  "2026-12-31T09:42:56Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.0.0/mcTrans_1.0.0.exe",
-    "sha256":  "3a7f5b0da3da2e02d82ab66912ee063f57678db56127e74f88e764a93aaa6083",
-    "size":  33286550
+    "version":  "1.1.0",
+    "notes":  "결과를 큰 창에서 보고, 드래그해서 바로 수정 요청할 수 있습니다",
+    "pub_date":  "2026-12-31T10:07:27Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.1.0/mcTrans_1.1.0.exe",
+    "sha256":  "e19e89d41e1d092c41c118535fe00ff3dc874324127ec75ada24af02f8dada47",
+    "size":  33323537
 }
