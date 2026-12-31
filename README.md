@@ -89,3 +89,11 @@
 - PC(Windows 10·11) 크롬 처음 설치: [0.1.2 ZIP](https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.2/mcBlocker_0.1.2.zip) (압축을 풀고 `install.cmd` 실행 → 창에 나오는 순서대로 크롬에 연결. 자세한 방법은 ZIP 안 `README.txt`)
 - 설치한 뒤에는 새 판을 자동으로 받아 업데이트합니다 (`mcblock/latest.json`)
 <!-- /mcblock -->
+
+<!-- mcblock-android -->
+### mcBlocker 삼성 인터넷용 (시험판)
+
+- 안드로이드 7 이상: [시험판 0.1.0 APK](https://github.com/alsckdrla/Releases/releases/download/mcblock-android-v0.1.0/mcBlocker_0.1.0.apk)
+- 삼성 검증을 받기 전이라 아직 일반 사용은 되지 않습니다.
+- 광고 목록은 자동으로, 앱은 새 판을 알려 주면 눌러서 업데이트합니다 (`mcblock/android.json`)
+<!-- /mcblock-android -->
