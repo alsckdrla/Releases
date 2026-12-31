@@ -1,0 +1,14 @@
+{
+  "code": 2,
+  "version": "0.1.0",
+  "notes": "첫 시험판: 알려진 광고 회사 주소 차단, 광고 목록 자동 업데이트",
+  "pub_date": "2026-12-31T03:28:55+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcblock-android-v0.1.0/mcBlocker_0.1.0.apk",
+  "sha256": "7efc9e340a1b5f13cd2604ea31c9ba5c876a786e1b7c71709c93783b7f50d553",
+  "size": 660374,
+  "filters": {
+    "version": 2026123101,
+    "url": "https://raw.githubusercontent.com/alsckdrla/Releases/main/mcblock/filters.txt",
+    "sha256": "1b691233d92ee3b6711c44ad094cb5a1db8cff99a82ab9c45b8277d2000b95a4"
+  }
+}
