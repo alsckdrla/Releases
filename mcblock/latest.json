@@ -1,8 +1,8 @@
 {
-  "version": "0.1.1",
-  "notes": "자동 업데이트가 되는지 확인하는 버전 (기능은 0.1.0과 같음)",
-  "pub_date": "2026-12-31T03:11:36Z",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.1/mcBlocker_0.1.1.zip",
-  "sha256": "1233096edb603981fed03c7df688c6c6b6325bff187a27e52de94a432d05f36c",
-  "size": 25583
+  "version": "0.1.2",
+  "notes": "업데이트 도우미가 설치된 폴더를 정확히 찾도록 수정",
+  "pub_date": "2026-12-31T03:14:06Z",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.2/mcBlocker_0.1.2.zip",
+  "sha256": "6e68aec627d1efd7a129f467b24cce3fff58ffbfc38b6b105ae2a2633486a8d3",
+  "size": 25596
 }
