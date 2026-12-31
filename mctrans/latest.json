@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.0",
-    "notes":  "결과를 큰 창에서 보고, 드래그해서 바로 수정 요청할 수 있습니다",
-    "pub_date":  "2026-12-31T10:07:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.1.0/mcTrans_1.1.0.exe",
-    "sha256":  "e19e89d41e1d092c41c118535fe00ff3dc874324127ec75ada24af02f8dada47",
-    "size":  33323537
+    "version":  "1.2.0",
+    "notes":  "용어집이 생겼습니다. 번역 후보를 여러 개 넣으면 AI가 문맥에 맞게 고릅니다",
+    "pub_date":  "2026-12-31T10:15:24Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.2.0/mcTrans_1.2.0.exe",
+    "sha256":  "fa1dbecdc42fff1a3ca6659bb6b0124e8b0c54aebde3d30bf4a9574ffecc57d2",
+    "size":  33352470
 }
