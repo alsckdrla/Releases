@@ -1,9 +1,9 @@
 {
-  "code": 126,
-  "version": "0.1.126",
-  "notes": "배우기·놀기·낙서하기 화면의 왼쪽 버튼이 둥근 가로줄로 나뉘어, 놀이 고르기와 낱말 도감·갤러리가 한눈에 구분돼요",
-  "pub_date": "2026-12-30T07:43:00+00:00",
-  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.126/DogleDogle_0.1.126_test.apk",
-  "sha256": "3fc63b17b7801c826af9780a1893fdbdaa90a3a5f5a4409357781c290c9123bf",
-  "size": 232951593
+  "code": 127,
+  "version": "0.1.127",
+  "notes": "산책하기에서 오늘 갈 곳만 또렷하게 보이고, 동물집도 산책 길에 들어와요. 갈 곳은 매번 무작위로 바뀌고, 별 길과 위쪽 그림이 다음 갈 곳을 알려 줘요. 마을 전부를 자유롭게 놀고 싶으면 새 카드 \"마음대로 놀기\"를 골라요",
+  "pub_date": "2026-12-31T04:05:41+00:00",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/dogeul-v0.1.127/DogleDogle_0.1.127_test.apk",
+  "sha256": "94b43323f40b92c980ae2521abeffb802747449c39ea798772a8239984d02e4b",
+  "size": 233114873
 }
