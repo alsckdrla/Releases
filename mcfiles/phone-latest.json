@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.5",
-    "notes":  "- WebDAV로 연결한 NAS와 파일을 주고받을 때 여러 개씩 동시에 보내고 받습니다. 작은 파일이 많을수록 빨라집니다.\r\n- NAS에서 받는 파일은 임시로 받아 다시 복사하지 않고 고른 폴더에 바로 저장합니다. 파일의 날짜도 NAS에 있던 그대로입니다.\r\n- 같은 NAS 안의 복사는 휴대폰을 거치지 않고 NAS가 직접 합니다.\r\n- 복사하는 동안에도 NAS의 다른 폴더를 열어 볼 수 있습니다.\r\n- 보고 있는 NAS 폴더가 다른 기기에서 바뀌면, 나갔다 오지 않아도 화면이 저절로 바뀝니다(와이파이일 때).",
-    "pub_date":  "2026-12-31T07:38:10Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.6.5/mcFiles-phone_0.6.5_arm64_v8a.apk",
-    "sha256":  "87402328aea33608012a73205597a39abdf328113a581ed26d120036aada7405",
-    "size":  38494554
+    "version":  "0.6.6",
+    "notes":  "- 새로 찍은 사진·영상이나 새로 받은 파일의 N 표시에서 동그라미를 없애고, 연두색 글자에 연한 그림자만 남겼습니다.",
+    "pub_date":  "2026-12-31T11:56:29Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.6.6/mcFiles-phone_0.6.6_arm64_v8a.apk",
+    "sha256":  "c41524508b710c02be44b560ecb8feb40a20349e2997a4d18c08e4e0a4517489",
+    "size":  38498650
 }
