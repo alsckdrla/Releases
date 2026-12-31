@@ -82,3 +82,10 @@
 - 안드로이드 휴대폰 처음 설치: [1.6 APK](https://github.com/alsckdrla/Releases/releases/download/mcdday-v1.6/mcDday_1.6.apk) (휴대폰에서 받아 열기 → "이 출처 허용" → 설치)
 - 설치한 뒤에는 앱을 열 때 새 판을 알려 주고 스스로 업데이트합니다 (`mcdday/android.json`)
 <!-- /mcdday -->
+
+<!-- mcblock -->
+## mcBlocker (크롬 광고 팝업 차단)
+
+- PC(Windows 10·11) 크롬 처음 설치: [0.1.0 ZIP](https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.0/mcBlocker_0.1.0.zip) (압축을 풀고 `install.cmd` 실행 → 창에 나오는 순서대로 크롬에 연결. 자세한 방법은 ZIP 안 `README.txt`)
+- 설치한 뒤에는 새 판을 자동으로 받아 업데이트합니다 (`mcblock/latest.json`)
+<!-- /mcblock -->
