@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.3",
-    "notes":  "- \"그룹 모양\" 창에서 모양, 선, 투명도, 색을 \"내 프리셋\"으로 저장하고, 어느 작업판에서나 눌러 적용합니다. 프리셋을 오른쪽 클릭하면 이름을 바꾸거나 지금 모양으로 바꾸거나 삭제합니다.\r\n- 그룹의 기본 모양인 부드러운 카드의 투명도가 50%가 되었습니다. 모양을 직접 정한 작업판은 그대로입니다.",
-    "pub_date":  "2026-12-31T05:07:15Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.6.3/mcFiles_0.6.3_x64-setup.exe",
-    "sha256":  "b81e6a77032daa28fc8bb7d077653e037a616b05793e7a4035210b544310dc1d",
-    "size":  17417062
+    "version":  "0.6.4",
+    "notes":  "- 작업판에서 그룹의 제목 줄에 있는 아이콘(크기, 보기 형식, 거르기, 뒤로)에 커서를 올리면 무슨 기능인지, 단축키와 지금 상태를 알려 줍니다.",
+    "pub_date":  "2026-12-31T05:45:47Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.6.4/mcFiles_0.6.4_x64-setup.exe",
+    "sha256":  "0d16be0ffc731e6c24abdec06e78c549ac6aa0c95935e6136d392d487eb2b646",
+    "size":  17418670
 }
