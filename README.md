@@ -105,3 +105,11 @@
 - 서명되지 않은 exe라 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"
 - 켤 때 새 판을 알려 주고, 누르면 스스로 업데이트합니다 (`mctrans/latest.json`)
 <!-- /mctrans -->
+
+<!-- mccrop -->
+## mcCrop (창의 일부분을 항상 위 작은 창으로)
+
+- PC(Windows 10·11, 64비트) 처음 받기: [mcCrop.exe](https://github.com/alsckdrla/Releases/releases/download/mccrop-latest/mcCrop.exe) (설치 없이 실행, 설정은 옆의 `data` 폴더에 저장)
+- 서명되지 않은 exe라 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"
+- 켤 때 새 판을 알려 주고, 누르면 스스로 업데이트합니다 (`mccrop/latest.json`)
+<!-- /mccrop -->

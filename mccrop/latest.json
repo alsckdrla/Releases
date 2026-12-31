@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "notes": "첫 배포입니다. 원하는 창의 일부분을 골라 항상 위 작은 창으로 띄웁니다. 원본 창을 최소화하거나 다른 창으로 가려도 계속 나옵니다.",
+  "url": "https://github.com/alsckdrla/Releases/releases/download/mccrop-v0.2.0/mcCrop_0.2.0.exe",
+  "sha256": "bdc912f17e42b578048fe8957c4a75c7941fa2c04e9f21bb81f921787ed48ecc",
+  "size": 66753888,
+  "signature": "6hKYCII1l5Q25V+A69Z0BGvyI4tns7D+ZLyzGxiO2sn/sSvyZGCVQ9QWeS1UmpGkJ3tO6QRnX0g52XvLbmr/nw=="
+}
