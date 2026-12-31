@@ -86,6 +86,6 @@
 <!-- mcblock -->
 ## mcBlocker (크롬 광고 팝업 차단)
 
-- PC(Windows 10·11) 크롬 처음 설치: [0.1.1 ZIP](https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.1/mcBlocker_0.1.1.zip) (압축을 풀고 `install.cmd` 실행 → 창에 나오는 순서대로 크롬에 연결. 자세한 방법은 ZIP 안 `README.txt`)
+- PC(Windows 10·11) 크롬 처음 설치: [0.1.2 ZIP](https://github.com/alsckdrla/Releases/releases/download/mcblock-v0.1.2/mcBlocker_0.1.2.zip) (압축을 풀고 `install.cmd` 실행 → 창에 나오는 순서대로 크롬에 연결. 자세한 방법은 ZIP 안 `README.txt`)
 - 설치한 뒤에는 새 판을 자동으로 받아 업데이트합니다 (`mcblock/latest.json`)
 <!-- /mcblock -->
