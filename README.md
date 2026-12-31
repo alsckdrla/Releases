@@ -73,7 +73,7 @@
 - SketchUp 2017 이상, Windows. 처음 설치: SketchUp > 확장 프로그램 관리자 > 확장 설치에서 받은 .rbz 고르기 → SketchUp 다시 시작
 - 전시판 (모두): [최신 전시판 .rbz](https://github.com/alsckdrla/Releases/releases/download/mconetool-latest/mcOneTool_latest_exhibit.rbz)
 - 기본판 (전시 묶음 없음): [최신 기본판 .rbz](https://github.com/alsckdrla/Releases/releases/download/mconetool-latest/mcOneTool_latest_basic.rbz)
-- 설치한 뒤에는 SketchUp을 켤 때 새 판을 알려 주고 설치합니다 (`mconetool/basic.json` · `mconetool/exhibit.json`). 지금 1.8.0
+- 설치한 뒤에는 SketchUp을 켤 때 새 판을 알려 주고 설치합니다 (`mconetool/basic.json` · `mconetool/exhibit.json`). 지금 1.8.1
 <!-- /mconetool -->
 
 <!-- mcdday -->
