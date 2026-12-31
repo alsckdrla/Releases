@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.2",
-    "notes":  "- 파일 이름을 바꾼 뒤 바로 다시 바꿔도 됩니다. 전에는 \"이름을 바꿀 수 없습니다\"가 나올 때가 있었습니다(큰 화면의 ⋮, 목록 모두).\r\n- 바꾼 이름이 목록과 큰 화면에 바로 보입니다.",
-    "pub_date":  "2026-12-31T04:17:07Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.6.2/mcFiles-phone_0.6.2_arm64_v8a.apk",
-    "sha256":  "652178fdbd57a5f4eccc8a38721248358bc6105ffb2c2d5c98d13c769f35aa2d",
+    "version":  "0.6.3",
+    "notes":  "- 작업판에서 그룹의 기본 모양인 부드러운 카드의 투명도가 50%가 되었습니다. PC에서 모양을 직접 정한 작업판은 그대로입니다. PC도 0.6.3으로 업데이트하세요.",
+    "pub_date":  "2026-12-31T05:10:10Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.6.3/mcFiles-phone_0.6.3_arm64_v8a.apk",
+    "sha256":  "c8bdf6f669df752e44ebb9e1333ddb1e690f1ef39b4da416b0ab5194df6727fc",
     "size":  38474074
 }
