@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.7",
-    "notes":  "- 작업판에서도 오른쪽 클릭으로 Windows 메뉴가 뜹니다. 압축, 바로 가기 만들기, 속성 등을 바탕 화면처럼 쓸 수 있습니다. Shift를 누르고 오른쪽 클릭하면 전처럼 mcFiles 메뉴가 뜹니다.\r\n- 압축하거나 새로 만든 파일은 작업판에 바로 놓입니다.\r\n- Windows 메뉴의 \"삭제\"는 실제 파일을 휴지통으로 보냅니다. 작업판에서만 치우려면 \"작업판에서 빼기\"나 Delete 키를 쓰세요.\r\n- 작업판의 빈 곳을 오른쪽 클릭하면 바탕 화면의 아이콘을 놓인 배치 그대로 \"바탕화면\" 그룹으로 불러올 수 있습니다.\r\n- 바로 가기와 프로그램이 작업판에서 자기 아이콘으로 보입니다. 브라우저의 주소를 끌어 놓으면 인터넷 바로 가기가 됩니다.",
-    "pub_date":  "2027-01-01T03:47:39Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.6.7/mcFiles_0.6.7_x64-setup.exe",
-    "sha256":  "43f4ff8358db202254112091293cc31cf6d68d8a6d47f5d1d5201408d4804eed",
-    "size":  17508549
+    "version":  "0.6.8",
+    "notes":  "- 상위 폴더로 가면 방금 있던 폴더가 선택되어 있습니다. 화면 밖에 있으면 그 자리까지 스크롤되고, Enter를 누르면 다시 들어갑니다.\r\n- 위로 단추, Alt+↑, Backspace, 주소 줄의 위 폴더 이름에서 모두 됩니다. 옆 파일 패널, 미니창, 갤러리 앨범, ZIP 안, 내 PC에서도 됩니다.",
+    "pub_date":  "2027-01-01T04:26:58Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-v0.6.8/mcFiles_0.6.8_x64-setup.exe",
+    "sha256":  "bb8775aaa9257c75a65b23127378ff4cacf7e1062483ecdd2b2a684ec41c375e",
+    "size":  17510368
 }
