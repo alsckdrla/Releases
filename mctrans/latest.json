@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.0",
-    "notes":  "용어집이 생겼습니다. 번역 후보를 여러 개 넣으면 AI가 문맥에 맞게 고릅니다",
-    "pub_date":  "2026-12-31T10:15:24Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.2.0/mcTrans_1.2.0.exe",
-    "sha256":  "fa1dbecdc42fff1a3ca6659bb6b0124e8b0c54aebde3d30bf4a9574ffecc57d2",
-    "size":  33352470
+    "version":  "1.2.1",
+    "notes":  "Gemini 무료 사용 시 오류 안내를 알기 쉽게 고쳤습니다",
+    "pub_date":  "2027-01-01T01:39:01Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.2.1/mcTrans_1.2.1.exe",
+    "sha256":  "58d3b9fd5725c862e80234946175a871eb077f65521da1cb4038022dd631458d",
+    "size":  33353572
 }
