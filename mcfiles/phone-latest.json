@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.6",
-    "notes":  "- 새로 찍은 사진·영상이나 새로 받은 파일의 N 표시에서 동그라미를 없애고, 연두색 글자에 연한 그림자만 남겼습니다.",
-    "pub_date":  "2026-12-31T11:56:29Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.6.6/mcFiles-phone_0.6.6_arm64_v8a.apk",
-    "sha256":  "c41524508b710c02be44b560ecb8feb40a20349e2997a4d18c08e4e0a4517489",
-    "size":  38498650
+    "version":  "0.7.0",
+    "notes":  "- PC의 작업판에서 고정핀을 꽂은 그룹이 휴대폰에서도 화면의 같은 자리에 그대로 보입니다.",
+    "pub_date":  "2027-01-02T02:44:20Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.0/mcFiles-phone_0.7.0_arm64_v8a.apk",
+    "sha256":  "88044108d77ce0c454af819a64d61b0a9bd1d7a4ddcc767dba3735bff17457a6",
+    "size":  38506842
 }
