@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.4",
-    "notes":  "- 다운로드를 받거나 파일을 이동·복사한 직후에 꾹 눌러도 선택되지 않을 때가 있던 것을 고쳤습니다.\r\n- 꾹 누르는 동안 손가락이 조금 움직여도 선택됩니다.\r\n- 막 들어온 파일을 선택하면 잠시 뒤 선택이 풀리던 것을 고쳤습니다.\r\n- 내장 저장소의 맨 위 폴더에 새로 생긴 파일이 바로 보입니다.",
-    "pub_date":  "2027-01-02T07:10:52Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.4/mcFiles-phone_0.7.4_arm64_v8a.apk",
-    "sha256":  "513e71aac3708b254e4caaf322028ba401a8396a455816754302dee775f4c920",
+    "version":  "0.7.6",
+    "notes":  "- \"보기\"에 \"목록에 썸네일 표시\" 스위치가 생겼습니다. \"목록\"으로 볼 때 끄면 썸네일 대신 파일 형식 아이콘만 보입니다. 파일 탭과 갤러리 탭이 따로 기억합니다.\r\n- 앱을 켠 직후 \"보기\"나 \"종류\", 폴더 이름을 누르면 아무 일도 일어나지 않을 때가 있던 것을 고쳤습니다.",
+    "pub_date":  "2027-01-02T10:34:41Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.6/mcFiles-phone_0.7.6_arm64_v8a.apk",
+    "sha256":  "8680bfc869ad94e51ab203f883f59e8f91fd8da80750c96bba7eb22e1714f69b",
     "size":  38515034
 }
