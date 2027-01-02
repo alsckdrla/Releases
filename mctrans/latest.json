@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.0",
-    "notes":  "작업 파일로 이전 번역과 요약을 이어서 쓰고, AI 사용량을 볼 수 있습니다",
-    "pub_date":  "2027-01-02T01:56:39Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.5.0/mcTrans_1.5.0.exe",
-    "sha256":  "3279a2126fee311cb5c1d7857976f4be29980b9a8079420e809e55b55eb950c2",
-    "size":  33677740
+    "version":  "1.6.0",
+    "notes":  "작업 히스토리와 문서 미리보기를 메인 화면에서 바로 볼 수 있습니다",
+    "pub_date":  "2027-01-02T02:20:10Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.6.0/mcTrans_1.6.0.exe",
+    "sha256":  "d7e9ef04aba6503401d8097e4bfff37f0e82b22be069b371b61f130abaeeb1e7",
+    "size":  33717201
 }
