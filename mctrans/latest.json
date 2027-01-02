@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.0",
-    "notes":  "작업이 자동으로 저장되고, Ctrl+Z로 세션 정리를 취소할 수 있습니다",
-    "pub_date":  "2027-01-02T02:32:28Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.7.0/mcTrans_1.7.0.exe",
-    "sha256":  "bac6a2d2cb534043be3ba235b030fcd7d970c7c9fb28e41a17dc5a6394ec84a8",
-    "size":  33727070
+    "version":  "1.8.0",
+    "notes":  "어두운 테마를 쓸 수 있습니다. 설정 \u003e 일반 \u003e 화면 테마에서 고르세요",
+    "pub_date":  "2027-01-02T02:43:32Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.8.0/mcTrans_1.8.0.exe",
+    "sha256":  "50cecb006e26d99d9ef926d6760ed1e5b3e9b9e0a43cb2a211df7b626a8f3fff",
+    "size":  33736798
 }
