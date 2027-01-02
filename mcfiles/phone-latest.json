@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.0",
-    "notes":  "- PC의 작업판에서 고정핀을 꽂은 그룹이 휴대폰에서도 화면의 같은 자리에 그대로 보입니다.",
-    "pub_date":  "2027-01-02T02:44:20Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.0/mcFiles-phone_0.7.0_arm64_v8a.apk",
-    "sha256":  "88044108d77ce0c454af819a64d61b0a9bd1d7a4ddcc767dba3735bff17457a6",
-    "size":  38506842
+    "version":  "0.7.4",
+    "notes":  "- 다운로드를 받거나 파일을 이동·복사한 직후에 꾹 눌러도 선택되지 않을 때가 있던 것을 고쳤습니다.\r\n- 꾹 누르는 동안 손가락이 조금 움직여도 선택됩니다.\r\n- 막 들어온 파일을 선택하면 잠시 뒤 선택이 풀리던 것을 고쳤습니다.\r\n- 내장 저장소의 맨 위 폴더에 새로 생긴 파일이 바로 보입니다.",
+    "pub_date":  "2027-01-02T07:10:52Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.4/mcFiles-phone_0.7.4_arm64_v8a.apk",
+    "sha256":  "513e71aac3708b254e4caaf322028ba401a8396a455816754302dee775f4c920",
+    "size":  38515034
 }
