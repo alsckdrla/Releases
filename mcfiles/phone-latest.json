@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.6",
-    "notes":  "- \"보기\"에 \"목록에 썸네일 표시\" 스위치가 생겼습니다. \"목록\"으로 볼 때 끄면 썸네일 대신 파일 형식 아이콘만 보입니다. 파일 탭과 갤러리 탭이 따로 기억합니다.\r\n- 앱을 켠 직후 \"보기\"나 \"종류\", 폴더 이름을 누르면 아무 일도 일어나지 않을 때가 있던 것을 고쳤습니다.",
-    "pub_date":  "2027-01-02T10:34:41Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.6/mcFiles-phone_0.7.6_arm64_v8a.apk",
-    "sha256":  "8680bfc869ad94e51ab203f883f59e8f91fd8da80750c96bba7eb22e1714f69b",
+    "version":  "0.7.7",
+    "notes":  "- 파일을 골라도 위의 거르기 입력칸이 그대로 남고, 목록이 위나 아래로 밀리지 않습니다. 파일, 갤러리, 태그 탭 모두 같습니다.\r\n- 고르는 동안에도 거르기 낱말을 바꿀 수 있습니다. 화면에 남은 파일은 고른 채로 있습니다.",
+    "pub_date":  "2027-01-02T11:46:47Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcfiles-phone-v0.7.7/mcFiles-phone_0.7.7_arm64_v8a.apk",
+    "sha256":  "6420d815707c517154e702afbcc17c01d219d2cfef65f3a574c6a41cecfc7a45",
     "size":  38515034
 }
