@@ -1,8 +1,8 @@
 {
-    "version":  "0.37.0",
-    "notes":  "안드로이드: 원형 메뉴를 직접 정하기(자리마다 아무 기능이나 액션 넣기, 파트마다 또는 모든 파트에, 뜬 메뉴의 칸을 길게 눌러 바로 바꾸기). 안드로이드의 모든 설정 내보내기와 불러오기(윈도우와는 브러시, 질감, 팔레트처럼 같이 쓰는 것만 주고받기).",
-    "pub_date":  "2027-01-02T05:37:27Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.37.0/mcSketch_0.37.0_x64-setup.exe",
-    "sha256":  "0811a20a644e4992593519e478b2fde5e22fb22973842c86cbdd374d1693d4db",
-    "size":  5748372
+    "version":  "0.38.0",
+    "notes":  "안드로이드에 옵션 막대: 탭 아래의 한 줄에서 지금 도구의 옵션을 바로 바꾸기, 변형의 자리와 크기와 각도를 숫자로 적기, 고른 글자의 크기와 글꼴 바꾸기 (태블릿은 처음부터, 휴대폰은 보기 메뉴에서 켜기). 안드로이드에 벡터 선의 CAD 명령 16가지: 원, 간격 띄우기, 잘라 내기, 늘이기, 모서리, 잇기, 옮기기, 회전 등.",
+    "pub_date":  "2027-01-02T07:23:37Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.38.0/mcSketch_0.38.0_x64-setup.exe",
+    "sha256":  "314f48b4622f4980475ff9284778467ecf3dae6ef2c5740272353f5c9742a7a5",
+    "size":  5748476
 }
