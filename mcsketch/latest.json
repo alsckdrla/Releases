@@ -1,8 +1,8 @@
 {
-    "version":  "0.36.0",
-    "notes":  "글자 창에서 일부 글자만 골라 크기, 글꼴, 굵게, 기울임, 색 바꾸기. 고른 글자에 루비 달기(가로쓰기는 위, 세로쓰기는 오른쪽). 자간. 동작 흐림(한 방향, 회전, 줌). 원형 색상환(고리와 네모, 고리와 세모). 이 기능을 쓴 그림은 예전 버전에서 열리지 않습니다.",
-    "pub_date":  "2027-01-01T05:56:54Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.36.0/mcSketch_0.36.0_x64-setup.exe",
-    "sha256":  "7695a025237219af45ac3b263bccb931a181b79516a6a7983852d3ca8abd9441",
-    "size":  5746734
+    "version":  "0.37.0",
+    "notes":  "안드로이드: 원형 메뉴를 직접 정하기(자리마다 아무 기능이나 액션 넣기, 파트마다 또는 모든 파트에, 뜬 메뉴의 칸을 길게 눌러 바로 바꾸기). 안드로이드의 모든 설정 내보내기와 불러오기(윈도우와는 브러시, 질감, 팔레트처럼 같이 쓰는 것만 주고받기).",
+    "pub_date":  "2027-01-02T05:37:27Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mcsketch-v0.37.0/mcSketch_0.37.0_x64-setup.exe",
+    "sha256":  "0811a20a644e4992593519e478b2fde5e22fb22973842c86cbdd374d1693d4db",
+    "size":  5748372
 }
