@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.0",
-    "notes":  "PowerPoint 번역과 예전 형식(doc, ppt) 자동 변환이 생겼습니다",
-    "pub_date":  "2027-01-01T02:36:50Z",
-    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.4.0/mcTrans_1.4.0.exe",
-    "sha256":  "8601b65f4df3397f08b8b8fa52b0b948ab207591ea79d164297322ac91df4b79",
-    "size":  33519118
+    "version":  "1.5.0",
+    "notes":  "작업 파일로 이전 번역과 요약을 이어서 쓰고, AI 사용량을 볼 수 있습니다",
+    "pub_date":  "2027-01-02T01:56:39Z",
+    "url":  "https://github.com/alsckdrla/Releases/releases/download/mctrans-v1.5.0/mcTrans_1.5.0.exe",
+    "sha256":  "3279a2126fee311cb5c1d7857976f4be29980b9a8079420e809e55b55eb950c2",
+    "size":  33677740
 }
